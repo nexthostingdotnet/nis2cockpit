@@ -1,0 +1,2563 @@
+{
+	"_hinweis": "Erzeugt von node ops/l10n.mjs sammeln – nicht von Hand ändern. Übersetzt wird in <sprache>.json.",
+	"texte": {
+		"_%n measure is overdue_::_%n measures are overdue_": {
+			"plural": true,
+			"fundstellen": [
+				"lib/Notification/Hinweise.php:90"
+			]
+		},
+		"_%n measure taken over_::_%n measures taken over_": {
+			"plural": true,
+			"fundstellen": [
+				"src/cockpit/Massnahmen.vue:287"
+			]
+		},
+		"{dauer} left": {
+			"plural": false,
+			"fundstellen": [
+				"src/cockpit/texte.ts:58"
+			]
+		},
+		"{n} hours": {
+			"plural": false,
+			"fundstellen": [
+				"src/cockpit/texte.ts:88"
+			]
+		},
+		"{n} months": {
+			"plural": false,
+			"fundstellen": [
+				"src/cockpit/texte.ts:90"
+			]
+		},
+		"{v} of {stand}": {
+			"plural": false,
+			"fundstellen": [
+				"src/cockpit/Einrichtung.vue:102"
+			]
+		},
+		"%s critical": {
+			"plural": false,
+			"fundstellen": [
+				"templates/bericht.php:111"
+			]
+		},
+		"1 month": {
+			"plural": false,
+			"fundstellen": [
+				"src/cockpit/texte.ts:90"
+			]
+		},
+		"accept": {
+			"plural": false,
+			"fundstellen": [
+				"src/cockpit/Register.vue:246"
+			]
+		},
+		"Access to the NIS2 cockpit": {
+			"plural": false,
+			"fundstellen": [
+				"src/Einstellungen.vue:9"
+			]
+		},
+		"Action": {
+			"plural": false,
+			"fundstellen": [
+				"src/cockpit/Protokoll.vue:24"
+			]
+		},
+		"Activity log": {
+			"plural": false,
+			"fundstellen": [
+				"src/App.vue:33",
+				"src/cockpit/Protokoll.vue:9"
+			]
+		},
+		"Add contact": {
+			"plural": false,
+			"fundstellen": [
+				"src/cockpit/Handbuch.vue:121"
+			]
+		},
+		"Add group": {
+			"plural": false,
+			"fundstellen": [
+				"src/cockpit/Handbuch.vue:133"
+			]
+		},
+		"Add section": {
+			"plural": false,
+			"fundstellen": [
+				"src/cockpit/Handbuch.vue:25",
+				"src/cockpit/Handbuch.vue:154"
+			]
+		},
+		"after “{schritt}”": {
+			"plural": false,
+			"fundstellen": [
+				"src/cockpit/VorfallAnsicht.vue:65"
+			]
+		},
+		"All incidents": {
+			"plural": false,
+			"fundstellen": [
+				"src/cockpit/VorfallAnsicht.vue:7"
+			]
+		},
+		"All measures": {
+			"plural": false,
+			"fundstellen": [
+				"src/cockpit/Massnahmen.vue:193"
+			]
+		},
+		"already taken over": {
+			"plural": false,
+			"fundstellen": [
+				"src/cockpit/Massnahmen.vue:139"
+			]
+		},
+		"Alternative channel": {
+			"plural": false,
+			"fundstellen": [
+				"src/cockpit/Handbuch.vue:71",
+				"src/cockpit/Handbuch.vue:115",
+				"src/cockpit/Handbuch.vue:395",
+				"templates/handbuch.php:42"
+			]
+		},
+		"Are services or customers in other EU countries affected or could they be?": {
+			"plural": false,
+			"fundstellen": [
+				"lib/Service/Profile.php:233"
+			]
+		},
+		"Area": {
+			"plural": false,
+			"fundstellen": [
+				"src/cockpit/Massnahmen.vue:73",
+				"src/cockpit/Protokoll.vue:23",
+				"templates/bericht.php:66"
+			]
+		},
+		"Article 23 of Directive (EU) 2022/2555 – check how your country has implemented it": {
+			"plural": false,
+			"fundstellen": [
+				"lib/Service/Profile.php:224"
+			]
+		},
+		"Articles 33 and 34 GDPR": {
+			"plural": false,
+			"fundstellen": [
+				"lib/Service/Profile.php:263"
+			]
+		},
+		"as of %s": {
+			"plural": false,
+			"fundstellen": [
+				"templates/bericht.php:43"
+			]
+		},
+		"Assess as soon as possible whether the incident is significant. The deadlines already run from the moment you became aware.": {
+			"plural": false,
+			"fundstellen": [
+				"src/cockpit/VorfallAnsicht.vue:28"
+			]
+		},
+		"Assessing the effectiveness of measures": {
+			"plural": false,
+			"fundstellen": [
+				"lib/Service/MassnahmenDienst.php:52"
+			]
+		},
+		"Austria": {
+			"plural": false,
+			"fundstellen": [
+				"src/cockpit/Einrichtung.vue:135",
+				"src/cockpit/Protokoll.vue:103",
+				"src/cockpit/Uebersicht.vue:129"
+			]
+		},
+		"Austria checklist": {
+			"plural": false,
+			"fundstellen": [
+				"src/cockpit/Einrichtung.vue:218"
+			]
+		},
+		"Austria: preparing the self-declaration (NISG 2026)": {
+			"plural": false,
+			"fundstellen": [
+				"lib/Plus/Funktionen.php:34"
+			]
+		},
+		"Austria: self-declaration": {
+			"plural": false,
+			"fundstellen": [
+				"src/App.vue:105",
+				"src/cockpit/Oesterreich.vue:9"
+			]
+		},
+		"avoid": {
+			"plural": false,
+			"fundstellen": [
+				"src/cockpit/Register.vue:244"
+			]
+		},
+		"Aware since": {
+			"plural": false,
+			"fundstellen": [
+				"src/cockpit/Vorfaelle.vue:33",
+				"src/cockpit/Vorfaelle.vue:88",
+				"src/cockpit/VorfallAnsicht.vue:157"
+			]
+		},
+		"Aware since {zeit}": {
+			"plural": false,
+			"fundstellen": [
+				"src/cockpit/VorfallAnsicht.vue:12"
+			]
+		},
+		"Backup and recovery": {
+			"plural": false,
+			"fundstellen": [
+				"src/cockpit/Register.vue:102"
+			]
+		},
+		"Basic data of your organisation. It appears in the report and selects the suggested deadline profile.": {
+			"plural": false,
+			"fundstellen": [
+				"src/cockpit/Einrichtung.vue:10"
+			]
+		},
+		"Business continuity, backups and crisis management": {
+			"plural": false,
+			"fundstellen": [
+				"lib/Service/MassnahmenDienst.php:49"
+			]
+		},
+		"Cancel": {
+			"plural": false,
+			"fundstellen": [
+				"src/cockpit/Handbuch.vue:143",
+				"src/cockpit/Handbuch.vue:332",
+				"src/cockpit/Massnahmen.vue:261",
+				"src/cockpit/Register.vue:322",
+				"src/cockpit/Vorfaelle.vue:110",
+				"src/cockpit/VorfallAnsicht.vue:320"
+			]
+		},
+		"Catalogue of measures": {
+			"plural": false,
+			"fundstellen": [
+				"src/cockpit/Einrichtung.vue:216",
+				"src/cockpit/Massnahmen.vue:114"
+			]
+		},
+		"Categories and approximate number of persons and records concerned.": {
+			"plural": false,
+			"fundstellen": [
+				"lib/Service/Profile.php:271"
+			]
+		},
+		"changed": {
+			"plural": false,
+			"fundstellen": [
+				"src/cockpit/Protokoll.vue:113"
+			]
+		},
+		"Check contacts and checklists, then record the review in the cockpit.": {
+			"plural": false,
+			"fundstellen": [
+				"lib/Notification/Hinweise.php:95"
+			]
+		},
+		"Check overdue measures": {
+			"plural": false,
+			"fundstellen": [
+				"src/cockpit/Uebersicht.vue:149"
+			]
+		},
+		"Checklist": {
+			"plural": false,
+			"fundstellen": [
+				"src/cockpit/Handbuch.vue:182"
+			]
+		},
+		"Checklist to prepare the self-declaration. You submit the self-declaration itself to the authority.": {
+			"plural": false,
+			"fundstellen": [
+				"src/cockpit/Oesterreich.vue:10"
+			]
+		},
+		"Classification": {
+			"plural": false,
+			"fundstellen": [
+				"templates/bericht.php:55"
+			]
+		},
+		"Close incident": {
+			"plural": false,
+			"fundstellen": [
+				"src/cockpit/VorfallAnsicht.vue:19"
+			]
+		},
+		"closed": {
+			"plural": false,
+			"fundstellen": [
+				"src/cockpit/Vorfaelle.vue:60"
+			]
+		},
+		"Competent data protection supervisory authority": {
+			"plural": false,
+			"fundstellen": [
+				"lib/Service/Profile.php:264"
+			]
+		},
+		"Confirm that contacts, phone numbers and checklists have been checked and are up to date.": {
+			"plural": false,
+			"fundstellen": [
+				"src/cockpit/Handbuch.vue:190"
+			]
+		},
+		"Contact in an emergency": {
+			"plural": false,
+			"fundstellen": [
+				"src/cockpit/Register.vue:117"
+			]
+		},
+		"Contact list": {
+			"plural": false,
+			"fundstellen": [
+				"src/cockpit/Handbuch.vue:179"
+			]
+		},
+		"Contact point": {
+			"plural": false,
+			"fundstellen": [
+				"lib/Service/Profile.php:274"
+			]
+		},
+		"Contact points (internal and external)": {
+			"plural": false,
+			"fundstellen": [
+				"src/cockpit/Einrichtung.vue:63"
+			]
+		},
+		"Contacts": {
+			"plural": false,
+			"fundstellen": [
+				"src/cockpit/Handbuch.vue:178"
+			]
+		},
+		"Content": {
+			"plural": false,
+			"fundstellen": [
+				"src/cockpit/Einrichtung.vue:90"
+			]
+		},
+		"Contract": {
+			"plural": false,
+			"fundstellen": [
+				"src/cockpit/Register.vue:113"
+			]
+		},
+		"Copied": {
+			"plural": false,
+			"fundstellen": [
+				"src/cockpit/VorfallAnsicht.vue:116"
+			]
+		},
+		"Copy text for the report": {
+			"plural": false,
+			"fundstellen": [
+				"src/cockpit/VorfallAnsicht.vue:116"
+			]
+		},
+		"Country (legal framework)": {
+			"plural": false,
+			"fundstellen": [
+				"src/cockpit/Einrichtung.vue:28"
+			]
+		},
+		"created": {
+			"plural": false,
+			"fundstellen": [
+				"src/cockpit/Protokoll.vue:112"
+			]
+		},
+		"Created on {zeit}": {
+			"plural": false,
+			"fundstellen": [
+				"src/cockpit/Handbuch.vue:379"
+			]
+		},
+		"Creates a single HTML file that opens in any browser without internet or Nextcloud. Keep it outside your own IT, for example on a USB stick in the safe or with the managing director. The file is encrypted in your browser; the password never leaves it.": {
+			"plural": false,
+			"fundstellen": [
+				"src/cockpit/Handbuch.vue:206"
+			]
+		},
+		"Critical for our services": {
+			"plural": false,
+			"fundstellen": [
+				"src/cockpit/Register.vue:154"
+			]
+		},
+		"Critical supplier": {
+			"plural": false,
+			"fundstellen": [
+				"src/cockpit/Register.vue:154"
+			]
+		},
+		"Criticality": {
+			"plural": false,
+			"fundstellen": [
+				"src/cockpit/Register.vue:39",
+				"src/cockpit/Register.vue:86"
+			]
+		},
+		"Cross-border impact": {
+			"plural": false,
+			"fundstellen": [
+				"lib/Service/Profile.php:249"
+			]
+		},
+		"Cryptography and encryption": {
+			"plural": false,
+			"fundstellen": [
+				"lib/Service/MassnahmenDienst.php:54"
+			]
+		},
+		"Currently open": {
+			"plural": false,
+			"fundstellen": [
+				"templates/bericht.php:127"
+			]
+		},
+		"Cyber hygiene and training": {
+			"plural": false,
+			"fundstellen": [
+				"lib/Service/MassnahmenDienst.php:53"
+			]
+		},
+		"d": {
+			"plural": false,
+			"fundstellen": [
+				"src/cockpit/texte.ts:52"
+			]
+		},
+		"Data breach (GDPR)": {
+			"plural": false,
+			"fundstellen": [
+				"src/cockpit/Vorfaelle.vue:76",
+				"src/cockpit/texte.ts:27"
+			]
+		},
+		"Data breach clock (GDPR)": {
+			"plural": false,
+			"fundstellen": [
+				"lib/Plus/Funktionen.php:33"
+			]
+		},
+		"data exported": {
+			"plural": false,
+			"fundstellen": [
+				"src/cockpit/Protokoll.vue:126"
+			]
+		},
+		"Data processing agreement": {
+			"plural": false,
+			"fundstellen": [
+				"src/cockpit/Register.vue:42"
+			]
+		},
+		"Data processing agreement in place": {
+			"plural": false,
+			"fundstellen": [
+				"src/cockpit/Register.vue:121"
+			]
+		},
+		"Data protection officer or other contact for more information.": {
+			"plural": false,
+			"fundstellen": [
+				"lib/Service/Profile.php:274"
+			]
+		},
+		"Date, place": {
+			"plural": false,
+			"fundstellen": [
+				"templates/bericht.php:141"
+			]
+		},
+		"Deadline passed: \"%1$s\" for incident \"%2$s\" was due on %3$s": {
+			"plural": false,
+			"fundstellen": [
+				"lib/Notification/Hinweise.php:81"
+			]
+		},
+		"Deadline profile": {
+			"plural": false,
+			"fundstellen": [
+				"src/cockpit/Vorfaelle.vue:91"
+			]
+		},
+		"Deadline profiles": {
+			"plural": false,
+			"fundstellen": [
+				"src/cockpit/Einrichtung.vue:215"
+			]
+		},
+		"Deadline soon: \"%1$s\" for incident \"%2$s\" is due on %3$s": {
+			"plural": false,
+			"fundstellen": [
+				"lib/Notification/Hinweise.php:82"
+			]
+		},
+		"Delete": {
+			"plural": false,
+			"fundstellen": [
+				"src/cockpit/Handbuch.vue:332",
+				"src/cockpit/Massnahmen.vue:105",
+				"src/cockpit/Massnahmen.vue:261",
+				"src/cockpit/Register.vue:166",
+				"src/cockpit/Register.vue:322",
+				"src/cockpit/VorfallAnsicht.vue:319"
+			]
+		},
+		"Delete entry": {
+			"plural": false,
+			"fundstellen": [
+				"src/cockpit/Register.vue:322"
+			]
+		},
+		"Delete incident": {
+			"plural": false,
+			"fundstellen": [
+				"src/cockpit/VorfallAnsicht.vue:171",
+				"src/cockpit/VorfallAnsicht.vue:317"
+			]
+		},
+		"Delete measure": {
+			"plural": false,
+			"fundstellen": [
+				"src/cockpit/Massnahmen.vue:261"
+			]
+		},
+		"Delete section": {
+			"plural": false,
+			"fundstellen": [
+				"src/cockpit/Handbuch.vue:139",
+				"src/cockpit/Handbuch.vue:332"
+			]
+		},
+		"Delete this incident with all notes? The activity log keeps the title, the time of awareness and the completed steps. You will be asked for your password.": {
+			"plural": false,
+			"fundstellen": [
+				"src/cockpit/VorfallAnsicht.vue:318"
+			]
+		},
+		"deleted": {
+			"plural": false,
+			"fundstellen": [
+				"src/cockpit/Protokoll.vue:114"
+			]
+		},
+		"Deputy": {
+			"plural": false,
+			"fundstellen": [
+				"src/cockpit/Handbuch.vue:69",
+				"src/cockpit/Handbuch.vue:113",
+				"src/cockpit/Handbuch.vue:393",
+				"templates/handbuch.php:42"
+			]
+		},
+		"Description": {
+			"plural": false,
+			"fundstellen": [
+				"src/cockpit/Massnahmen.vue:91"
+			]
+		},
+		"Detail": {
+			"plural": false,
+			"fundstellen": [
+				"src/cockpit/Protokoll.vue:25"
+			]
+		},
+		"Detailed description": {
+			"plural": false,
+			"fundstellen": [
+				"lib/Service/Profile.php:246"
+			]
+		},
+		"details of a step changed": {
+			"plural": false,
+			"fundstellen": [
+				"src/cockpit/Protokoll.vue:120"
+			]
+		},
+		"Document every breach: facts, effects and remedial action – also if it is not notified.": {
+			"plural": false,
+			"fundstellen": [
+				"lib/Service/Profile.php:279"
+			]
+		},
+		"done": {
+			"plural": false,
+			"fundstellen": [
+				"src/cockpit/VorfallAnsicht.vue:74"
+			]
+		},
+		"Download": {
+			"plural": false,
+			"fundstellen": [
+				"src/cockpit/Handbuch.vue:219"
+			]
+		},
+		"Due": {
+			"plural": false,
+			"fundstellen": [
+				"templates/bericht.php:85",
+				"templates/bericht.php:99"
+			]
+		},
+		"due {tag}": {
+			"plural": false,
+			"fundstellen": [
+				"src/cockpit/Massnahmen.vue:52"
+			]
+		},
+		"due {zeit}": {
+			"plural": false,
+			"fundstellen": [
+				"src/cockpit/VorfallAnsicht.vue:80"
+			]
+		},
+		"Due date (optional)": {
+			"plural": false,
+			"fundstellen": [
+				"src/cockpit/Massnahmen.vue:87"
+			]
+		},
+		"Earlier acknowledgements": {
+			"plural": false,
+			"fundstellen": [
+				"templates/bericht.php:133"
+			]
+		},
+		"Early warning": {
+			"plural": false,
+			"fundstellen": [
+				"lib/Service/Profile.php:229"
+			]
+		},
+		"Edit": {
+			"plural": false,
+			"fundstellen": [
+				"src/cockpit/Handbuch.vue:54",
+				"src/cockpit/VorfallAnsicht.vue:16"
+			]
+		},
+		"Edit entry": {
+			"plural": false,
+			"fundstellen": [
+				"src/cockpit/Register.vue:75"
+			]
+		},
+		"Edit incident": {
+			"plural": false,
+			"fundstellen": [
+				"src/cockpit/VorfallAnsicht.vue:146"
+			]
+		},
+		"Edit measure": {
+			"plural": false,
+			"fundstellen": [
+				"src/cockpit/Massnahmen.vue:62"
+			]
+		},
+		"Emergency handbook": {
+			"plural": false,
+			"fundstellen": [
+				"src/App.vue:101",
+				"src/cockpit/Handbuch.vue:9",
+				"src/cockpit/Handbuch.vue:378",
+				"src/cockpit/Handbuch.vue:387",
+				"src/cockpit/Protokoll.vue:98",
+				"templates/handbuch.php:19",
+				"templates/handbuch.php:26"
+			]
+		},
+		"emergency handbook last reviewed": {
+			"plural": false,
+			"fundstellen": [
+				"src/cockpit/Uebersicht.vue:64"
+			]
+		},
+		"Emergency handbook last reviewed": {
+			"plural": false,
+			"fundstellen": [
+				"templates/bericht.php:59"
+			]
+		},
+		"Emergency handbook templates": {
+			"plural": false,
+			"fundstellen": [
+				"src/cockpit/Einrichtung.vue:217"
+			]
+		},
+		"Emergency handbook with annual review and offline copy": {
+			"plural": false,
+			"fundstellen": [
+				"lib/Plus/Funktionen.php:32"
+			]
+		},
+		"Encrypted offline copy": {
+			"plural": false,
+			"fundstellen": [
+				"src/cockpit/Handbuch.vue:19",
+				"src/cockpit/Handbuch.vue:205"
+			]
+		},
+		"Encrypting …": {
+			"plural": false,
+			"fundstellen": [
+				"src/cockpit/Handbuch.vue:219"
+			]
+		},
+		"Enter the details of your organisation": {
+			"plural": false,
+			"fundstellen": [
+				"src/cockpit/Uebersicht.vue:140"
+			]
+		},
+		"essential entity (own assessment)": {
+			"plural": false,
+			"fundstellen": [
+				"src/cockpit/Einrichtung.vue:140",
+				"templates/bericht.php:24"
+			]
+		},
+		"EU (general)": {
+			"plural": false,
+			"fundstellen": [
+				"src/cockpit/Uebersicht.vue:129"
+			]
+		},
+		"EU: NIS2 Directive, Article 23 (general)": {
+			"plural": false,
+			"fundstellen": [
+				"lib/Service/Profile.php:223"
+			]
+		},
+		"Evidence (where is it documented?)": {
+			"plural": false,
+			"fundstellen": [
+				"src/cockpit/Massnahmen.vue:97"
+			]
+		},
+		"expired": {
+			"plural": false,
+			"fundstellen": [
+				"src/cockpit/Einrichtung.vue:226"
+			]
+		},
+		"Export": {
+			"plural": false,
+			"fundstellen": [
+				"src/cockpit/Protokoll.vue:102"
+			]
+		},
+		"Export all data (JSON)": {
+			"plural": false,
+			"fundstellen": [
+				"src/cockpit/Einrichtung.vue:14"
+			]
+		},
+		"Fetch maintained content now": {
+			"plural": false,
+			"fundstellen": [
+				"src/cockpit/Einrichtung.vue:109"
+			]
+		},
+		"Filter": {
+			"plural": false,
+			"fundstellen": [
+				"src/cockpit/Massnahmen.vue:16"
+			]
+		},
+		"Final report": {
+			"plural": false,
+			"fundstellen": [
+				"lib/Service/Profile.php:243"
+			]
+		},
+		"from catalogue": {
+			"plural": false,
+			"fundstellen": [
+				"src/cockpit/Massnahmen.vue:54"
+			]
+		},
+		"From catalogue": {
+			"plural": false,
+			"fundstellen": [
+				"src/cockpit/Massnahmen.vue:20"
+			]
+		},
+		"GDPR: personal data breach (Articles 33 and 34)": {
+			"plural": false,
+			"fundstellen": [
+				"lib/Service/Profile.php:262"
+			]
+		},
+		"General steps of the directive. National laws can differ in details. Deadlines run from the moment you became aware of the significant incident.": {
+			"plural": false,
+			"fundstellen": [
+				"lib/Service/Profile.php:227"
+			]
+		},
+		"Germany": {
+			"plural": false,
+			"fundstellen": [
+				"src/cockpit/Einrichtung.vue:134",
+				"src/cockpit/Uebersicht.vue:129"
+			]
+		},
+		"Group title": {
+			"plural": false,
+			"fundstellen": [
+				"src/cockpit/Handbuch.vue:126"
+			]
+		},
+		"groups changed": {
+			"plural": false,
+			"fundstellen": [
+				"src/cockpit/Protokoll.vue:125"
+			]
+		},
+		"Groups that may edit": {
+			"plural": false,
+			"fundstellen": [
+				"src/Einstellungen.vue:15"
+			]
+		},
+		"Groups that may only read (for example management)": {
+			"plural": false,
+			"fundstellen": [
+				"src/Einstellungen.vue:20"
+			]
+		},
+		"h": {
+			"plural": false,
+			"fundstellen": [
+				"src/cockpit/texte.ts:52"
+			]
+		},
+		"handbook reviewed": {
+			"plural": false,
+			"fundstellen": [
+				"src/cockpit/Protokoll.vue:122"
+			]
+		},
+		"Handling of security incidents": {
+			"plural": false,
+			"fundstellen": [
+				"lib/Service/MassnahmenDienst.php:48"
+			]
+		},
+		"high criticality": {
+			"plural": false,
+			"fundstellen": [
+				"src/cockpit/texte.ts:45"
+			]
+		},
+		"high risk": {
+			"plural": false,
+			"fundstellen": [
+				"src/cockpit/texte.ts:43"
+			]
+		},
+		"high risks": {
+			"plural": false,
+			"fundstellen": [
+				"src/cockpit/Uebersicht.vue:60",
+				"templates/bericht.php:51"
+			]
+		},
+		"High risks": {
+			"plural": false,
+			"fundstellen": [
+				"templates/bericht.php:115"
+			]
+		},
+		"Human resources security, access control and asset management": {
+			"plural": false,
+			"fundstellen": [
+				"lib/Service/MassnahmenDienst.php:55"
+			]
+		},
+		"Impact": {
+			"plural": false,
+			"fundstellen": [
+				"src/cockpit/Register.vue:138"
+			]
+		},
+		"implemented": {
+			"plural": false,
+			"fundstellen": [
+				"src/cockpit/texte.ts:13",
+				"templates/bericht.php:17"
+			]
+		},
+		"important entity (own assessment)": {
+			"plural": false,
+			"fundstellen": [
+				"src/cockpit/Einrichtung.vue:141",
+				"templates/bericht.php:25"
+			]
+		},
+		"Important systems, service providers in your supply chain and the risks you see.": {
+			"plural": false,
+			"fundstellen": [
+				"src/cockpit/Register.vue:10"
+			]
+		},
+		"in place": {
+			"plural": false,
+			"fundstellen": [
+				"src/cockpit/Oesterreich.vue:89"
+			]
+		},
+		"in progress": {
+			"plural": false,
+			"fundstellen": [
+				"src/cockpit/texte.ts:12",
+				"templates/bericht.php:18"
+			]
+		},
+		"Incident": {
+			"plural": false,
+			"fundstellen": [
+				"src/cockpit/Protokoll.vue:95",
+				"src/cockpit/Vorfaelle.vue:32"
+			]
+		},
+		"Incident clock for security incidents and data breaches. The deadlines come from the selected profile.": {
+			"plural": false,
+			"fundstellen": [
+				"src/cockpit/Vorfaelle.vue:15"
+			]
+		},
+		"Incident notification": {
+			"plural": false,
+			"fundstellen": [
+				"lib/Service/Profile.php:235"
+			]
+		},
+		"Incidents": {
+			"plural": false,
+			"fundstellen": [
+				"src/App.vue:98",
+				"src/cockpit/Vorfaelle.vue:14",
+				"templates/bericht.php:123"
+			]
+		},
+		"incidents in the last 12 months": {
+			"plural": false,
+			"fundstellen": [
+				"templates/bericht.php:52"
+			]
+		},
+		"Including measures to mitigate possible adverse effects.": {
+			"plural": false,
+			"fundstellen": [
+				"lib/Service/Profile.php:273"
+			]
+		},
+		"Including severity and impact.": {
+			"plural": false,
+			"fundstellen": [
+				"lib/Service/Profile.php:246"
+			]
+		},
+		"Indicators of compromise": {
+			"plural": false,
+			"fundstellen": [
+				"lib/Service/Profile.php:239"
+			]
+		},
+		"Information to the persons concerned": {
+			"plural": false,
+			"fundstellen": [
+				"lib/Service/Profile.php:276"
+			]
+		},
+		"Initial assessment": {
+			"plural": false,
+			"fundstellen": [
+				"lib/Service/Profile.php:238"
+			]
+		},
+		"Intermediate report on request": {
+			"plural": false,
+			"fundstellen": [
+				"lib/Service/Profile.php:241"
+			]
+		},
+		"Internal description": {
+			"plural": false,
+			"fundstellen": [
+				"src/cockpit/VorfallAnsicht.vue:141"
+			]
+		},
+		"Internal documentation": {
+			"plural": false,
+			"fundstellen": [
+				"lib/Service/Profile.php:278"
+			]
+		},
+		"Internal note": {
+			"plural": false,
+			"fundstellen": [
+				"src/cockpit/VorfallAnsicht.vue:109"
+			]
+		},
+		"invalid": {
+			"plural": false,
+			"fundstellen": [
+				"src/cockpit/Einrichtung.vue:229"
+			]
+		},
+		"Items (one per line)": {
+			"plural": false,
+			"fundstellen": [
+				"src/cockpit/Handbuch.vue:128"
+			]
+		},
+		"Keep a current copy outside your own IT (printed or as an encrypted file), so that it is available even if all systems fail.": {
+			"plural": false,
+			"fundstellen": [
+				"templates/handbuch.php:58"
+			]
+		},
+		"Kind (for example server, application)": {
+			"plural": false,
+			"fundstellen": [
+				"src/cockpit/Register.vue:93"
+			]
+		},
+		"Last cybersecurity training of the management": {
+			"plural": false,
+			"fundstellen": [
+				"templates/bericht.php:58"
+			]
+		},
+		"Last fetched": {
+			"plural": false,
+			"fundstellen": [
+				"src/cockpit/Einrichtung.vue:93"
+			]
+		},
+		"Last recorded on {tag}": {
+			"plural": false,
+			"fundstellen": [
+				"src/cockpit/Bericht.vue:39"
+			]
+		},
+		"Last reviewed": {
+			"plural": false,
+			"fundstellen": [
+				"src/cockpit/Register.vue:126"
+			]
+		},
+		"Last reviewed on {tag}": {
+			"plural": false,
+			"fundstellen": [
+				"src/cockpit/Handbuch.vue:11"
+			]
+		},
+		"last reviewed: %s": {
+			"plural": false,
+			"fundstellen": [
+				"templates/handbuch.php:27"
+			]
+		},
+		"Last training of management": {
+			"plural": false,
+			"fundstellen": [
+				"src/cockpit/Einrichtung.vue:58"
+			]
+		},
+		"Likelihood": {
+			"plural": false,
+			"fundstellen": [
+				"src/cockpit/Register.vue:132"
+			]
+		},
+		"likely": {
+			"plural": false,
+			"fundstellen": [
+				"src/cockpit/Register.vue:224"
+			]
+		},
+		"Likely consequences": {
+			"plural": false,
+			"fundstellen": [
+				"lib/Service/Profile.php:272"
+			]
+		},
+		"List important systems and service providers": {
+			"plural": false,
+			"fundstellen": [
+				"src/cockpit/Uebersicht.vue:146"
+			]
+		},
+		"Location": {
+			"plural": false,
+			"fundstellen": [
+				"src/cockpit/Register.vue:97"
+			]
+		},
+		"low criticality": {
+			"plural": false,
+			"fundstellen": [
+				"src/cockpit/texte.ts:45"
+			]
+		},
+		"low risk": {
+			"plural": false,
+			"fundstellen": [
+				"src/cockpit/texte.ts:43"
+			]
+		},
+		"Maintained catalogue of measures": {
+			"plural": false,
+			"fundstellen": [
+				"lib/Plus/Funktionen.php:29"
+			]
+		},
+		"Maintained content": {
+			"plural": false,
+			"fundstellen": [
+				"src/cockpit/Einrichtung.vue:83"
+			]
+		},
+		"Maintained content fetched.": {
+			"plural": false,
+			"fundstellen": [
+				"src/cockpit/Einrichtung.vue:243"
+			]
+		},
+		"Maintained deadline profiles and reporting aids": {
+			"plural": false,
+			"fundstellen": [
+				"lib/Plus/Funktionen.php:30"
+			]
+		},
+		"Management board (name, signature)": {
+			"plural": false,
+			"fundstellen": [
+				"templates/bericht.php:142"
+			]
+		},
+		"Management bodies are responsible for approving and overseeing the risk management measures. Record when the report was presented – for example in the management meeting.": {
+			"plural": false,
+			"fundstellen": [
+				"src/cockpit/Bericht.vue:23"
+			]
+		},
+		"management has taken note": {
+			"plural": false,
+			"fundstellen": [
+				"src/cockpit/Protokoll.vue:121"
+			]
+		},
+		"Management has taken note": {
+			"plural": false,
+			"fundstellen": [
+				"src/cockpit/Bericht.vue:21"
+			]
+		},
+		"Management report": {
+			"plural": false,
+			"fundstellen": [
+				"src/App.vue:102"
+			]
+		},
+		"management training recorded": {
+			"plural": false,
+			"fundstellen": [
+				"src/cockpit/Protokoll.vue:123"
+			]
+		},
+		"Mark as not done": {
+			"plural": false,
+			"fundstellen": [
+				"src/cockpit/VorfallAnsicht.vue:129"
+			]
+		},
+		"Mark as submitted": {
+			"plural": false,
+			"fundstellen": [
+				"src/cockpit/VorfallAnsicht.vue:126"
+			]
+		},
+		"Measure": {
+			"plural": false,
+			"fundstellen": [
+				"src/cockpit/Massnahmen.vue:68",
+				"src/cockpit/Protokoll.vue:96",
+				"templates/bericht.php:85",
+				"templates/bericht.php:99"
+			]
+		},
+		"Measures": {
+			"plural": false,
+			"fundstellen": [
+				"src/App.vue:99",
+				"src/cockpit/Massnahmen.vue:9"
+			]
+		},
+		"Measures applied and ongoing.": {
+			"plural": false,
+			"fundstellen": [
+				"lib/Service/Profile.php:248"
+			]
+		},
+		"Measures by area": {
+			"plural": false,
+			"fundstellen": [
+				"src/cockpit/Uebersicht.vue:70"
+			]
+		},
+		"Measures by area (Article 21 NIS2 Directive)": {
+			"plural": false,
+			"fundstellen": [
+				"templates/bericht.php:64"
+			]
+		},
+		"measures overdue": {
+			"plural": false,
+			"fundstellen": [
+				"src/cockpit/Uebersicht.vue:56",
+				"templates/bericht.php:50"
+			]
+		},
+		"Measures taken or proposed": {
+			"plural": false,
+			"fundstellen": [
+				"lib/Service/Profile.php:273"
+			]
+		},
+		"medium criticality": {
+			"plural": false,
+			"fundstellen": [
+				"src/cockpit/texte.ts:45"
+			]
+		},
+		"medium risk": {
+			"plural": false,
+			"fundstellen": [
+				"src/cockpit/texte.ts:43"
+			]
+		},
+		"min": {
+			"plural": false,
+			"fundstellen": [
+				"src/cockpit/texte.ts:52"
+			]
+		},
+		"missing": {
+			"plural": false,
+			"fundstellen": [
+				"src/cockpit/Handbuch.vue:78"
+			]
+		},
+		"Mitigation measures": {
+			"plural": false,
+			"fundstellen": [
+				"lib/Service/Profile.php:248"
+			]
+		},
+		"Move down": {
+			"plural": false,
+			"fundstellen": [
+				"src/cockpit/Handbuch.vue:49"
+			]
+		},
+		"Move up": {
+			"plural": false,
+			"fundstellen": [
+				"src/cockpit/Handbuch.vue:43"
+			]
+		},
+		"Multi-factor authentication and secure communication": {
+			"plural": false,
+			"fundstellen": [
+				"lib/Service/MassnahmenDienst.php:56"
+			]
+		},
+		"Name": {
+			"plural": false,
+			"fundstellen": [
+				"src/cockpit/Handbuch.vue:68",
+				"src/cockpit/Handbuch.vue:112",
+				"src/cockpit/Handbuch.vue:392",
+				"src/cockpit/Register.vue:38",
+				"src/cockpit/Register.vue:81",
+				"templates/handbuch.php:42"
+			]
+		},
+		"Name of the organisation": {
+			"plural": false,
+			"fundstellen": [
+				"src/cockpit/Einrichtung.vue:23"
+			]
+		},
+		"National CSIRT or competent authority of your country": {
+			"plural": false,
+			"fundstellen": [
+				"lib/Service/Profile.php:225"
+			]
+		},
+		"Nature of the breach": {
+			"plural": false,
+			"fundstellen": [
+				"lib/Service/Profile.php:271"
+			]
+		},
+		"New checklist": {
+			"plural": false,
+			"fundstellen": [
+				"src/cockpit/Handbuch.vue:181"
+			]
+		},
+		"New measure": {
+			"plural": false,
+			"fundstellen": [
+				"src/cockpit/Massnahmen.vue:23",
+				"src/cockpit/Massnahmen.vue:62"
+			]
+		},
+		"New risk": {
+			"plural": false,
+			"fundstellen": [
+				"src/cockpit/Register.vue:229"
+			]
+		},
+		"New service provider": {
+			"plural": false,
+			"fundstellen": [
+				"src/cockpit/Register.vue:229"
+			]
+		},
+		"New system": {
+			"plural": false,
+			"fundstellen": [
+				"src/cockpit/Register.vue:229"
+			]
+		},
+		"New text": {
+			"plural": false,
+			"fundstellen": [
+				"src/cockpit/Handbuch.vue:175"
+			]
+		},
+		"Next deadline": {
+			"plural": false,
+			"fundstellen": [
+				"src/cockpit/Vorfaelle.vue:34"
+			]
+		},
+		"Next steps": {
+			"plural": false,
+			"fundstellen": [
+				"src/cockpit/Uebersicht.vue:92"
+			]
+		},
+		"NIS2 Cockpit": {
+			"plural": false,
+			"fundstellen": [
+				"lib/AppInfo/Application.php:72",
+				"lib/Notification/Hinweise.php:45",
+				"lib/Settings/AdminSection.php:35",
+				"src/App.vue:7",
+				"src/cockpit/Uebersicht.vue:9",
+				"templates/bericht.php:41",
+				"templates/handbuch.php:25",
+				"appinfo/info.xml:9"
+			]
+		},
+		"no fixed deadline": {
+			"plural": false,
+			"fundstellen": [
+				"src/cockpit/VorfallAnsicht.vue:83",
+				"src/cockpit/texte.ts:49",
+				"src/cockpit/texte.ts:85"
+			]
+		},
+		"No incidents recorded. When something happens, start the clock here – it shows which report is due when.": {
+			"plural": false,
+			"fundstellen": [
+				"src/cockpit/Vorfaelle.vue:27"
+			]
+		},
+		"No later than one month after the incident notification. If the incident is still ongoing then, a progress report instead and the final report within one month after handling it.": {
+			"plural": false,
+			"fundstellen": [
+				"lib/Service/Profile.php:244"
+			]
+		},
+		"No measures yet. Start with the measures you already have in place – that is often more than you think.": {
+			"plural": false,
+			"fundstellen": [
+				"src/cockpit/Massnahmen.vue:32"
+			]
+		},
+		"No open deadline": {
+			"plural": false,
+			"fundstellen": [
+				"src/cockpit/Uebersicht.vue:31"
+			]
+		},
+		"No open measures.": {
+			"plural": false,
+			"fundstellen": [
+				"templates/bericht.php:96"
+			]
+		},
+		"No risks yet. What could stop your services – and what do you do about it?": {
+			"plural": false,
+			"fundstellen": [
+				"src/cockpit/Register.vue:233"
+			]
+		},
+		"No service providers yet. List those whose failure would affect your services.": {
+			"plural": false,
+			"fundstellen": [
+				"src/cockpit/Register.vue:232"
+			]
+		},
+		"No systems yet. Start with the systems your most important services depend on.": {
+			"plural": false,
+			"fundstellen": [
+				"src/cockpit/Register.vue:231"
+			]
+		},
+		"not applicable": {
+			"plural": false,
+			"fundstellen": [
+				"src/cockpit/Oesterreich.vue:92",
+				"src/cockpit/texte.ts:14",
+				"templates/bericht.php:20"
+			]
+		},
+		"not assessed": {
+			"plural": false,
+			"fundstellen": [
+				"src/cockpit/Oesterreich.vue:88",
+				"src/cockpit/Register.vue:221",
+				"src/cockpit/texte.ts:40"
+			]
+		},
+		"not covered (own assessment)": {
+			"plural": false,
+			"fundstellen": [
+				"templates/bericht.php:26"
+			]
+		},
+		"not covered, working on a voluntary basis": {
+			"plural": false,
+			"fundstellen": [
+				"src/cockpit/Einrichtung.vue:142"
+			]
+		},
+		"not decided": {
+			"plural": false,
+			"fundstellen": [
+				"src/cockpit/Register.vue:242"
+			]
+		},
+		"not fetched yet": {
+			"plural": false,
+			"fundstellen": [
+				"src/cockpit/Einrichtung.vue:228"
+			]
+		},
+		"Not found.": {
+			"plural": false,
+			"fundstellen": [
+				"src/cockpit/api.ts:64"
+			]
+		},
+		"not in place": {
+			"plural": false,
+			"fundstellen": [
+				"src/cockpit/Oesterreich.vue:91"
+			]
+		},
+		"not in your plan": {
+			"plural": false,
+			"fundstellen": [
+				"src/cockpit/Einrichtung.vue:227"
+			]
+		},
+		"not recorded": {
+			"plural": false,
+			"fundstellen": [
+				"templates/bericht.php:57",
+				"templates/bericht.php:58",
+				"templates/bericht.php:59",
+				"templates/handbuch.php:27"
+			]
+		},
+		"Not recorded yet.": {
+			"plural": false,
+			"fundstellen": [
+				"src/cockpit/Bericht.vue:42"
+			]
+		},
+		"Not reviewed yet": {
+			"plural": false,
+			"fundstellen": [
+				"src/cockpit/Handbuch.vue:11"
+			]
+		},
+		"not significant – no report planned": {
+			"plural": false,
+			"fundstellen": [
+				"src/cockpit/texte.ts:22"
+			]
+		},
+		"not yet assessed": {
+			"plural": false,
+			"fundstellen": [
+				"src/cockpit/texte.ts:20",
+				"templates/bericht.php:23"
+			]
+		},
+		"not yet clarified": {
+			"plural": false,
+			"fundstellen": [
+				"src/cockpit/Einrichtung.vue:139"
+			]
+		},
+		"Not yet implemented": {
+			"plural": false,
+			"fundstellen": [
+				"src/cockpit/Massnahmen.vue:193"
+			]
+		},
+		"Note": {
+			"plural": false,
+			"fundstellen": [
+				"src/cockpit/Oesterreich.vue:65"
+			]
+		},
+		"Note (optional, for example who took part)": {
+			"plural": false,
+			"fundstellen": [
+				"src/cockpit/Handbuch.vue:191"
+			]
+		},
+		"Note (where is it documented?)": {
+			"plural": false,
+			"fundstellen": [
+				"src/cockpit/Oesterreich.vue:45"
+			]
+		},
+		"Notes": {
+			"plural": false,
+			"fundstellen": [
+				"src/cockpit/Einrichtung.vue:69",
+				"src/cockpit/Register.vue:158"
+			]
+		},
+		"Nothing recorded yet.": {
+			"plural": false,
+			"fundstellen": [
+				"src/cockpit/Protokoll.vue:16"
+			]
+		},
+		"Nothing urgent. Keep the entries up to date.": {
+			"plural": false,
+			"fundstellen": [
+				"src/cockpit/Uebersicht.vue:98"
+			]
+		},
+		"Notification is not needed if the breach is unlikely to result in a risk to the rights and freedoms of natural persons. Document the reasoning in any case.": {
+			"plural": false,
+			"fundstellen": [
+				"lib/Service/Profile.php:266"
+			]
+		},
+		"Notification to the supervisory authority": {
+			"plural": false,
+			"fundstellen": [
+				"lib/Service/Profile.php:268"
+			]
+		},
+		"of applicable measures implemented": {
+			"plural": false,
+			"fundstellen": [
+				"src/cockpit/Uebersicht.vue:51",
+				"templates/bericht.php:49"
+			]
+		},
+		"One page for the managing director: status of the measures, open risks, incidents of the last twelve months and what is overdue.": {
+			"plural": false,
+			"fundstellen": [
+				"src/cockpit/Bericht.vue:10"
+			]
+		},
+		"only if needed": {
+			"plural": false,
+			"fundstellen": [
+				"src/cockpit/VorfallAnsicht.vue:68"
+			]
+		},
+		"Only if the CSIRT or authority asks for it.": {
+			"plural": false,
+			"fundstellen": [
+				"lib/Service/Profile.php:242"
+			]
+		},
+		"Only open the file from safe storage: whoever can replace the file could capture the password when it is entered.": {
+			"plural": false,
+			"fundstellen": [
+				"src/cockpit/Handbuch.vue:208"
+			]
+		},
+		"open": {
+			"plural": false,
+			"fundstellen": [
+				"src/cockpit/Vorfaelle.vue:60",
+				"src/cockpit/texte.ts:11",
+				"templates/bericht.php:19"
+			]
+		},
+		"Open": {
+			"plural": false,
+			"fundstellen": [
+				"src/cockpit/Handbuch.vue:389"
+			]
+		},
+		"Open measures": {
+			"plural": false,
+			"fundstellen": [
+				"templates/bericht.php:94"
+			]
+		},
+		"Open report": {
+			"plural": false,
+			"fundstellen": [
+				"src/cockpit/Bericht.vue:14"
+			]
+		},
+		"Or an empty section": {
+			"plural": false,
+			"fundstellen": [
+				"src/cockpit/Handbuch.vue:173"
+			]
+		},
+		"order changed": {
+			"plural": false,
+			"fundstellen": [
+				"src/cockpit/Protokoll.vue:124"
+			]
+		},
+		"Organisation": {
+			"plural": false,
+			"fundstellen": [
+				"src/App.vue:25",
+				"src/cockpit/Einrichtung.vue:9",
+				"src/cockpit/Protokoll.vue:100",
+				"templates/bericht.php:43",
+				"templates/handbuch.php:27"
+			]
+		},
+		"Other EU country": {
+			"plural": false,
+			"fundstellen": [
+				"src/cockpit/Einrichtung.vue:136"
+			]
+		},
+		"Overdue": {
+			"plural": false,
+			"fundstellen": [
+				"src/cockpit/Massnahmen.vue:193"
+			]
+		},
+		"overdue by {dauer}": {
+			"plural": false,
+			"fundstellen": [
+				"src/cockpit/texte.ts:59"
+			]
+		},
+		"Overdue measures": {
+			"plural": false,
+			"fundstellen": [
+				"templates/bericht.php:83"
+			]
+		},
+		"Overview": {
+			"plural": false,
+			"fundstellen": [
+				"src/App.vue:97"
+			]
+		},
+		"Own assessment": {
+			"plural": false,
+			"fundstellen": [
+				"src/cockpit/VorfallAnsicht.vue:160"
+			]
+		},
+		"Own classification": {
+			"plural": false,
+			"fundstellen": [
+				"src/cockpit/Einrichtung.vue:39"
+			]
+		},
+		"Owner": {
+			"plural": false,
+			"fundstellen": [
+				"src/cockpit/Register.vue:40",
+				"templates/bericht.php:85",
+				"templates/bericht.php:99"
+			]
+		},
+		"Owner (user ID, optional)": {
+			"plural": false,
+			"fundstellen": [
+				"src/cockpit/Massnahmen.vue:83",
+				"src/cockpit/Register.vue:90"
+			]
+		},
+		"partly": {
+			"plural": false,
+			"fundstellen": [
+				"src/cockpit/Oesterreich.vue:90"
+			]
+		},
+		"Password": {
+			"plural": false,
+			"fundstellen": [
+				"src/cockpit/Handbuch.vue:388"
+			]
+		},
+		"Password (at least 12 characters)": {
+			"plural": false,
+			"fundstellen": [
+				"src/cockpit/Handbuch.vue:211"
+			]
+		},
+		"Personal data breaches (last 12 months)": {
+			"plural": false,
+			"fundstellen": [
+				"templates/bericht.php:126"
+			]
+		},
+		"Please check the field “{feld}”.": {
+			"plural": false,
+			"fundstellen": [
+				"src/cockpit/api.ts:57"
+			]
+		},
+		"Please check your input.": {
+			"plural": false,
+			"fundstellen": [
+				"src/cockpit/api.ts:58"
+			]
+		},
+		"point assessed": {
+			"plural": false,
+			"fundstellen": [
+				"src/cockpit/Protokoll.vue:109"
+			]
+		},
+		"points assessed": {
+			"plural": false,
+			"fundstellen": [
+				"src/cockpit/Oesterreich.vue:29"
+			]
+		},
+		"possible": {
+			"plural": false,
+			"fundstellen": [
+				"src/cockpit/Register.vue:223"
+			]
+		},
+		"Possible cross-border impact?": {
+			"plural": false,
+			"fundstellen": [
+				"lib/Service/Profile.php:233"
+			]
+		},
+		"Prepare the report in the cockpit and submit it through the reporting channel of the authority. Record the submission in the cockpit afterwards.": {
+			"plural": false,
+			"fundstellen": [
+				"lib/Notification/Hinweise.php:83"
+			]
+		},
+		"Print": {
+			"plural": false,
+			"fundstellen": [
+				"src/cockpit/Handbuch.vue:16"
+			]
+		},
+		"printed on %s": {
+			"plural": false,
+			"fundstellen": [
+				"templates/handbuch.php:27"
+			]
+		},
+		"provisionally": {
+			"plural": false,
+			"fundstellen": [
+				"src/cockpit/VorfallAnsicht.vue:80"
+			]
+		},
+		"rare": {
+			"plural": false,
+			"fundstellen": [
+				"src/cockpit/Register.vue:222"
+			]
+		},
+		"Reachable": {
+			"plural": false,
+			"fundstellen": [
+				"src/cockpit/Handbuch.vue:70",
+				"src/cockpit/Handbuch.vue:114",
+				"src/cockpit/Handbuch.vue:394",
+				"templates/handbuch.php:42"
+			]
+		},
+		"Record": {
+			"plural": false,
+			"fundstellen": [
+				"src/cockpit/Bericht.vue:29"
+			]
+		},
+		"Record incident": {
+			"plural": false,
+			"fundstellen": [
+				"src/cockpit/Uebersicht.vue:14",
+				"src/cockpit/Vorfaelle.vue:19",
+				"src/cockpit/Vorfaelle.vue:69"
+			]
+		},
+		"Record review": {
+			"plural": false,
+			"fundstellen": [
+				"src/cockpit/Handbuch.vue:22",
+				"src/cockpit/Handbuch.vue:189",
+				"src/cockpit/Handbuch.vue:199"
+			]
+		},
+		"Record the cybersecurity training of the management": {
+			"plural": false,
+			"fundstellen": [
+				"src/cockpit/Uebersicht.vue:152"
+			]
+		},
+		"Record your first security measures": {
+			"plural": false,
+			"fundstellen": [
+				"src/cockpit/Uebersicht.vue:143"
+			]
+		},
+		"reduce": {
+			"plural": false,
+			"fundstellen": [
+				"src/cockpit/Register.vue:243"
+			]
+		},
+		"Reference of the authority (optional)": {
+			"plural": false,
+			"fundstellen": [
+				"src/cockpit/VorfallAnsicht.vue:105"
+			]
+		},
+		"Register": {
+			"plural": false,
+			"fundstellen": [
+				"src/App.vue:100",
+				"src/cockpit/Protokoll.vue:97",
+				"src/cockpit/Register.vue:9"
+			]
+		},
+		"Register, security measures and an incident clock for NIS2 in your own Nextcloud": {
+			"plural": false,
+			"fundstellen": [
+				"appinfo/info.xml:10"
+			]
+		},
+		"Registered with the authority on": {
+			"plural": false,
+			"fundstellen": [
+				"src/cockpit/Einrichtung.vue:49"
+			]
+		},
+		"Registration number (optional)": {
+			"plural": false,
+			"fundstellen": [
+				"src/cockpit/Einrichtung.vue:52"
+			]
+		},
+		"Registration with the authority": {
+			"plural": false,
+			"fundstellen": [
+				"templates/bericht.php:57"
+			]
+		},
+		"Remove": {
+			"plural": false,
+			"fundstellen": [
+				"src/cockpit/Handbuch.vue:116"
+			]
+		},
+		"Reopen": {
+			"plural": false,
+			"fundstellen": [
+				"src/cockpit/VorfallAnsicht.vue:22"
+			]
+		},
+		"Repeat password": {
+			"plural": false,
+			"fundstellen": [
+				"src/cockpit/Handbuch.vue:215"
+			]
+		},
+		"Report": {
+			"plural": false,
+			"fundstellen": [
+				"src/cockpit/Protokoll.vue:99"
+			]
+		},
+		"Report for management": {
+			"plural": false,
+			"fundstellen": [
+				"src/cockpit/Bericht.vue:9"
+			]
+		},
+		"Report for the management board": {
+			"plural": false,
+			"fundstellen": [
+				"lib/Plus/Funktionen.php:31",
+				"templates/bericht.php:35",
+				"templates/bericht.php:42"
+			]
+		},
+		"Reporting channel": {
+			"plural": false,
+			"fundstellen": [
+				"src/cockpit/VorfallAnsicht.vue:49"
+			]
+		},
+		"review due": {
+			"plural": false,
+			"fundstellen": [
+				"src/cockpit/Einrichtung.vue:225"
+			]
+		},
+		"Review recorded": {
+			"plural": false,
+			"fundstellen": [
+				"src/cockpit/Handbuch.vue:364"
+			]
+		},
+		"Review the emergency handbook": {
+			"plural": false,
+			"fundstellen": [
+				"src/cockpit/Uebersicht.vue:157"
+			]
+		},
+		"Risk": {
+			"plural": false,
+			"fundstellen": [
+				"src/cockpit/texte.ts:34"
+			]
+		},
+		"Risk analysis and security policies": {
+			"plural": false,
+			"fundstellen": [
+				"lib/Service/MassnahmenDienst.php:47"
+			]
+		},
+		"Risk level": {
+			"plural": false,
+			"fundstellen": [
+				"src/cockpit/Register.vue:39",
+				"src/cockpit/Register.vue:86"
+			]
+		},
+		"Risks": {
+			"plural": false,
+			"fundstellen": [
+				"src/cockpit/Register.vue:237",
+				"templates/bericht.php:112"
+			]
+		},
+		"Risks and supply chain": {
+			"plural": false,
+			"fundstellen": [
+				"templates/bericht.php:108"
+			]
+		},
+		"Role": {
+			"plural": false,
+			"fundstellen": [
+				"src/cockpit/Handbuch.vue:67",
+				"src/cockpit/Handbuch.vue:111",
+				"src/cockpit/Handbuch.vue:391",
+				"templates/handbuch.php:42"
+			]
+		},
+		"Save": {
+			"plural": false,
+			"fundstellen": [
+				"src/Einstellungen.vue:25",
+				"src/cockpit/Einrichtung.vue:77",
+				"src/cockpit/Handbuch.vue:146",
+				"src/cockpit/Massnahmen.vue:108",
+				"src/cockpit/Register.vue:169",
+				"src/cockpit/VorfallAnsicht.vue:120",
+				"src/cockpit/VorfallAnsicht.vue:174"
+			]
+		},
+		"Save note": {
+			"plural": false,
+			"fundstellen": [
+				"src/cockpit/Oesterreich.vue:65"
+			]
+		},
+		"Saved": {
+			"plural": false,
+			"fundstellen": [
+				"src/Einstellungen.vue:67",
+				"src/cockpit/Einrichtung.vue:204"
+			]
+		},
+		"Sector": {
+			"plural": false,
+			"fundstellen": [
+				"src/cockpit/Einrichtung.vue:33",
+				"templates/bericht.php:56"
+			]
+		},
+		"Security in acquisition, development and maintenance": {
+			"plural": false,
+			"fundstellen": [
+				"lib/Service/MassnahmenDienst.php:51"
+			]
+		},
+		"Security incident": {
+			"plural": false,
+			"fundstellen": [
+				"src/cockpit/Vorfaelle.vue:75",
+				"src/cockpit/texte.ts:27"
+			]
+		},
+		"Security incidents (last 12 months)": {
+			"plural": false,
+			"fundstellen": [
+				"templates/bericht.php:125"
+			]
+		},
+		"Service provided": {
+			"plural": false,
+			"fundstellen": [
+				"src/cockpit/Register.vue:109"
+			]
+		},
+		"Service provider": {
+			"plural": false,
+			"fundstellen": [
+				"src/cockpit/texte.ts:33"
+			]
+		},
+		"Service providers": {
+			"plural": false,
+			"fundstellen": [
+				"src/cockpit/Register.vue:237",
+				"templates/bericht.php:111"
+			]
+		},
+		"Set up an emergency handbook": {
+			"plural": false,
+			"fundstellen": [
+				"src/cockpit/Uebersicht.vue:155"
+			]
+		},
+		"Settings": {
+			"plural": false,
+			"fundstellen": [
+				"src/cockpit/Protokoll.vue:101"
+			]
+		},
+		"Several words are easy to remember and hard to guess, for example four random words.": {
+			"plural": false,
+			"fundstellen": [
+				"src/cockpit/Handbuch.vue:213"
+			]
+		},
+		"Severity and impact as far as known today.": {
+			"plural": false,
+			"fundstellen": [
+				"lib/Service/Profile.php:238"
+			]
+		},
+		"Short title": {
+			"plural": false,
+			"fundstellen": [
+				"src/cockpit/Vorfaelle.vue:82",
+				"src/cockpit/VorfallAnsicht.vue:152"
+			]
+		},
+		"Show older entries": {
+			"plural": false,
+			"fundstellen": [
+				"src/cockpit/Protokoll.vue:48"
+			]
+		},
+		"significant – reporting obligation assumed": {
+			"plural": false,
+			"fundstellen": [
+				"src/cockpit/texte.ts:21"
+			]
+		},
+		"Something went wrong. Please try again.": {
+			"plural": false,
+			"fundstellen": [
+				"src/cockpit/api.ts:70"
+			]
+		},
+		"Start clock": {
+			"plural": false,
+			"fundstellen": [
+				"src/cockpit/Vorfaelle.vue:113"
+			]
+		},
+		"Start trial or enter key": {
+			"plural": false,
+			"fundstellen": [
+				"src/cockpit/PlusHinweis.vue:9"
+			]
+		},
+		"Status": {
+			"plural": false,
+			"fundstellen": [
+				"src/cockpit/Einrichtung.vue:91",
+				"src/cockpit/Massnahmen.vue:79",
+				"src/cockpit/Vorfaelle.vue:35",
+				"templates/bericht.php:99"
+			]
+		},
+		"status changed": {
+			"plural": false,
+			"fundstellen": [
+				"src/cockpit/Protokoll.vue:115"
+			]
+		},
+		"Status of {punkt}": {
+			"plural": false,
+			"fundstellen": [
+				"src/cockpit/Oesterreich.vue:55"
+			]
+		},
+		"step marked as done": {
+			"plural": false,
+			"fundstellen": [
+				"src/cockpit/Protokoll.vue:117"
+			]
+		},
+		"step marked as not done": {
+			"plural": false,
+			"fundstellen": [
+				"src/cockpit/Protokoll.vue:118"
+			]
+		},
+		"Submit the report yourself through the reporting channel of the authority. The cockpit only prepares the text and records when it was done.": {
+			"plural": false,
+			"fundstellen": [
+				"src/cockpit/VorfallAnsicht.vue:134"
+			]
+		},
+		"Summary": {
+			"plural": false,
+			"fundstellen": [
+				"templates/bericht.php:47"
+			]
+		},
+		"Supply chain security": {
+			"plural": false,
+			"fundstellen": [
+				"lib/Service/MassnahmenDienst.php:50"
+			]
+		},
+		"Suspected unlawful or malicious act?": {
+			"plural": false,
+			"fundstellen": [
+				"lib/Service/Profile.php:232"
+			]
+		},
+		"System": {
+			"plural": false,
+			"fundstellen": [
+				"src/cockpit/texte.ts:32"
+			]
+		},
+		"Systems": {
+			"plural": false,
+			"fundstellen": [
+				"src/cockpit/Register.vue:237",
+				"templates/bericht.php:110"
+			]
+		},
+		"Take over {n}": {
+			"plural": false,
+			"fundstellen": [
+				"src/cockpit/Massnahmen.vue:150"
+			]
+		},
+		"taken over from catalogue": {
+			"plural": false,
+			"fundstellen": [
+				"src/cockpit/Protokoll.vue:116"
+			]
+		},
+		"Text": {
+			"plural": false,
+			"fundstellen": [
+				"src/cockpit/Handbuch.vue:106",
+				"src/cockpit/Handbuch.vue:176"
+			]
+		},
+		"The browser did not allow copying. Select the text and copy it by hand.": {
+			"plural": false,
+			"fundstellen": [
+				"src/cockpit/VorfallAnsicht.vue:287"
+			]
+		},
+		"The catalogue has not been fetched yet. Use “Fetch maintained content now” on the Organisation page.": {
+			"plural": false,
+			"fundstellen": [
+				"src/cockpit/Massnahmen.vue:123"
+			]
+		},
+		"The checklist has not been fetched yet. An administrator can fetch it on the Organisation page.": {
+			"plural": false,
+			"fundstellen": [
+				"src/cockpit/Oesterreich.vue:25"
+			]
+		},
+		"The cockpit does not decide whether your organisation falls under NIS2. Enter your own assessment or that of your advisor; “not yet clarified” is fine.": {
+			"plural": false,
+			"fundstellen": [
+				"src/cockpit/Einrichtung.vue:44"
+			]
+		},
+		"The cockpit helps you organise the work. It does not decide whether your organisation is covered by NIS2 and does not replace legal advice.": {
+			"plural": false,
+			"fundstellen": [
+				"src/cockpit/Uebersicht.vue:102"
+			]
+		},
+		"The copy could not be created in this browser.": {
+			"plural": false,
+			"fundstellen": [
+				"src/cockpit/Handbuch.vue:406"
+			]
+		},
+		"The deadlines run from the moment you became aware. Whether the incident is significant and must be reported is your own assessment – you can record it in the next step.": {
+			"plural": false,
+			"fundstellen": [
+				"src/cockpit/Vorfaelle.vue:100"
+			]
+		},
+		"The emergency handbook has not been reviewed for more than a year": {
+			"plural": false,
+			"fundstellen": [
+				"lib/Notification/Hinweise.php:94"
+			]
+		},
+		"The handbook has no sections yet.": {
+			"plural": false,
+			"fundstellen": [
+				"templates/handbuch.php:31"
+			]
+		},
+		"The handbook is empty. It should answer one question: what do we do when IT fails – and who does it?": {
+			"plural": false,
+			"fundstellen": [
+				"src/cockpit/Handbuch.vue:34"
+			]
+		},
+		"The limit of entries has been reached.": {
+			"plural": false,
+			"fundstellen": [
+				"src/cockpit/api.ts:53"
+			]
+		},
+		"The password is not correct.": {
+			"plural": false,
+			"fundstellen": [
+				"src/cockpit/Handbuch.vue:390"
+			]
+		},
+		"The templates have not been fetched yet. Use “Fetch maintained content now” on the Organisation page.": {
+			"plural": false,
+			"fundstellen": [
+				"src/cockpit/Handbuch.vue:171"
+			]
+		},
+		"The ten areas of Article 21(2) of the NIS2 Directive.": {
+			"plural": false,
+			"fundstellen": [
+				"src/cockpit/Uebersicht.vue:72"
+			]
+		},
+		"This is too much text. Please shorten it.": {
+			"plural": false,
+			"fundstellen": [
+				"src/cockpit/api.ts:50"
+			]
+		},
+		"This needs Plus.": {
+			"plural": false,
+			"fundstellen": [
+				"src/cockpit/api.ts:47"
+			]
+		},
+		"This password is too simple. Use several words or more different characters.": {
+			"plural": false,
+			"fundstellen": [
+				"src/cockpit/Handbuch.vue:213"
+			]
+		},
+		"This report summarises the entries made in the NIS2 Cockpit. It is not an audit and makes no statement about whether legal requirements are met.": {
+			"plural": false,
+			"fundstellen": [
+				"templates/bericht.php:145"
+			]
+		},
+		"Time": {
+			"plural": false,
+			"fundstellen": [
+				"src/cockpit/Protokoll.vue:21"
+			]
+		},
+		"time of a completed step changed": {
+			"plural": false,
+			"fundstellen": [
+				"src/cockpit/Protokoll.vue:119"
+			]
+		},
+		"Title": {
+			"plural": false,
+			"fundstellen": [
+				"src/cockpit/Handbuch.vue:102"
+			]
+		},
+		"Too many requests. Please wait a moment.": {
+			"plural": false,
+			"fundstellen": [
+				"src/cockpit/api.ts:67"
+			]
+		},
+		"transfer (for example insurance)": {
+			"plural": false,
+			"fundstellen": [
+				"src/cockpit/Register.vue:245"
+			]
+		},
+		"Treatment": {
+			"plural": false,
+			"fundstellen": [
+				"src/cockpit/Register.vue:45",
+				"src/cockpit/Register.vue:145"
+			]
+		},
+		"Type": {
+			"plural": false,
+			"fundstellen": [
+				"src/cockpit/Vorfaelle.vue:74"
+			]
+		},
+		"Type of threat or root cause": {
+			"plural": false,
+			"fundstellen": [
+				"lib/Service/Profile.php:247"
+			]
+		},
+		"up to date": {
+			"plural": false,
+			"fundstellen": [
+				"src/cockpit/Einrichtung.vue:224"
+			]
+		},
+		"User": {
+			"plural": false,
+			"fundstellen": [
+				"src/cockpit/Protokoll.vue:22"
+			]
+		},
+		"Version": {
+			"plural": false,
+			"fundstellen": [
+				"src/cockpit/Einrichtung.vue:92"
+			]
+		},
+		"Version {v} of {stand}": {
+			"plural": false,
+			"fundstellen": [
+				"src/cockpit/Massnahmen.vue:121",
+				"src/cockpit/Oesterreich.vue:22"
+			]
+		},
+		"very likely": {
+			"plural": false,
+			"fundstellen": [
+				"src/cockpit/Register.vue:225"
+			]
+		},
+		"What can happen to the persons concerned?": {
+			"plural": false,
+			"fundstellen": [
+				"lib/Service/Profile.php:272"
+			]
+		},
+		"What happened? (internal)": {
+			"plural": false,
+			"fundstellen": [
+				"src/cockpit/Vorfaelle.vue:96",
+				"src/cockpit/VorfallAnsicht.vue:165"
+			]
+		},
+		"What most likely triggered the incident?": {
+			"plural": false,
+			"fundstellen": [
+				"lib/Service/Profile.php:247"
+			]
+		},
+		"Where applicable.": {
+			"plural": false,
+			"fundstellen": [
+				"lib/Service/Profile.php:249"
+			]
+		},
+		"Where available: suspicious addresses, files, checksums, accounts.": {
+			"plural": false,
+			"fundstellen": [
+				"lib/Service/Profile.php:239"
+			]
+		},
+		"Who changed what and when, newest first. Entries cannot be edited or deleted in the app.": {
+			"plural": false,
+			"fundstellen": [
+				"src/cockpit/Protokoll.vue:10"
+			]
+		},
+		"Who may see and edit the cockpit. Without groups, only administrators have access. Incidents and risks are confidential – keep the groups small.": {
+			"plural": false,
+			"fundstellen": [
+				"src/Einstellungen.vue:10"
+			]
+		},
+		"Who, on which occasion (for example: managing director, meeting of 12 March)": {
+			"plural": false,
+			"fundstellen": [
+				"src/cockpit/Bericht.vue:27"
+			]
+		},
+		"With Plus you build the emergency handbook from maintained templates (contacts, crisis team, checklists for ransomware, power or internet failure and more) and record the annual review. Existing sections always stay readable, printable and editable.": {
+			"plural": false,
+			"fundstellen": [
+				"src/cockpit/Handbuch.vue:29"
+			]
+		},
+		"With Plus you can take over measures from a maintained catalogue – sorted by the ten areas, with typical evidence.": {
+			"plural": false,
+			"fundstellen": [
+				"src/cockpit/Massnahmen.vue:27"
+			]
+		},
+		"With Plus you get a printable report for management, and you can record that management has taken note of it.": {
+			"plural": false,
+			"fundstellen": [
+				"src/cockpit/Bericht.vue:18"
+			]
+		},
+		"With Plus you get maintained country profiles (for example Germany and Austria) with reporting aids and the official reporting channel.": {
+			"plural": false,
+			"fundstellen": [
+				"src/cockpit/Vorfaelle.vue:102"
+			]
+		},
+		"With Plus you get the maintained checklist for the Austrian self-declaration, with guidance for each point.": {
+			"plural": false,
+			"fundstellen": [
+				"src/cockpit/Oesterreich.vue:13"
+			]
+		},
+		"With Plus, the cockpit also runs the 72-hour clock for personal data breaches.": {
+			"plural": false,
+			"fundstellen": [
+				"src/cockpit/Vorfaelle.vue:78"
+			]
+		},
+		"With Plus, the cockpit fetches maintained content (deadline profiles, catalogue, templates) once a day, signed by Nexthosting. Without it, the built-in basic version applies.": {
+			"plural": false,
+			"fundstellen": [
+				"src/cockpit/Einrichtung.vue:85"
+			]
+		},
+		"Without the password the copy cannot be opened. Keep the password separately, for example in a sealed envelope.": {
+			"plural": false,
+			"fundstellen": [
+				"src/cockpit/Handbuch.vue:216"
+			]
+		},
+		"Without undue delay and in any case within 24 hours of becoming aware.": {
+			"plural": false,
+			"fundstellen": [
+				"lib/Service/Profile.php:230"
+			]
+		},
+		"Without undue delay and in any case within 72 hours of becoming aware. Updates the early warning and gives an initial assessment.": {
+			"plural": false,
+			"fundstellen": [
+				"lib/Service/Profile.php:236"
+			]
+		},
+		"Without undue delay and where feasible within 72 hours of becoming aware. If later, give the reasons for the delay.": {
+			"plural": false,
+			"fundstellen": [
+				"lib/Service/Profile.php:269"
+			]
+		},
+		"Without undue delay if the breach is likely to result in a high risk to their rights and freedoms.": {
+			"plural": false,
+			"fundstellen": [
+				"lib/Service/Profile.php:277"
+			]
+		},
+		"Yes, no or unclear, with one sentence of reasoning.": {
+			"plural": false,
+			"fundstellen": [
+				"lib/Service/Profile.php:232"
+			]
+		},
+		"You are not allowed to do this.": {
+			"plural": false,
+			"fundstellen": [
+				"src/cockpit/api.ts:61"
+			]
+		},
+		"Your risk management measures with owner, due date and evidence.": {
+			"plural": false,
+			"fundstellen": [
+				"src/cockpit/Massnahmen.vue:10"
+			]
+		}
+	}
+}
