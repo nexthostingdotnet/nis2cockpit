@@ -90,6 +90,57 @@ class Profile {
 		return null;
 	}
 
+	/**
+	 * Kopie eines Profils in der Sprache der aktuellen Person anzeigen. Ein Vorfall speichert beim Anlegen die Texte in
+	 * der damaligen Sprache; bei eingebauten Profilen (EINGEBAUT) kommen Titel, Hilfen und Beschreibungen darum beim
+	 * Anzeigen frisch aus der Übersetzung. Aufbau, Fristen und Bezüge bleiben aus der gespeicherten Kopie, nur Texte
+	 * von Schritten und Feldern, die es im eingebauten Profil gibt, werden ersetzt. Paketprofile bleiben unverändert.
+	 *
+	 * @param Profil|null $kopie
+	 * @return Profil|null
+	 */
+	public function lokalisiert(?array $kopie): ?array {
+		if ($kopie === null || $kopie['quelle'] !== 'eingebaut') {
+			return $kopie;
+		}
+		$l = $this->l10n->get(Application::APP_ID);
+		$frisch = match ($kopie['id']) {
+			'eu-nis2' => $this->euNis2($l),
+			'dsgvo' => $this->dsgvo($l),
+			default => null,
+		};
+		if ($frisch === null) {
+			return $kopie;
+		}
+		$schritte = [];
+		foreach ($frisch['schritte'] as $s) {
+			$schritte[$s['id']] = $s;
+		}
+		foreach ($kopie['schritte'] as $i => $s) {
+			$neu = $schritte[$s['id']] ?? null;
+			if ($neu === null) {
+				continue;
+			}
+			$felder = [];
+			foreach ($neu['felder'] as $f) {
+				$felder[$f['id']] = $f;
+			}
+			foreach ($s['felder'] as $j => $f) {
+				if (isset($felder[$f['id']])) {
+					$kopie['schritte'][$i]['felder'][$j]['titel'] = $felder[$f['id']]['titel'];
+					$kopie['schritte'][$i]['felder'][$j]['hilfe'] = $felder[$f['id']]['hilfe'];
+				}
+			}
+			$kopie['schritte'][$i]['titel'] = $neu['titel'];
+			$kopie['schritte'][$i]['beschreibung'] = $neu['beschreibung'];
+		}
+		foreach (['titel', 'norm', 'stelle', 'hinweis'] as $k) {
+			$kopie[$k] = $frisch[$k];
+		}
+		/** @var Profil */
+		return $kopie;
+	}
+
 	/** Vorschlag nach Land der Einrichtung: gepflegtes Landesprofil, sonst das eingebaute. */
 	public function vorschlag(string $art, string $land, ?string $sprache = null): ?string {
 		$liste = $this->verfuegbar($art, $sprache);

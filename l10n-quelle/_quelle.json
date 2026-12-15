@@ -31,6 +31,12 @@
 				"src/cockpit/texte.ts:90"
 			]
 		},
+		"{used} of {limit} people with a role": {
+			"plural": false,
+			"fundstellen": [
+				"src/Einstellungen.vue:14"
+			]
+		},
 		"{v} of {stand}": {
 			"plural": false,
 			"fundstellen": [
@@ -55,7 +61,7 @@
 				"src/cockpit/Register.vue:246"
 			]
 		},
-		"Access to the NIS2 cockpit": {
+		"Access to NIS2 Cockpit": {
 			"plural": false,
 			"fundstellen": [
 				"src/Einstellungen.vue:9"
@@ -91,6 +97,12 @@
 			"fundstellen": [
 				"src/cockpit/Handbuch.vue:25",
 				"src/cockpit/Handbuch.vue:154"
+			]
+		},
+		"added later": {
+			"plural": false,
+			"fundstellen": [
+				"src/cockpit/protokollText.ts:58"
 			]
 		},
 		"after “{schritt}”": {
@@ -129,7 +141,7 @@
 		"Are services or customers in other EU countries affected or could they be?": {
 			"plural": false,
 			"fundstellen": [
-				"lib/Service/Profile.php:233"
+				"lib/Service/Profile.php:284"
 			]
 		},
 		"Area": {
@@ -143,13 +155,13 @@
 		"Article 23 of Directive (EU) 2022/2555 – check how your country has implemented it": {
 			"plural": false,
 			"fundstellen": [
-				"lib/Service/Profile.php:224"
+				"lib/Service/Profile.php:275"
 			]
 		},
 		"Articles 33 and 34 GDPR": {
 			"plural": false,
 			"fundstellen": [
-				"lib/Service/Profile.php:263"
+				"lib/Service/Profile.php:314"
 			]
 		},
 		"as of %s": {
@@ -170,24 +182,31 @@
 				"lib/Service/MassnahmenDienst.php:52"
 			]
 		},
+		"Assessment": {
+			"plural": false,
+			"fundstellen": [
+				"src/cockpit/protokollText.ts:86"
+			]
+		},
 		"Austria": {
 			"plural": false,
 			"fundstellen": [
 				"src/cockpit/Einrichtung.vue:135",
-				"src/cockpit/Protokoll.vue:103",
+				"src/cockpit/Protokoll.vue:102",
 				"src/cockpit/Uebersicht.vue:129"
 			]
 		},
 		"Austria checklist": {
 			"plural": false,
 			"fundstellen": [
-				"src/cockpit/Einrichtung.vue:218"
+				"src/cockpit/Einrichtung.vue:218",
+				"src/plusTexteApp.ts:18"
 			]
 		},
 		"Austria: preparing the self-declaration (NISG 2026)": {
 			"plural": false,
 			"fundstellen": [
-				"lib/Plus/Funktionen.php:34"
+				"lib/Plus/Funktionen.php:36"
 			]
 		},
 		"Austria: self-declaration": {
@@ -208,7 +227,9 @@
 			"fundstellen": [
 				"src/cockpit/Vorfaelle.vue:33",
 				"src/cockpit/Vorfaelle.vue:88",
-				"src/cockpit/VorfallAnsicht.vue:157"
+				"src/cockpit/VorfallAnsicht.vue:157",
+				"src/cockpit/protokollText.ts:83",
+				"src/cockpit/protokollText.ts:110"
 			]
 		},
 		"Aware since {zeit}": {
@@ -250,19 +271,20 @@
 			"plural": false,
 			"fundstellen": [
 				"src/cockpit/Einrichtung.vue:216",
-				"src/cockpit/Massnahmen.vue:114"
+				"src/cockpit/Massnahmen.vue:114",
+				"src/plusTexteApp.ts:16"
 			]
 		},
 		"Categories and approximate number of persons and records concerned.": {
 			"plural": false,
 			"fundstellen": [
-				"lib/Service/Profile.php:271"
+				"lib/Service/Profile.php:322"
 			]
 		},
 		"changed": {
 			"plural": false,
 			"fundstellen": [
-				"src/cockpit/Protokoll.vue:113"
+				"src/cockpit/Protokoll.vue:112"
 			]
 		},
 		"Check contacts and checklists, then record the review in the cockpit.": {
@@ -304,13 +326,20 @@
 		"closed": {
 			"plural": false,
 			"fundstellen": [
-				"src/cockpit/Vorfaelle.vue:60"
+				"src/cockpit/Vorfaelle.vue:60",
+				"src/cockpit/protokollText.ts:75"
 			]
 		},
 		"Competent data protection supervisory authority": {
 			"plural": false,
 			"fundstellen": [
-				"lib/Service/Profile.php:264"
+				"lib/Service/Profile.php:315"
+			]
+		},
+		"completed": {
+			"plural": false,
+			"fundstellen": [
+				"src/cockpit/protokollText.ts:116"
 			]
 		},
 		"Confirm that contacts, phone numbers and checklists have been checked and are up to date.": {
@@ -334,7 +363,8 @@
 		"Contact point": {
 			"plural": false,
 			"fundstellen": [
-				"lib/Service/Profile.php:274"
+				"lib/Service/Profile.php:325",
+				"src/cockpit/protokollText.ts:40"
 			]
 		},
 		"Contact points (internal and external)": {
@@ -382,7 +412,7 @@
 		"created": {
 			"plural": false,
 			"fundstellen": [
-				"src/cockpit/Protokoll.vue:112"
+				"src/cockpit/Protokoll.vue:111"
 			]
 		},
 		"Created on {zeit}": {
@@ -419,7 +449,8 @@
 		"Cross-border impact": {
 			"plural": false,
 			"fundstellen": [
-				"lib/Service/Profile.php:249"
+				"lib/Service/Profile.php:300",
+				"src/cockpit/protokollText.ts:36"
 			]
 		},
 		"Cryptography and encryption": {
@@ -456,13 +487,13 @@
 		"Data breach clock (GDPR)": {
 			"plural": false,
 			"fundstellen": [
-				"lib/Plus/Funktionen.php:33"
+				"lib/Plus/Funktionen.php:35"
 			]
 		},
 		"data exported": {
 			"plural": false,
 			"fundstellen": [
-				"src/cockpit/Protokoll.vue:126"
+				"src/cockpit/Protokoll.vue:125"
 			]
 		},
 		"Data processing agreement": {
@@ -480,7 +511,7 @@
 		"Data protection officer or other contact for more information.": {
 			"plural": false,
 			"fundstellen": [
-				"lib/Service/Profile.php:274"
+				"lib/Service/Profile.php:325"
 			]
 		},
 		"Date, place": {
@@ -504,7 +535,8 @@
 		"Deadline profiles": {
 			"plural": false,
 			"fundstellen": [
-				"src/cockpit/Einrichtung.vue:215"
+				"src/cockpit/Einrichtung.vue:215",
+				"src/plusTexteApp.ts:15"
 			]
 		},
 		"Deadline soon: \"%1$s\" for incident \"%2$s\" is due on %3$s": {
@@ -559,7 +591,7 @@
 		"deleted": {
 			"plural": false,
 			"fundstellen": [
-				"src/cockpit/Protokoll.vue:114"
+				"src/cockpit/Protokoll.vue:113"
 			]
 		},
 		"Deputy": {
@@ -574,7 +606,8 @@
 		"Description": {
 			"plural": false,
 			"fundstellen": [
-				"src/cockpit/Massnahmen.vue:91"
+				"src/cockpit/Massnahmen.vue:91",
+				"src/cockpit/protokollText.ts:94"
 			]
 		},
 		"Detail": {
@@ -586,19 +619,20 @@
 		"Detailed description": {
 			"plural": false,
 			"fundstellen": [
-				"lib/Service/Profile.php:246"
+				"lib/Service/Profile.php:297",
+				"src/cockpit/protokollText.ts:33"
 			]
 		},
 		"details of a step changed": {
 			"plural": false,
 			"fundstellen": [
-				"src/cockpit/Protokoll.vue:120"
+				"src/cockpit/Protokoll.vue:119"
 			]
 		},
 		"Document every breach: facts, effects and remedial action – also if it is not notified.": {
 			"plural": false,
 			"fundstellen": [
-				"lib/Service/Profile.php:279"
+				"lib/Service/Profile.php:330"
 			]
 		},
 		"done": {
@@ -647,7 +681,14 @@
 		"Early warning": {
 			"plural": false,
 			"fundstellen": [
-				"lib/Service/Profile.php:229"
+				"lib/Service/Profile.php:280",
+				"src/cockpit/protokollText.ts:16"
+			]
+		},
+		"edit": {
+			"plural": false,
+			"fundstellen": [
+				"src/cockpit/protokollText.ts:171"
 			]
 		},
 		"Edit": {
@@ -682,7 +723,7 @@
 				"src/cockpit/Handbuch.vue:9",
 				"src/cockpit/Handbuch.vue:378",
 				"src/cockpit/Handbuch.vue:387",
-				"src/cockpit/Protokoll.vue:98",
+				"src/cockpit/Protokoll.vue:97",
 				"templates/handbuch.php:19",
 				"templates/handbuch.php:26"
 			]
@@ -702,13 +743,14 @@
 		"Emergency handbook templates": {
 			"plural": false,
 			"fundstellen": [
-				"src/cockpit/Einrichtung.vue:217"
+				"src/cockpit/Einrichtung.vue:217",
+				"src/plusTexteApp.ts:17"
 			]
 		},
 		"Emergency handbook with annual review and offline copy": {
 			"plural": false,
 			"fundstellen": [
-				"lib/Plus/Funktionen.php:32"
+				"lib/Plus/Funktionen.php:34"
 			]
 		},
 		"Encrypted offline copy": {
@@ -746,7 +788,8 @@
 		"EU: NIS2 Directive, Article 23 (general)": {
 			"plural": false,
 			"fundstellen": [
-				"lib/Service/Profile.php:223"
+				"lib/Service/Profile.php:274",
+				"src/cockpit/protokollText.ts:47"
 			]
 		},
 		"Evidence (where is it documented?)": {
@@ -764,7 +807,7 @@
 		"Export": {
 			"plural": false,
 			"fundstellen": [
-				"src/cockpit/Protokoll.vue:102"
+				"src/cockpit/Protokoll.vue:101"
 			]
 		},
 		"Export all data (JSON)": {
@@ -788,7 +831,8 @@
 		"Final report": {
 			"plural": false,
 			"fundstellen": [
-				"lib/Service/Profile.php:243"
+				"lib/Service/Profile.php:294",
+				"src/cockpit/protokollText.ts:19"
 			]
 		},
 		"from catalogue": {
@@ -806,13 +850,14 @@
 		"GDPR: personal data breach (Articles 33 and 34)": {
 			"plural": false,
 			"fundstellen": [
-				"lib/Service/Profile.php:262"
+				"lib/Service/Profile.php:313",
+				"src/cockpit/protokollText.ts:48"
 			]
 		},
 		"General steps of the directive. National laws can differ in details. Deadlines run from the moment you became aware of the significant incident.": {
 			"plural": false,
 			"fundstellen": [
-				"lib/Service/Profile.php:227"
+				"lib/Service/Profile.php:278"
 			]
 		},
 		"Germany": {
@@ -831,19 +876,19 @@
 		"groups changed": {
 			"plural": false,
 			"fundstellen": [
-				"src/cockpit/Protokoll.vue:125"
+				"src/cockpit/Protokoll.vue:124"
 			]
 		},
 		"Groups that may edit": {
 			"plural": false,
 			"fundstellen": [
-				"src/Einstellungen.vue:15"
+				"src/Einstellungen.vue:24"
 			]
 		},
 		"Groups that may only read (for example management)": {
 			"plural": false,
 			"fundstellen": [
-				"src/Einstellungen.vue:20"
+				"src/Einstellungen.vue:29"
 			]
 		},
 		"h": {
@@ -855,7 +900,7 @@
 		"handbook reviewed": {
 			"plural": false,
 			"fundstellen": [
-				"src/cockpit/Protokoll.vue:122"
+				"src/cockpit/Protokoll.vue:121"
 			]
 		},
 		"Handling of security incidents": {
@@ -937,7 +982,7 @@
 		"Incident": {
 			"plural": false,
 			"fundstellen": [
-				"src/cockpit/Protokoll.vue:95",
+				"src/cockpit/Protokoll.vue:94",
 				"src/cockpit/Vorfaelle.vue:32"
 			]
 		},
@@ -950,7 +995,8 @@
 		"Incident notification": {
 			"plural": false,
 			"fundstellen": [
-				"lib/Service/Profile.php:235"
+				"lib/Service/Profile.php:286",
+				"src/cockpit/protokollText.ts:17"
 			]
 		},
 		"Incidents": {
@@ -970,37 +1016,41 @@
 		"Including measures to mitigate possible adverse effects.": {
 			"plural": false,
 			"fundstellen": [
-				"lib/Service/Profile.php:273"
+				"lib/Service/Profile.php:324"
 			]
 		},
 		"Including severity and impact.": {
 			"plural": false,
 			"fundstellen": [
-				"lib/Service/Profile.php:246"
+				"lib/Service/Profile.php:297"
 			]
 		},
 		"Indicators of compromise": {
 			"plural": false,
 			"fundstellen": [
-				"lib/Service/Profile.php:239"
+				"lib/Service/Profile.php:290",
+				"src/cockpit/protokollText.ts:32"
 			]
 		},
 		"Information to the persons concerned": {
 			"plural": false,
 			"fundstellen": [
-				"lib/Service/Profile.php:276"
+				"lib/Service/Profile.php:327",
+				"src/cockpit/protokollText.ts:21"
 			]
 		},
 		"Initial assessment": {
 			"plural": false,
 			"fundstellen": [
-				"lib/Service/Profile.php:238"
+				"lib/Service/Profile.php:289",
+				"src/cockpit/protokollText.ts:31"
 			]
 		},
 		"Intermediate report on request": {
 			"plural": false,
 			"fundstellen": [
-				"lib/Service/Profile.php:241"
+				"lib/Service/Profile.php:292",
+				"src/cockpit/protokollText.ts:18"
 			]
 		},
 		"Internal description": {
@@ -1012,7 +1062,8 @@
 		"Internal documentation": {
 			"plural": false,
 			"fundstellen": [
-				"lib/Service/Profile.php:278"
+				"lib/Service/Profile.php:329",
+				"src/cockpit/protokollText.ts:22"
 			]
 		},
 		"Internal note": {
@@ -1102,7 +1153,8 @@
 		"Likely consequences": {
 			"plural": false,
 			"fundstellen": [
-				"lib/Service/Profile.php:272"
+				"lib/Service/Profile.php:323",
+				"src/cockpit/protokollText.ts:38"
 			]
 		},
 		"List important systems and service providers": {
@@ -1132,7 +1184,7 @@
 		"Maintained catalogue of measures": {
 			"plural": false,
 			"fundstellen": [
-				"lib/Plus/Funktionen.php:29"
+				"lib/Plus/Funktionen.php:31"
 			]
 		},
 		"Maintained content": {
@@ -1150,7 +1202,7 @@
 		"Maintained deadline profiles and reporting aids": {
 			"plural": false,
 			"fundstellen": [
-				"lib/Plus/Funktionen.php:30"
+				"lib/Plus/Funktionen.php:32"
 			]
 		},
 		"Management board (name, signature)": {
@@ -1168,7 +1220,7 @@
 		"management has taken note": {
 			"plural": false,
 			"fundstellen": [
-				"src/cockpit/Protokoll.vue:121"
+				"src/cockpit/Protokoll.vue:120"
 			]
 		},
 		"Management has taken note": {
@@ -1186,7 +1238,7 @@
 		"management training recorded": {
 			"plural": false,
 			"fundstellen": [
-				"src/cockpit/Protokoll.vue:123"
+				"src/cockpit/Protokoll.vue:122"
 			]
 		},
 		"Mark as not done": {
@@ -1205,7 +1257,7 @@
 			"plural": false,
 			"fundstellen": [
 				"src/cockpit/Massnahmen.vue:68",
-				"src/cockpit/Protokoll.vue:96",
+				"src/cockpit/Protokoll.vue:95",
 				"templates/bericht.php:85",
 				"templates/bericht.php:99"
 			]
@@ -1220,7 +1272,7 @@
 		"Measures applied and ongoing.": {
 			"plural": false,
 			"fundstellen": [
-				"lib/Service/Profile.php:248"
+				"lib/Service/Profile.php:299"
 			]
 		},
 		"Measures by area": {
@@ -1245,7 +1297,8 @@
 		"Measures taken or proposed": {
 			"plural": false,
 			"fundstellen": [
-				"lib/Service/Profile.php:273"
+				"lib/Service/Profile.php:324",
+				"src/cockpit/protokollText.ts:39"
 			]
 		},
 		"medium criticality": {
@@ -1258,6 +1311,12 @@
 			"plural": false,
 			"fundstellen": [
 				"src/cockpit/texte.ts:43"
+			]
+		},
+		"Members of the editing groups count, each person once. Read-only access does not count.": {
+			"plural": false,
+			"fundstellen": [
+				"src/Einstellungen.vue:15"
 			]
 		},
 		"min": {
@@ -1275,7 +1334,14 @@
 		"Mitigation measures": {
 			"plural": false,
 			"fundstellen": [
-				"lib/Service/Profile.php:248"
+				"lib/Service/Profile.php:299",
+				"src/cockpit/protokollText.ts:35"
+			]
+		},
+		"More people have a role than your Plus plan allows. Nothing is blocked, but no more people can be added. Remove people from the editing groups or choose a larger plan.": {
+			"plural": false,
+			"fundstellen": [
+				"src/Einstellungen.vue:18"
 			]
 		},
 		"Move down": {
@@ -1316,13 +1382,14 @@
 		"National CSIRT or competent authority of your country": {
 			"plural": false,
 			"fundstellen": [
-				"lib/Service/Profile.php:225"
+				"lib/Service/Profile.php:276"
 			]
 		},
 		"Nature of the breach": {
 			"plural": false,
 			"fundstellen": [
-				"lib/Service/Profile.php:271"
+				"lib/Service/Profile.php:322",
+				"src/cockpit/protokollText.ts:37"
 			]
 		},
 		"New checklist": {
@@ -1404,7 +1471,7 @@
 		"No later than one month after the incident notification. If the incident is still ongoing then, a progress report instead and the final report within one month after handling it.": {
 			"plural": false,
 			"fundstellen": [
-				"lib/Service/Profile.php:244"
+				"lib/Service/Profile.php:295"
 			]
 		},
 		"No measures yet. Start with the measures you already have in place – that is often more than you think.": {
@@ -1486,7 +1553,7 @@
 		"Not found.": {
 			"plural": false,
 			"fundstellen": [
-				"src/cockpit/api.ts:64"
+				"src/cockpit/api.ts:67"
 			]
 		},
 		"not in place": {
@@ -1550,7 +1617,8 @@
 		"Note": {
 			"plural": false,
 			"fundstellen": [
-				"src/cockpit/Oesterreich.vue:65"
+				"src/cockpit/Oesterreich.vue:65",
+				"src/cockpit/protokollText.ts:66"
 			]
 		},
 		"Note (optional, for example who took part)": {
@@ -1587,13 +1655,14 @@
 		"Notification is not needed if the breach is unlikely to result in a risk to the rights and freedoms of natural persons. Document the reasoning in any case.": {
 			"plural": false,
 			"fundstellen": [
-				"lib/Service/Profile.php:266"
+				"lib/Service/Profile.php:317"
 			]
 		},
 		"Notification to the supervisory authority": {
 			"plural": false,
 			"fundstellen": [
-				"lib/Service/Profile.php:268"
+				"lib/Service/Profile.php:319",
+				"src/cockpit/protokollText.ts:20"
 			]
 		},
 		"of applicable measures implemented": {
@@ -1618,7 +1687,7 @@
 		"Only if the CSIRT or authority asks for it.": {
 			"plural": false,
 			"fundstellen": [
-				"lib/Service/Profile.php:242"
+				"lib/Service/Profile.php:293"
 			]
 		},
 		"Only open the file from safe storage: whoever can replace the file could capture the password when it is entered.": {
@@ -1631,6 +1700,7 @@
 			"plural": false,
 			"fundstellen": [
 				"src/cockpit/Vorfaelle.vue:60",
+				"src/cockpit/protokollText.ts:75",
 				"src/cockpit/texte.ts:11",
 				"templates/bericht.php:19"
 			]
@@ -1662,7 +1732,7 @@
 		"order changed": {
 			"plural": false,
 			"fundstellen": [
-				"src/cockpit/Protokoll.vue:124"
+				"src/cockpit/Protokoll.vue:123"
 			]
 		},
 		"Organisation": {
@@ -1670,7 +1740,7 @@
 			"fundstellen": [
 				"src/App.vue:25",
 				"src/cockpit/Einrichtung.vue:9",
-				"src/cockpit/Protokoll.vue:100",
+				"src/cockpit/Protokoll.vue:99",
 				"templates/bericht.php:43",
 				"templates/handbuch.php:27"
 			]
@@ -1750,6 +1820,12 @@
 				"src/cockpit/Handbuch.vue:211"
 			]
 		},
+		"People with a role": {
+			"plural": false,
+			"fundstellen": [
+				"lib/Plus/Funktionen.php:54"
+			]
+		},
 		"Personal data breaches (last 12 months)": {
 			"plural": false,
 			"fundstellen": [
@@ -1759,19 +1835,19 @@
 		"Please check the field “{feld}”.": {
 			"plural": false,
 			"fundstellen": [
-				"src/cockpit/api.ts:57"
+				"src/cockpit/api.ts:60"
 			]
 		},
 		"Please check your input.": {
 			"plural": false,
 			"fundstellen": [
-				"src/cockpit/api.ts:58"
+				"src/cockpit/api.ts:61"
 			]
 		},
 		"point assessed": {
 			"plural": false,
 			"fundstellen": [
-				"src/cockpit/Protokoll.vue:109"
+				"src/cockpit/Protokoll.vue:108"
 			]
 		},
 		"points assessed": {
@@ -1789,7 +1865,8 @@
 		"Possible cross-border impact?": {
 			"plural": false,
 			"fundstellen": [
-				"lib/Service/Profile.php:233"
+				"lib/Service/Profile.php:284",
+				"src/cockpit/protokollText.ts:30"
 			]
 		},
 		"Prepare the report in the cockpit and submit it through the reporting channel of the authority. Record the submission in the cockpit afterwards.": {
@@ -1829,6 +1906,12 @@
 				"src/cockpit/Handbuch.vue:114",
 				"src/cockpit/Handbuch.vue:394",
 				"templates/handbuch.php:42"
+			]
+		},
+		"read": {
+			"plural": false,
+			"fundstellen": [
+				"src/cockpit/protokollText.ts:171"
 			]
 		},
 		"Record": {
@@ -1871,6 +1954,12 @@
 				"src/cockpit/Register.vue:243"
 			]
 		},
+		"Reference": {
+			"plural": false,
+			"fundstellen": [
+				"src/cockpit/protokollText.ts:63"
+			]
+		},
 		"Reference of the authority (optional)": {
 			"plural": false,
 			"fundstellen": [
@@ -1881,7 +1970,7 @@
 			"plural": false,
 			"fundstellen": [
 				"src/App.vue:100",
-				"src/cockpit/Protokoll.vue:97",
+				"src/cockpit/Protokoll.vue:96",
 				"src/cockpit/Register.vue:9"
 			]
 		},
@@ -1930,7 +2019,7 @@
 		"Report": {
 			"plural": false,
 			"fundstellen": [
-				"src/cockpit/Protokoll.vue:99"
+				"src/cockpit/Protokoll.vue:98"
 			]
 		},
 		"Report for management": {
@@ -1942,7 +2031,7 @@
 		"Report for the management board": {
 			"plural": false,
 			"fundstellen": [
-				"lib/Plus/Funktionen.php:31",
+				"lib/Plus/Funktionen.php:33",
 				"templates/bericht.php:35",
 				"templates/bericht.php:42"
 			]
@@ -2015,7 +2104,7 @@
 		"Save": {
 			"plural": false,
 			"fundstellen": [
-				"src/Einstellungen.vue:25",
+				"src/Einstellungen.vue:34",
 				"src/cockpit/Einrichtung.vue:77",
 				"src/cockpit/Handbuch.vue:146",
 				"src/cockpit/Massnahmen.vue:108",
@@ -2033,7 +2122,7 @@
 		"Saved": {
 			"plural": false,
 			"fundstellen": [
-				"src/Einstellungen.vue:67",
+				"src/Einstellungen.vue:88",
 				"src/cockpit/Einrichtung.vue:204"
 			]
 		},
@@ -2091,7 +2180,7 @@
 		"Settings": {
 			"plural": false,
 			"fundstellen": [
-				"src/cockpit/Protokoll.vue:101"
+				"src/cockpit/Protokoll.vue:100"
 			]
 		},
 		"Several words are easy to remember and hard to guess, for example four random words.": {
@@ -2103,7 +2192,7 @@
 		"Severity and impact as far as known today.": {
 			"plural": false,
 			"fundstellen": [
-				"lib/Service/Profile.php:238"
+				"lib/Service/Profile.php:289"
 			]
 		},
 		"Short title": {
@@ -2116,7 +2205,7 @@
 		"Show older entries": {
 			"plural": false,
 			"fundstellen": [
-				"src/cockpit/Protokoll.vue:48"
+				"src/cockpit/Protokoll.vue:46"
 			]
 		},
 		"significant – reporting obligation assumed": {
@@ -2128,7 +2217,7 @@
 		"Something went wrong. Please try again.": {
 			"plural": false,
 			"fundstellen": [
-				"src/cockpit/api.ts:70"
+				"src/cockpit/api.ts:73"
 			]
 		},
 		"Start clock": {
@@ -2149,13 +2238,14 @@
 				"src/cockpit/Einrichtung.vue:91",
 				"src/cockpit/Massnahmen.vue:79",
 				"src/cockpit/Vorfaelle.vue:35",
+				"src/cockpit/protokollText.ts:88",
 				"templates/bericht.php:99"
 			]
 		},
 		"status changed": {
 			"plural": false,
 			"fundstellen": [
-				"src/cockpit/Protokoll.vue:115"
+				"src/cockpit/Protokoll.vue:114"
 			]
 		},
 		"Status of {punkt}": {
@@ -2167,13 +2257,13 @@
 		"step marked as done": {
 			"plural": false,
 			"fundstellen": [
-				"src/cockpit/Protokoll.vue:117"
+				"src/cockpit/Protokoll.vue:116"
 			]
 		},
 		"step marked as not done": {
 			"plural": false,
 			"fundstellen": [
-				"src/cockpit/Protokoll.vue:118"
+				"src/cockpit/Protokoll.vue:117"
 			]
 		},
 		"Submit the report yourself through the reporting channel of the authority. The cockpit only prepares the text and records when it was done.": {
@@ -2197,7 +2287,8 @@
 		"Suspected unlawful or malicious act?": {
 			"plural": false,
 			"fundstellen": [
-				"lib/Service/Profile.php:232"
+				"lib/Service/Profile.php:283",
+				"src/cockpit/protokollText.ts:29"
 			]
 		},
 		"System": {
@@ -2222,7 +2313,7 @@
 		"taken over from catalogue": {
 			"plural": false,
 			"fundstellen": [
-				"src/cockpit/Protokoll.vue:116"
+				"src/cockpit/Protokoll.vue:115"
 			]
 		},
 		"Text": {
@@ -2295,7 +2386,7 @@
 		"The limit of entries has been reached.": {
 			"plural": false,
 			"fundstellen": [
-				"src/cockpit/api.ts:53"
+				"src/cockpit/api.ts:56"
 			]
 		},
 		"The password is not correct.": {
@@ -2349,19 +2440,21 @@
 		"time of a completed step changed": {
 			"plural": false,
 			"fundstellen": [
-				"src/cockpit/Protokoll.vue:119"
+				"src/cockpit/Protokoll.vue:118"
 			]
 		},
 		"Title": {
 			"plural": false,
 			"fundstellen": [
-				"src/cockpit/Handbuch.vue:102"
+				"src/cockpit/Handbuch.vue:102",
+				"src/cockpit/protokollText.ts:91",
+				"src/cockpit/protokollText.ts:108"
 			]
 		},
 		"Too many requests. Please wait a moment.": {
 			"plural": false,
 			"fundstellen": [
-				"src/cockpit/api.ts:67"
+				"src/cockpit/api.ts:70"
 			]
 		},
 		"transfer (for example insurance)": {
@@ -2386,7 +2479,8 @@
 		"Type of threat or root cause": {
 			"plural": false,
 			"fundstellen": [
-				"lib/Service/Profile.php:247"
+				"lib/Service/Profile.php:298",
+				"src/cockpit/protokollText.ts:34"
 			]
 		},
 		"up to date": {
@@ -2423,7 +2517,7 @@
 		"What can happen to the persons concerned?": {
 			"plural": false,
 			"fundstellen": [
-				"lib/Service/Profile.php:272"
+				"lib/Service/Profile.php:323"
 			]
 		},
 		"What happened? (internal)": {
@@ -2436,19 +2530,19 @@
 		"What most likely triggered the incident?": {
 			"plural": false,
 			"fundstellen": [
-				"lib/Service/Profile.php:247"
+				"lib/Service/Profile.php:298"
 			]
 		},
 		"Where applicable.": {
 			"plural": false,
 			"fundstellen": [
-				"lib/Service/Profile.php:249"
+				"lib/Service/Profile.php:300"
 			]
 		},
 		"Where available: suspicious addresses, files, checksums, accounts.": {
 			"plural": false,
 			"fundstellen": [
-				"lib/Service/Profile.php:239"
+				"lib/Service/Profile.php:290"
 			]
 		},
 		"Who changed what and when, newest first. Entries cannot be edited or deleted in the app.": {
@@ -2520,37 +2614,43 @@
 		"Without undue delay and in any case within 24 hours of becoming aware.": {
 			"plural": false,
 			"fundstellen": [
-				"lib/Service/Profile.php:230"
+				"lib/Service/Profile.php:281"
 			]
 		},
 		"Without undue delay and in any case within 72 hours of becoming aware. Updates the early warning and gives an initial assessment.": {
 			"plural": false,
 			"fundstellen": [
-				"lib/Service/Profile.php:236"
+				"lib/Service/Profile.php:287"
 			]
 		},
 		"Without undue delay and where feasible within 72 hours of becoming aware. If later, give the reasons for the delay.": {
 			"plural": false,
 			"fundstellen": [
-				"lib/Service/Profile.php:269"
+				"lib/Service/Profile.php:320"
 			]
 		},
 		"Without undue delay if the breach is likely to result in a high risk to their rights and freedoms.": {
 			"plural": false,
 			"fundstellen": [
-				"lib/Service/Profile.php:277"
+				"lib/Service/Profile.php:328"
 			]
 		},
 		"Yes, no or unclear, with one sentence of reasoning.": {
 			"plural": false,
 			"fundstellen": [
-				"lib/Service/Profile.php:232"
+				"lib/Service/Profile.php:283"
 			]
 		},
 		"You are not allowed to do this.": {
 			"plural": false,
 			"fundstellen": [
-				"src/cockpit/api.ts:61"
+				"src/cockpit/api.ts:64"
+			]
+		},
+		"Your Plus plan does not allow more people with a role. Remove people from the editing groups or choose a larger plan.": {
+			"plural": false,
+			"fundstellen": [
+				"src/cockpit/api.ts:53"
 			]
 		},
 		"Your risk management measures with owner, due date and evidence.": {

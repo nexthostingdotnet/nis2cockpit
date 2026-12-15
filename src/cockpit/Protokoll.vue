@@ -32,13 +32,11 @@
 					</td>
 					<td>{{ e.nutzer ?? '–' }}</td>
 					<td>
-						{{ objektText(e.objekt) }}<template v-if="e.objekt_id">
-							#{{ e.objekt_id }}
-						</template>
+						{{ bereichText(e.objekt, objektText(e.objekt), e.objekt_id, e.notiz) }}
 					</td>
 					<td>{{ aktionText(e.aktion) }}</td>
 					<td class="n2-leise n2-klein n2-detail">
-						{{ e.notiz }}
+						{{ notizText(e.objekt, e.aktion, e.notiz) }}
 					</td>
 				</tr>
 			</tbody>
@@ -58,6 +56,7 @@ import NcLoadingIcon from '@nextcloud/vue/components/NcLoadingIcon'
 import NcNoteCard from '@nextcloud/vue/components/NcNoteCard'
 import { onMounted, ref } from 'vue'
 import { fehlerText, holen } from './api.ts'
+import { bereichText, notizText } from './protokollText.ts'
 import { zeit } from './texte.ts'
 import type { Nachweis } from './typen.ts'
 

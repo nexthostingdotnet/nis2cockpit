@@ -9,8 +9,10 @@ namespace OCA\Nis2Cockpit\Controller;
 
 use OCA\Nis2Cockpit\AppInfo\Application;
 use OCA\Nis2Cockpit\Lizenz\Gratis;
+use OCA\Nis2Cockpit\Lizenz\Lizenz;
 use OCA\Nis2Cockpit\Service\Eingabe;
 use OCA\Nis2Cockpit\Service\Fehler;
+use OCA\Nis2Cockpit\Service\Plaetze;
 use OCA\Nis2Cockpit\Service\Protokoll;
 use OCA\Nis2Cockpit\Service\Zugriff;
 use OCA\Nis2Cockpit\Settings\AdminSettings;
@@ -25,6 +27,8 @@ use OCP\IUserSession;
 
 /**
  * Admin-Einstellungen: welche Gruppen das Cockpit bearbeiten oder nur lesen dürfen. Admins dürfen immer bearbeiten.
+ * Mit Plus begrenzt die Stufe die Personen mit einer Rolle (Mitglieder der Bearbeiten-Gruppen, siehe Plaetze): mehr als
+ * erlaubt lässt sich nicht neu einstellen (409 „plaetze“), eine bestehende Überschreitung sperrt nichts.
  *
  * @psalm-api
  */
@@ -35,6 +39,8 @@ class EinstellungenController extends Controller {
 		private IGroupManager $gruppen,
 		private Protokoll $protokoll,
 		private IUserSession $session,
+		private Plaetze $plaetze,
+		private Lizenz $lizenz,
 	) {
 		parent::__construct(Application::APP_ID, $request);
 	}
@@ -52,6 +58,7 @@ class EinstellungenController extends Controller {
 			'bearbeiten' => $this->zugriff->gruppen(Zugriff::BEARBEITEN),
 			'lesen' => $this->zugriff->gruppen(Zugriff::LESEN),
 			'gruppen' => $alle,
+			'plaetze' => $this->plaetze->stand($this->lizenz->plaetze()),
 		]);
 	}
 
@@ -74,6 +81,7 @@ class EinstellungenController extends Controller {
 			}
 			$neu[$rolle] = $liste;
 		}
+		$this->plaetze->pruefen($neu[Zugriff::BEARBEITEN], $this->lizenz->plaetze());
 		foreach ($neu as $rolle => $liste) {
 			$this->zugriff->gruppenSetzen($rolle, $liste);
 		}

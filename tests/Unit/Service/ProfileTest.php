@@ -46,6 +46,29 @@ class ProfileTest extends TestCase {
 		$this->assertSame('paket', $p->profil('nis2', 'de-land')['quelle'] ?? null);
 	}
 
+	public function testGespeicherteKopieEingebautenProfilsWirdInAktuellerSpracheAngezeigt(): void {
+		$p = $this->profile([
+			['id' => 'de-land', 'art' => 'nis2', 'land' => 'de', 'titel' => 'Deutschland',
+				'schritte' => [['id' => 'a', 'titel' => 'Schritt', 'bezug' => 'kenntnis', 'frist' => ['stunden' => 24]]]],
+		]);
+		$kopie = $p->profil('nis2', 'eu-nis2');
+		$this->assertNotNull($kopie);
+		// so liegt sie nach dem Anlegen in einer anderen Sprache in der Datenbank
+		$kopie['titel'] = 'Alt';
+		$kopie['schritte'][0]['titel'] = 'Alt';
+		$kopie['schritte'][0]['felder'][0]['hilfe'] = 'Alt';
+		$kopie['schritte'][0]['frist'] = ['stunden' => 12];
+		$neu = $p->lokalisiert($kopie);
+		$this->assertNotNull($neu);
+		$this->assertSame('EU: NIS2 Directive, Article 23 (general)', $neu['titel']);
+		$this->assertSame('Early warning', $neu['schritte'][0]['titel']);
+		$this->assertSame('Yes, no or unclear, with one sentence of reasoning.', $neu['schritte'][0]['felder'][0]['hilfe']);
+		$this->assertSame(['stunden' => 12], $neu['schritte'][0]['frist'], 'Fristen bleiben aus der gespeicherten Kopie');
+		$paket = $p->profil('nis2', 'de-land');
+		$this->assertSame($paket, $p->lokalisiert($paket));
+		$this->assertNull($p->lokalisiert(null));
+	}
+
 	public function testPlausibilitaetNurFuerPaketprofile(): void {
 		$roh = ['id' => 'x', 'art' => 'nis2', 'land' => 'de', 'schritte' => [
 			['id' => 'a', 'bezug' => 'kenntnis', 'frist' => ['stunden' => (Profile::PAKET_MAX_TAGE_AB_KENNTNIS + 1) * 24]],

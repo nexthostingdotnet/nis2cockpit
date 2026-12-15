@@ -78,7 +78,9 @@ class VorfallDienstTest extends TestCase {
 			return $n;
 		});
 
-		$this->dienst = new VorfallDienst($this->tabelle, $this->createMock(Profile::class), $protokoll, $this->createMock(Lizenz::class), $zeit, $hinweise);
+		$profile = $this->createMock(Profile::class);
+		$profile->method('lokalisiert')->willReturnArgument(0);
+		$this->dienst = new VorfallDienst($this->tabelle, $profile, $protokoll, $this->createMock(Lizenz::class), $zeit, $hinweise);
 	}
 
 	public function testErledigtWirdMitZeitpunktProtokolliertUndHinweisZurueckgezogen(): void {

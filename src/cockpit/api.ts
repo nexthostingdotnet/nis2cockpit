@@ -49,6 +49,9 @@ export function fehlerText(e: unknown): string {
 		if (d?.fehler === 'zu_gross') {
 			return t('nis2cockpit', 'This is too much text. Please shorten it.')
 		}
+		if (d?.fehler === 'plaetze') {
+			return t('nis2cockpit', 'Your Plus plan does not allow more people with a role. Remove people from the editing groups or choose a larger plan.')
+		}
 		if (d?.fehler === 'zu_viele') {
 			return t('nis2cockpit', 'The limit of entries has been reached.')
 		}

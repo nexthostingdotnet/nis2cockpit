@@ -6,9 +6,18 @@
 	<div class="nis2cockpit-einstellungen">
 		<!-- Plus-Abschnitt aus dem Lizenzpaket (src/lizenz, Kopie – nicht hier ändern). -->
 		<PlusSeite />
-		<NcSettingsSection :name="t('nis2cockpit', 'Access to the NIS2 cockpit')"
+		<NcSettingsSection :name="t('nis2cockpit', 'Access to NIS2 Cockpit')"
 			:description="t('nis2cockpit', 'Who may see and edit the cockpit. Without groups, only administrators have access. Incidents and risks are confidential – keep the groups small.')">
 			<NcNoteCard v-if="fehler" type="error" :text="fehler" />
+			<template v-if="geladen && plaetze.grenze">
+				<p class="n2-plaetze" data-test="plaetze">
+					{{ t('nis2cockpit', '{used} of {limit} people with a role', { used: plaetze.genutzt, limit: plaetze.grenze }) }}
+					<span class="n2-dezent">{{ t('nis2cockpit', 'Members of the editing groups count, each person once. Read-only access does not count.') }}</span>
+				</p>
+				<NcNoteCard v-if="plaetze.ueberschritten" type="warning" data-test="plaetze-ueberschritten">
+					{{ t('nis2cockpit', 'More people have a role than your Plus plan allows. Nothing is blocked, but no more people can be added. Remove people from the editing groups or choose a larger plan.') }}
+				</NcNoteCard>
+			</template>
 			<div v-if="geladen" class="n2-gruppen">
 				<NcSelect v-model="bearbeiten"
 					:options="gruppen"
@@ -21,7 +30,10 @@
 					:multiple="true"
 					label="name" />
 				<div>
-					<NcButton variant="primary" :disabled="speichern" @click="sichern">
+					<NcButton variant="primary"
+						:disabled="speichern"
+						data-test="speichern"
+						@click="sichern">
 						{{ t('nis2cockpit', 'Save') }}
 					</NcButton>
 				</div>
@@ -45,10 +57,14 @@ import { fehlerText } from './cockpit/api.ts'
 import PlusSeite from './lizenz/PlusSeite.vue'
 
 type Gruppe = { id: string, name: string }
+/** grenze: null = Plus aus (keine Grenze), 0 = unbegrenzt */
+type Plaetze = { genutzt: number, grenze: number | null, ueberschritten: boolean }
+type Stand = { bearbeiten: string[], lesen: string[], gruppen: Gruppe[], plaetze: Plaetze }
 
 const gruppen = ref<Gruppe[]>([])
 const bearbeiten = ref<Gruppe[]>([])
 const lesen = ref<Gruppe[]>([])
+const plaetze = ref<Plaetze>({ genutzt: 0, grenze: null, ueberschritten: false })
 const geladen = ref(false)
 const speichern = ref(false)
 const fehler = ref('')
@@ -58,12 +74,20 @@ function waehlen(ids: string[]): Gruppe[] {
 	return ids.map((id) => gruppen.value.find((g) => g.id === id) ?? { id, name: id })
 }
 
+function uebernehmen(r: Stand) {
+	gruppen.value = r.gruppen
+	bearbeiten.value = waehlen(r.bearbeiten)
+	lesen.value = waehlen(r.lesen)
+	plaetze.value = r.plaetze ?? { genutzt: 0, grenze: null, ueberschritten: false }
+}
+
 async function sichern() {
 	speichern.value = true
 	fehler.value = ''
 	try {
 		await confirmPassword()
-		await axios.put(adresse + '/gruppen', { bearbeiten: bearbeiten.value.map((g) => g.id), lesen: lesen.value.map((g) => g.id) })
+		const r = await axios.put<Stand>(adresse + '/gruppen', { bearbeiten: bearbeiten.value.map((g) => g.id), lesen: lesen.value.map((g) => g.id) })
+		uebernehmen(r.data)
 		showSuccess(t('nis2cockpit', 'Saved'))
 	} catch (e) {
 		fehler.value = fehlerText(e)
@@ -74,10 +98,7 @@ async function sichern() {
 
 onMounted(async () => {
 	try {
-		const r = (await axios.get<{ bearbeiten: string[], lesen: string[], gruppen: Gruppe[] }>(adresse)).data
-		gruppen.value = r.gruppen
-		bearbeiten.value = waehlen(r.bearbeiten)
-		lesen.value = waehlen(r.lesen)
+		uebernehmen((await axios.get<Stand>(adresse)).data)
 		geladen.value = true
 	} catch (e) {
 		fehler.value = fehlerText(e)
@@ -91,5 +112,18 @@ onMounted(async () => {
 	flex-direction: column;
 	gap: 12px;
 	max-width: 560px;
+}
+
+.n2-plaetze {
+	display: flex;
+	flex-direction: column;
+	gap: 2px;
+	margin-bottom: 12px;
+	font-weight: bold;
+}
+
+.n2-dezent {
+	color: var(--color-text-maxcontrast);
+	font-weight: normal;
 }
 </style>

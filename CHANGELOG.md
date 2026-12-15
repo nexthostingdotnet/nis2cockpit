@@ -1,6 +1,8 @@
 # Changelog
 
-## 0.1.0 – unreleased
+## 0.1.0 – 2026-12-15
+
+First version.
 
 - Register of systems, service providers and risks.
 - Risk management measures in ten areas with owner, due date, evidence and status.
@@ -9,5 +11,9 @@
 - Emergency handbook: contacts, texts and checklists, print view, encrypted offline copy (AES-256-GCM in the browser).
 - Activity log and JSON export of all data.
 - Access by groups (edit / read only).
+- Plus plans limit the people with a role (members of the editing groups; read-only access does not count):
+  3, 10 or unlimited. The admin settings show “x of y people with a role” and warn when the limit is exceeded;
+  nothing is blocked. Without Plus there is no limit.
 - Plus: maintained content packages (deadline profiles, catalogue of measures, handbook templates, Austrian
   self-declaration checklist), data breach clock (GDPR), report for management, handbook review.
+- Languages: English, German (informal and formal), Polish, French, Italian, Spanish, Dutch, Danish.

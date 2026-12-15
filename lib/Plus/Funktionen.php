@@ -8,6 +8,7 @@ declare(strict_types=1);
 namespace OCA\Nis2Cockpit\Plus;
 
 use OCA\Nis2Cockpit\Lizenz\FunktionenQuelle;
+use OCA\Nis2Cockpit\Service\Plaetze;
 use OCP\IL10N;
 
 /**
@@ -20,6 +21,7 @@ use OCP\IL10N;
 class Funktionen implements FunktionenQuelle {
 	public function __construct(
 		private IL10N $l,
+		private Plaetze $plaetze,
 	) {
 	}
 
@@ -38,23 +40,23 @@ class Funktionen implements FunktionenQuelle {
 	#[\Override]
 	public function plaetzeAusStufe(string $stufe): ?int {
 		return match ($stufe) {
-			'n1' => 0,
-			'n2' => 0,
+			// Personen mit einer Rolle (muss zu lizenz-server/src/config/lizenz.php passen); 0 = unbegrenzt
+			'n1' => 3,
+			'n2' => 10,
 			'n3' => 0,
-			'test' => 0,
+			'test' => 3,
 			default => null,
 		};
 	}
 
 	#[\Override]
 	public function plaetzeBezeichnung(): ?string {
-		// Stufen richten sich nach der Zahl der Beschäftigten (Angabe beim Kauf); die App zählt nichts.
-		return null;
+		return $this->l->t('People with a role');
 	}
 
 	#[\Override]
 	public function plaetzeGenutzt(): ?int {
-		// Zählt die App selbst (siehe App-Plan); null = Anzeige ohne „x von y“. Wird nie an den Server gesendet.
-		return null;
+		// Mitglieder der Bearbeiten-Gruppen, ohne Doppelte (Service\Plaetze). Wird nie an den Server gesendet.
+		return $this->plaetze->genutzt();
 	}
 }

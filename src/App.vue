@@ -203,8 +203,19 @@ onBeforeUnmount(() => window.removeEventListener('hashchange', adresseGeaendert)
 
 .n2-formular {
 	display: grid;
-	grid-template-columns: 1fr 1fr;
+	grid-template-columns: repeat(2, minmax(0, 1fr));
 	gap: 12px 16px;
+}
+
+/* Lange Auswahltexte (zum Beispiel Profilnamen) dürfen die Spalte nicht aufweiten, sonst wird der Dialog abgeschnitten. */
+.n2-formular > *,
+.n2-formular .select {
+	min-width: 0;
+	max-width: 100%;
+}
+
+.n2-formular .select {
+	width: 100%;
 }
 
 .n2-formular .n2-breit {

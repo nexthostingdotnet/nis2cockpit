@@ -62,7 +62,7 @@ class RegisterDienst {
 		$jetzt = $this->zeit->getTime();
 		$werte = $this->werte($typ, $d) + ['typ' => $typ, 'erstellt' => $jetzt, 'geaendert' => $jetzt, 'geaendert_von' => $uid];
 		$id = $this->tabelle->einfuegen('nis2_eintrag', $werte);
-		$this->protokoll->vermerken($uid, 'eintrag', $id, 'angelegt');
+		$this->protokoll->vermerken($uid, 'eintrag', $id, 'angelegt', $typ);
 		return $this->holen($id);
 	}
 
@@ -74,14 +74,14 @@ class RegisterDienst {
 		$alt = $this->zeile($id);
 		$werte = $this->werte((string)$alt['typ'], $d) + ['geaendert' => $this->zeit->getTime(), 'geaendert_von' => $uid];
 		$this->tabelle->aendern('nis2_eintrag', $id, $werte);
-		$this->protokoll->vermerken($uid, 'eintrag', $id, 'geaendert');
+		$this->protokoll->vermerken($uid, 'eintrag', $id, 'geaendert', (string)$alt['typ']);
 		return $this->holen($id);
 	}
 
 	public function loeschen(int $id, string $uid): void {
-		$this->zeile($id);
+		$alt = $this->zeile($id);
 		$this->tabelle->loeschen('nis2_eintrag', $id);
-		$this->protokoll->vermerken($uid, 'eintrag', $id, 'geloescht');
+		$this->protokoll->vermerken($uid, 'eintrag', $id, 'geloescht', (string)$alt['typ']);
 	}
 
 	/** @return Eintrag */

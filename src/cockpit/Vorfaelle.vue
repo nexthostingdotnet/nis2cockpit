@@ -67,7 +67,7 @@
 
 		<NcDialog v-if="neuOffen"
 			:name="t('nis2cockpit', 'Record incident')"
-			size="normal"
+			size="large"
 			@closing="schliessen">
 			<form class="n2-formular" @submit.prevent="anlegen">
 				<div class="n2-breit">

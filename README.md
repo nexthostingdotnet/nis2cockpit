@@ -27,6 +27,14 @@ checklist for the Austrian self-declaration. Plus also adds the 72-hour clock fo
 the report for management and the yearly handbook review. Without Plus, everything already entered stays readable,
 editable and exportable; the built-in basic content applies.
 
+Plus has three plans, chosen by company size: up to 50 employees with up to 3 people with a role, up to 250
+employees with up to 10 people with a role, and more than 250 employees with no limit. People with a role are the
+members of the groups that may edit the cockpit, each person counted once; read-only access (for example for
+management) and administrators outside these groups do not count. The admin settings show how many people have a role.
+If there are more than the plan allows (for example after switching to a smaller plan, or because a group grew),
+nothing is blocked: the settings show a warning, and the editing groups cannot be changed so that more people get a
+role. The free features have no limit.
+
 ### What the licence check sends
 
 Without a key and without a trial this app sends nothing to us. With a key or trial it checks once a day with
