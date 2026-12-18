@@ -1977,7 +1977,7 @@
 		"Register, security measures and an incident clock for NIS2 in your own Nextcloud": {
 			"plural": false,
 			"fundstellen": [
-				"appinfo/info.xml:10"
+				"appinfo/info.xml:11"
 			]
 		},
 		"Registered with the authority on": {
@@ -2104,7 +2104,7 @@
 		"Save": {
 			"plural": false,
 			"fundstellen": [
-				"src/Einstellungen.vue:34",
+				"src/Einstellungen.vue:37",
 				"src/cockpit/Einrichtung.vue:77",
 				"src/cockpit/Handbuch.vue:146",
 				"src/cockpit/Massnahmen.vue:108",
@@ -2122,7 +2122,7 @@
 		"Saved": {
 			"plural": false,
 			"fundstellen": [
-				"src/Einstellungen.vue:88",
+				"src/Einstellungen.vue:91",
 				"src/cockpit/Einrichtung.vue:204"
 			]
 		},
