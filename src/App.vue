@@ -42,6 +42,7 @@
 			</template>
 		</NcAppNavigation>
 		<NcAppContent>
+			<HinweisKarte />
 			<NcLoadingIcon v-if="!stand && !fehler" :size="40" class="n2-mitte" />
 			<NcEmptyContent v-else-if="fehler" :name="fehler" />
 			<div v-else-if="stand" class="n2-seite">
@@ -85,6 +86,7 @@ import { type Ansicht, ausAdresse, stand, standLaden } from './cockpit/store.ts'
 import Uebersicht from './cockpit/Uebersicht.vue'
 import Vorfaelle from './cockpit/Vorfaelle.vue'
 import { usePlus } from './lizenz/usePlus.ts'
+import HinweisKarte from './lizenz/HinweisKarte.vue'
 
 const fehler = ref('')
 const ort = ref(ausAdresse(window.location.hash))

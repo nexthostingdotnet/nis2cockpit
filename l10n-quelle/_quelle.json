@@ -212,7 +212,7 @@
 		"Austria: self-declaration": {
 			"plural": false,
 			"fundstellen": [
-				"src/App.vue:105",
+				"src/App.vue:107",
 				"src/cockpit/Oesterreich.vue:9"
 			]
 		},
@@ -719,7 +719,7 @@
 		"Emergency handbook": {
 			"plural": false,
 			"fundstellen": [
-				"src/App.vue:101",
+				"src/App.vue:103",
 				"src/cockpit/Handbuch.vue:9",
 				"src/cockpit/Handbuch.vue:378",
 				"src/cockpit/Handbuch.vue:387",
@@ -1002,7 +1002,7 @@
 		"Incidents": {
 			"plural": false,
 			"fundstellen": [
-				"src/App.vue:98",
+				"src/App.vue:100",
 				"src/cockpit/Vorfaelle.vue:14",
 				"templates/bericht.php:123"
 			]
@@ -1232,7 +1232,7 @@
 		"Management report": {
 			"plural": false,
 			"fundstellen": [
-				"src/App.vue:102"
+				"src/App.vue:104"
 			]
 		},
 		"management training recorded": {
@@ -1265,7 +1265,7 @@
 		"Measures": {
 			"plural": false,
 			"fundstellen": [
-				"src/App.vue:99",
+				"src/App.vue:101",
 				"src/cockpit/Massnahmen.vue:9"
 			]
 		},
@@ -1444,7 +1444,7 @@
 		"NIS2 Cockpit": {
 			"plural": false,
 			"fundstellen": [
-				"lib/AppInfo/Application.php:72",
+				"lib/AppInfo/Application.php:75",
 				"lib/Notification/Hinweise.php:45",
 				"lib/Settings/AdminSection.php:35",
 				"src/App.vue:7",
@@ -1772,7 +1772,7 @@
 		"Overview": {
 			"plural": false,
 			"fundstellen": [
-				"src/App.vue:97"
+				"src/App.vue:99"
 			]
 		},
 		"Own assessment": {
@@ -1969,7 +1969,7 @@
 		"Register": {
 			"plural": false,
 			"fundstellen": [
-				"src/App.vue:100",
+				"src/App.vue:102",
 				"src/cockpit/Protokoll.vue:96",
 				"src/cockpit/Register.vue:9"
 			]
@@ -2224,12 +2224,6 @@
 			"plural": false,
 			"fundstellen": [
 				"src/cockpit/Vorfaelle.vue:113"
-			]
-		},
-		"Start trial or enter key": {
-			"plural": false,
-			"fundstellen": [
-				"src/cockpit/PlusHinweis.vue:9"
 			]
 		},
 		"Status": {

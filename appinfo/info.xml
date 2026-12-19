@@ -12,6 +12,10 @@
 	<summary lang="de">Register, Sicherheitsmaßnahmen und Meldeuhr für NIS2 in deiner eigenen Nextcloud</summary>
 	<description><![CDATA[**Your NIS2 working tool – inside your own Nextcloud.**
 
+- Free version: works fully without any connection to us.
+- Plus: optional subscription, 30-day trial in the app, no account needed.
+- Provider: Friedl & Friedl GbR (Nexthosting), Germany · [Imprint](https://nexthosting.net/en/impressum)
+
 Keep incidents, measures and reporting deadlines in one place instead of scattered spreadsheets, and know at any time what is due next.
 
 - ⏱️ **Incident clock:** see which report is due when (24 hours, 72 hours, one month), with reminders and fill-in aids to copy
@@ -35,6 +39,10 @@ A working tool, not legal advice: it does not decide whether your organisation i
 [Prices and ordering](https://nexthosting.net/en/apps/nis2-cockpit) · [Documentation](https://docs.nexthosting.net/en/nextcloud-apps/nis2cockpit/) · support@nexthosting.net]]></description>
 	<description lang="de"><![CDATA[**Dein Arbeitswerkzeug für NIS2 – in deiner eigenen Nextcloud.**
 
+- Gratis-Version: läuft vollständig ohne Verbindung zu uns.
+- Plus: freiwilliges Abo, 30 Tage Test in der App, ohne Konto.
+- Anbieter: Friedl & Friedl GbR (Nexthosting), Deutschland · [Impressum](https://nexthosting.net/impressum)
+
 Halte Vorfälle, Maßnahmen und Meldefristen an einem Ort fest statt in verstreuten Tabellen – und wisse jederzeit, was als Nächstes fällig ist.
 
 - ⏱️ **Meldeuhr für Vorfälle:** sieh, welche Meldung wann fällig ist (24 Stunden, 72 Stunden, ein Monat), mit Erinnerungen und Ausfüllhilfen zum Kopieren
@@ -56,7 +64,7 @@ Ein Arbeitswerkzeug für NIS2 (in Deutschland das NIS2UmsuCG), keine Rechtsberat
 **Datenschutz:** Ohne Schlüssel und ohne Test sendet diese App nichts an uns. Mit Schlüssel oder Test prüft sie einmal am Tag die Lizenz und holt die gepflegten Inhalte von lizenz.nexthosting.net (Server in Deutschland) – nie Vorfälle, Maßnahmen, Dateien oder Benutzernamen. Anonyme Nutzungsstatistiken bleiben aus, solange kein Administrator sie einschaltet. [Details](https://docs.nexthosting.net/nextcloud-apps/nis2cockpit/)
 
 [Preise und Bestellung](https://nexthosting.net/apps/nis2-cockpit) · [Anleitung](https://docs.nexthosting.net/nextcloud-apps/nis2cockpit/) · support@nexthosting.net]]></description>
-	<version>0.1.2</version>
+	<version>0.2.0</version>
 	<licence>agpl</licence>
 	<author mail="support@nexthosting.net" homepage="https://nexthosting.net">Nexthosting (Friedl &amp; Friedl GbR)</author>
 	<namespace>Nis2Cockpit</namespace>

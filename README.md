@@ -6,7 +6,17 @@
 
 Register, security measures and an incident clock for NIS2 in your own Nextcloud
 
-App for Nextcloud by Nexthosting (nexthosting.net). Licence: AGPL-3.0-or-later.
+[![Licence: AGPL-3.0-or-later](https://img.shields.io/badge/licence-AGPL--3.0--or--later-blue)](LICENSE)
+[![GitHub release](https://img.shields.io/github/v/release/nexthostingdotnet/nis2cockpit)](https://github.com/nexthostingdotnet/nis2cockpit/releases)
+[![Nextcloud 34–35](https://img.shields.io/badge/Nextcloud-34%E2%80%9335-0082c9)](https://apps.nextcloud.com/apps/nis2cockpit)
+
+- App Store: https://apps.nextcloud.com/apps/nis2cockpit
+- Website: https://nexthosting.net/en/apps/nis2-cockpit
+- Licence: AGPL-3.0-or-later
+- Nextcloud: 34–35
+- The free version sends nothing to us ([what the licence check sends](#what-the-licence-check-sends)).
+
+App for Nextcloud by Nexthosting (nexthosting.net).
 
 The cockpit helps an organisation keep its NIS2 work in one place: a register of systems, service providers and
 risks, the risk management measures (with owner, due date and evidence), an incident clock that shows which report is

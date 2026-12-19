@@ -9,6 +9,7 @@ namespace OCA\Nis2Cockpit\Controller;
 
 use OCA\Nis2Cockpit\AppInfo\Application;
 use OCA\Nis2Cockpit\Lizenz\Gratis;
+use OCA\Nis2Cockpit\Lizenz\Hinweise;
 use OCA\Nis2Cockpit\Lizenz\Plus;
 use OCA\Nis2Cockpit\Lizenz\Uebersicht;
 use OCA\Nis2Cockpit\Service\Einrichtung;
@@ -42,6 +43,7 @@ class SeiteController extends Controller {
 		private Zugriff $zugriff,
 		private IInitialState $initialState,
 		private Uebersicht $uebersicht,
+		private Hinweise $hinweise,
 		private LageDienst $lage,
 		private MassnahmenDienst $massnahmen,
 		private HandbuchDienst $handbuch,
@@ -61,6 +63,8 @@ class SeiteController extends Controller {
 	public function index(): TemplateResponse {
 		$uid = $this->zugriff->verlangeLesen();
 		$this->uebersicht->bereitstellen($this->initialState);
+		// Test- oder Bewertungskarte (nur Admins, höchstens eine je Aufruf; Beschluss Reichweite 19.12.)
+		$this->hinweise->bereitstellen($this->initialState);
 		$this->initialState->provideInitialState('start', [
 			'nutzer' => $uid,
 			'admin' => $this->gruppen->isAdmin($uid),

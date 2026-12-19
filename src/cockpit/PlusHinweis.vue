@@ -6,19 +6,16 @@
 	<div v-if="!hat(funktion)" class="n2-plus">
 		<span class="n2-plus__marke">Plus</span>
 		<span>{{ text }}</span>
-		<a v-if="start.admin" :href="einstellungen" class="n2-plus__link">{{ t('nis2cockpit', 'Start trial or enter key') }}</a>
+		<PlusTestZeile class="n2-plus__link" />
 	</div>
 </template>
 
 <script setup lang="ts">
-import { translate as t } from '@nextcloud/l10n'
-import { generateUrl } from '@nextcloud/router'
+import PlusTestZeile from '../lizenz/PlusTestZeile.vue'
 import { usePlus } from '../lizenz/usePlus.ts'
-import { start } from './store.ts'
 
 defineProps<{ funktion: string, text: string }>()
 const { hat } = usePlus()
-const einstellungen = generateUrl('/settings/admin/nis2cockpit')
 </script>
 
 <style scoped>

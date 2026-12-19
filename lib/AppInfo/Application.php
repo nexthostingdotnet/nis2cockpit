@@ -11,6 +11,7 @@ use OCA\Nis2Cockpit\Diagnose\AppDiagnose;
 use OCA\Nis2Cockpit\Inhalt\Quelle;
 use OCA\Nis2Cockpit\Lizenz\DiagnoseQuelle;
 use OCA\Nis2Cockpit\Lizenz\FunktionenQuelle;
+use OCA\Nis2Cockpit\Lizenz\HinweisQuelle;
 use OCA\Nis2Cockpit\Lizenz\InhaltQuelle;
 use OCA\Nis2Cockpit\Lizenz\Notifier;
 use OCA\Nis2Cockpit\Lizenz\PlusMiddleware;
@@ -18,6 +19,7 @@ use OCA\Nis2Cockpit\Middleware\FehlerMiddleware;
 use OCA\Nis2Cockpit\Middleware\ZugriffMiddleware;
 use OCA\Nis2Cockpit\Notification\Hinweise;
 use OCA\Nis2Cockpit\Plus\Funktionen;
+use OCA\Nis2Cockpit\Plus\Hinweise as KartenHinweise;
 use OCA\Nis2Cockpit\Service\Zugriff;
 use OCP\AppFramework\App;
 use OCP\AppFramework\Bootstrap\IBootContext;
@@ -40,6 +42,7 @@ class Application extends App implements IBootstrap {
 	public function register(IRegistrationContext $context): void {
 		// Lizenzpaket (lib/Lizenz, erzeugt aus pakete/lizenz): Plus-Funktionen der App und Benachrichtigungen
 		$context->registerServiceAlias(FunktionenQuelle::class, Funktionen::class);
+		$context->registerServiceAlias(HinweisQuelle::class, KartenHinweise::class);
 		// Diagnosebericht und anonyme Nutzungsstatistik (Opt-in): Beitrag der App
 		$context->registerServiceAlias(DiagnoseQuelle::class, AppDiagnose::class);
 		$context->registerServiceAlias(InhaltQuelle::class, Quelle::class);
