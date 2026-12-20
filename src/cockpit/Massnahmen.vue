@@ -38,21 +38,23 @@
 					<span class="n2-leise n2-klein">{{ g.umgesetzt }}/{{ g.liste.length }}</span>
 				</h3>
 				<ul class="n2-karten">
-					<li v-for="m in g.liste"
-						:key="m.id"
-						class="n2-mkarte"
-						@click="oeffnen(m)">
-						<div class="n2-mkarte__titel">
-							<strong>{{ m.titel }}</strong>
-							<span class="n2-chip" :class="'n2-chip--' + m.status">{{ statusText(m.status) }}</span>
-						</div>
-						<div class="n2-leise n2-klein">
-							<span v-if="m.verantwortlich_name">{{ m.verantwortlich_name }}</span>
-							<span v-if="m.faellig" :class="{ 'n2-rot': ueberfaellig(m) }">
-								{{ m.verantwortlich_name ? ' · ' : '' }}{{ t('nis2cockpit', 'due {tag}', { tag: tag(m.faellig) }) }}
+					<li v-for="m in g.liste" :key="m.id">
+						<button type="button"
+							class="n2-mkarte"
+							data-test="massnahme"
+							@click="oeffnen(m)">
+							<span class="n2-mkarte__titel">
+								<strong>{{ m.titel }}</strong>
+								<span class="n2-chip" :class="'n2-chip--' + m.status">{{ statusText(m.status) }}</span>
 							</span>
-							<span v-if="m.katalog_id"> · {{ t('nis2cockpit', 'from catalogue') }}</span>
-						</div>
+							<span class="n2-mkarte__info n2-leise n2-klein">
+								<span v-if="m.verantwortlich_name">{{ m.verantwortlich_name }}</span>
+								<span v-if="m.faellig" :class="{ 'n2-rot': ueberfaellig(m) }">
+									{{ m.verantwortlich_name ? ' · ' : '' }}{{ t('nis2cockpit', 'due {tag}', { tag: tag(m.faellig) }) }}
+								</span>
+								<span v-if="m.katalog_id"> · {{ t('nis2cockpit', 'from catalogue') }}</span>
+							</span>
+						</button>
 					</li>
 				</ul>
 			</section>
@@ -333,20 +335,43 @@ onMounted(async () => {
 
 .n2-karten {
 	display: grid;
-	grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+	grid-template-columns: repeat(auto-fill, minmax(min(100%, 320px), 1fr));
 	gap: 10px;
 }
 
+/* Schaltfläche statt Listeneintrag: per Tab erreichbar, Enter/Leertaste öffnen den Dialog.
+   Die Nextcloud-Grundregeln für button werden hier zurückgesetzt. */
 .n2-mkarte {
+	display: block;
+	width: 100%;
+	height: 100%;
+	min-height: 0;
+	margin: 0;
 	padding: 12px 14px;
 	border: 1px solid var(--color-border);
 	border-radius: var(--border-radius-container-large, 12px);
 	cursor: pointer;
 	background: var(--color-main-background);
+	color: var(--color-main-text);
+	font: inherit;
+	font-weight: normal;
+	text-align: start;
+	white-space: normal;
 }
 
 .n2-mkarte:hover {
 	border-color: var(--color-primary-element);
+	background: var(--color-main-background);
+}
+
+.n2-mkarte:focus-visible {
+	outline: 2px solid var(--color-main-text);
+	outline-offset: 2px;
+	box-shadow: none;
+}
+
+.n2-mkarte__info {
+	display: block;
 }
 
 .n2-mkarte__titel {

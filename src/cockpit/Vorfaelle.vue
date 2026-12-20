@@ -26,43 +26,52 @@
 			<div v-else-if="!liste.length" class="n2-leer">
 				{{ t('nis2cockpit', 'No incidents recorded. When something happens, start the clock here – it shows which report is due when.') }}
 			</div>
-			<table v-else class="n2-tabelle">
-				<thead>
-					<tr>
-						<th>{{ t('nis2cockpit', 'Incident') }}</th>
-						<th>{{ t('nis2cockpit', 'Aware since') }}</th>
-						<th>{{ t('nis2cockpit', 'Next deadline') }}</th>
-						<th>{{ t('nis2cockpit', 'Status') }}</th>
-					</tr>
-				</thead>
-				<tbody>
-					<tr v-for="v in liste"
-						:key="v.id"
-						class="n2-klickbar"
-						@click="gehe('vorfaelle', v.id)">
-						<td>
-							<strong>{{ v.titel }}</strong>
-							<div class="n2-leise n2-klein">
-								{{ artText(v.art) }} · {{ v.profil_titel }}
-							</div>
-						</td>
-						<td class="n2-zahl">
-							{{ zeit(v.kenntnis) }}
-						</td>
-						<td>
-							<span v-if="v.naechste" class="n2-chip" :class="'n2-chip--' + (v.naechste.ueberfaellig ? 'ueber' : 'laeuft')">
-								{{ restText(v.naechste.faellig, uhr) }}
-							</span>
-							<span v-else class="n2-leise">–</span>
-						</td>
-						<td>
-							<span class="n2-chip" :class="v.status === 'offen' ? 'n2-chip--knapp' : 'n2-chip--erledigt'">
-								{{ v.status === 'offen' ? t('nis2cockpit', 'open') : t('nis2cockpit', 'closed') }}
-							</span>
-						</td>
-					</tr>
-				</tbody>
-			</table>
+			<!-- Schmaler Inhaltsbereich (Container Query): jede Zeile wird zur Karte mit Titel und Frist oben. -->
+			<div v-else class="n2-vfliste">
+				<table class="n2-tabelle">
+					<thead>
+						<tr>
+							<th>{{ t('nis2cockpit', 'Incident') }}</th>
+							<th>{{ t('nis2cockpit', 'Aware since') }}</th>
+							<th>{{ t('nis2cockpit', 'Next deadline') }}</th>
+							<th>{{ t('nis2cockpit', 'Status') }}</th>
+						</tr>
+					</thead>
+					<tbody>
+						<tr v-for="v in liste"
+							:key="v.id"
+							class="n2-klickbar"
+							data-test="vorfall-zeile"
+							@click="gehe('vorfaelle', v.id)">
+							<td class="n2-vfliste__titel">
+								<a :href="'#/vorfaelle/' + v.id" class="n2-vfliste__link" @click.stop>{{ v.titel }}</a>
+								<div class="n2-leise n2-klein">
+									{{ artText(v.art) }} · {{ v.profil_titel }}
+								</div>
+							</td>
+							<td class="n2-vfliste__kenntnis">
+								<span class="n2-vfliste__breit n2-zahl">{{ zeit(v.kenntnis) }}</span>
+								<span class="n2-vfliste__schmal n2-leise n2-klein">{{ t('nis2cockpit', 'Aware since {zeit}', { zeit: zeit(v.kenntnis) }) }}</span>
+							</td>
+							<td class="n2-vfliste__frist">
+								<span v-if="v.naechste" class="n2-frist" data-test="frist">
+									<span class="n2-chip" :class="'n2-chip--' + (v.naechste.ueberfaellig ? 'ueber' : 'laeuft')">
+										<NcIconSvgWrapper :svg="ICONS.vorfall" :size="16" inline />
+										{{ restText(v.naechste.faellig, uhr) }}
+									</span>
+									<span class="n2-leise n2-klein n2-zahl">{{ t('nis2cockpit', 'due {zeit}', { zeit: zeit(v.naechste.faellig) }) }}</span>
+								</span>
+								<span v-else class="n2-leise">–</span>
+							</td>
+							<td class="n2-vfliste__status">
+								<span class="n2-chip" :class="v.status === 'offen' ? 'n2-chip--knapp' : 'n2-chip--erledigt'">
+									{{ v.status === 'offen' ? t('nis2cockpit', 'open') : t('nis2cockpit', 'closed') }}
+								</span>
+							</td>
+						</tr>
+					</tbody>
+				</table>
+			</div>
 		</template>
 
 		<NcDialog v-if="neuOffen"
@@ -122,6 +131,7 @@ import { translate as t } from '@nextcloud/l10n'
 import NcButton from '@nextcloud/vue/components/NcButton'
 import NcDateTimePickerNative from '@nextcloud/vue/components/NcDateTimePickerNative'
 import NcDialog from '@nextcloud/vue/components/NcDialog'
+import NcIconSvgWrapper from '@nextcloud/vue/components/NcIconSvgWrapper'
 import NcLoadingIcon from '@nextcloud/vue/components/NcLoadingIcon'
 import NcNoteCard from '@nextcloud/vue/components/NcNoteCard'
 import NcRadioGroup from '@nextcloud/vue/components/NcRadioGroup'
@@ -132,6 +142,7 @@ import NcTextField from '@nextcloud/vue/components/NcTextField'
 import { computed, onMounted, ref, watch } from 'vue'
 import { usePlus } from '../lizenz/usePlus.ts'
 import { fehlerText, holen, senden } from './api.ts'
+import { ICONS } from './icons.ts'
 import PlusHinweis from './PlusHinweis.vue'
 import { gehe, stand, standLaden, useUhr } from './store.ts'
 import { artText, restText, zeit } from './texte.ts'
@@ -266,5 +277,107 @@ onMounted(async () => {
 .n2-zahl {
 	font-variant-numeric: tabular-nums;
 	white-space: nowrap;
+}
+
+.n2-vfliste {
+	container-type: inline-size;
+}
+
+/* Nextcloud setzt in Tabellenzellen nowrap; lange Titel sollen umbrechen */
+.n2-vfliste__titel {
+	white-space: normal;
+}
+
+.n2-vfliste__link {
+	font-weight: 700;
+	color: var(--color-main-text);
+	overflow-wrap: anywhere;
+}
+
+.n2-vfliste__link:hover {
+	text-decoration: underline;
+}
+
+.n2-frist {
+	display: flex;
+	flex-direction: column;
+	align-items: flex-start;
+	gap: 2px;
+}
+
+.n2-vfliste__schmal {
+	display: none;
+}
+
+/* Kartenansicht, sobald die vier Spalten nicht mehr nebeneinander passen */
+@container (max-width: 600px) {
+	.n2-tabelle,
+	.n2-tabelle tbody,
+	.n2-tabelle td {
+		display: block;
+	}
+
+	.n2-tabelle thead {
+		display: none;
+	}
+
+	.n2-tabelle tr {
+		display: grid;
+		grid-template-columns: minmax(0, 1fr) auto;
+		grid-template-areas:
+			'titel status'
+			'frist frist'
+			'kenntnis kenntnis';
+		gap: 6px 12px;
+		margin-bottom: 10px;
+		padding: 12px 14px;
+		border: 1px solid var(--color-border);
+		border-radius: var(--border-radius-container-large, 12px);
+	}
+
+	.n2-tabelle td {
+		padding: 0;
+		border: 0;
+	}
+
+	.n2-tabelle tr.n2-klickbar:hover td {
+		background: none;
+	}
+
+	.n2-tabelle tr.n2-klickbar:hover {
+		border-color: var(--color-primary-element);
+	}
+
+	.n2-vfliste__titel {
+		grid-area: titel;
+		min-width: 0;
+	}
+
+	.n2-vfliste__status {
+		grid-area: status;
+	}
+
+	.n2-vfliste__frist {
+		grid-area: frist;
+	}
+
+	.n2-vfliste__kenntnis {
+		grid-area: kenntnis;
+	}
+
+	.n2-frist {
+		flex-direction: row;
+		flex-wrap: wrap;
+		align-items: center;
+		gap: 4px 10px;
+	}
+
+	.n2-vfliste__breit {
+		display: none;
+	}
+
+	.n2-vfliste__schmal {
+		display: inline;
+	}
 }
 </style>

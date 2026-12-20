@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.2.1 – 2026-12-20
+
+- Incidents: the next deadline is clearly readable in light and dark mode and shows a clock symbol, the time left and the due date together.
+- Keyboard: incident titles are links, measures are buttons, and every reporting step can be opened and closed with the keyboard (screen readers announce whether it is open).
+- Small screens: the overview tiles wrap, the link to the reporting channel moves below the profile, and the incident list switches to compact cards with title and deadline at the top. Nothing sticks out to the right any more.
+- Admin settings: the access settings come first, with a one-line Plus status and a link "Plus and prices" at the top. The Plus section follows below. The number of people allowed by the plan updates right after starting the trial.
+
 ## 0.2.0 – 2026-12-19
 
 - Start page (administrators only): after a few days of real use the app may show one quiet card offering the free 30-day trial of Plus, and later one asking for an honest rating in the Nextcloud App Store. At most one card per page view, each with "Later" and "Don't show again". No notification, no pop-up. They can be switched off on the Plus page ("Hints in this app (trial, rating)").

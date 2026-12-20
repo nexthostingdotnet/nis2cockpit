@@ -163,7 +163,12 @@ onBeforeUnmount(() => window.removeEventListener('hashchange', adresseGeaendert)
 	min-height: 44px;
 }
 
+.n2-kopf > div {
+	min-width: 0;
+}
+
 .n2-kopf h2 {
+	overflow-wrap: anywhere;
 	margin: 0;
 	font-size: 22px;
 	font-weight: 700;
@@ -267,9 +272,12 @@ onBeforeUnmount(() => window.removeEventListener('hashchange', adresseGeaendert)
 	color: var(--color-text-maxcontrast);
 }
 
+/* Normale Textfarbe auf leichter Tönung: --color-primary-element-text-dark ist für Text auf der kräftigen
+   Primärfarbe gedacht und hatte hier nur etwa 1,1 : 1 (hell) bzw. 1,2 : 1 (dunkel). */
 .n2-chip--laeuft {
 	background: color-mix(in srgb, var(--color-primary-element) 14%, transparent);
-	color: var(--color-primary-element-text-dark, var(--color-primary-element));
+	color: var(--color-main-text);
+	font-variant-numeric: tabular-nums;
 }
 
 .n2-tabelle {

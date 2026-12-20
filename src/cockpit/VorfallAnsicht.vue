@@ -56,9 +56,15 @@
 				:key="s.id"
 				class="n2-schritt"
 				:class="'n2-schritt--' + ampelVon(s.id)">
-				<div class="n2-schritt__kopf" @click="offen = offen === s.id ? null : s.id">
+				<button :id="'n2-kopf-' + s.id"
+					type="button"
+					class="n2-schritt__kopf"
+					data-test="schritt-kopf"
+					:aria-expanded="offen === s.id ? 'true' : 'false'"
+					:aria-controls="'n2-schritt-' + s.id"
+					@click="offen = offen === s.id ? null : s.id">
 					<span class="n2-schritt__punkt" />
-					<div class="n2-schritt__titel">
+					<span class="n2-schritt__titel">
 						<strong>{{ s.titel }}</strong>
 						<span class="n2-leise n2-klein">
 							{{ fristDauer(s.frist) }}<template v-if="s.bezug !== 'kenntnis'">
@@ -68,26 +74,31 @@
 								· {{ t('nis2cockpit', 'only if needed') }}
 							</template>
 						</span>
-					</div>
-					<div class="n2-schritt__uhr">
+					</span>
+					<span class="n2-schritt__uhr">
 						<template v-if="f(s.id).erledigt">
 							<span class="n2-chip n2-chip--erledigt">✓ {{ t('nis2cockpit', 'done') }}</span>
 							<span class="n2-leise n2-klein">{{ zeit(f(s.id).erledigt!) }}</span>
 						</template>
 						<template v-else-if="f(s.id).faellig !== null">
-							<span class="n2-schritt__rest">{{ restText(f(s.id).faellig!, uhr) }}</span>
+							<span class="n2-schritt__rest">
+								<NcIconSvgWrapper :svg="ICONS.vorfall" :size="18" inline />
+								{{ restText(f(s.id).faellig!, uhr) }}
+							</span>
 							<span class="n2-leise n2-klein">
 								{{ f(s.id).vorlaeufig ? t('nis2cockpit', 'provisionally') + ' ' : '' }}{{ t('nis2cockpit', 'due {zeit}', { zeit: zeit(f(s.id).faellig!) }) }}
 							</span>
 						</template>
 						<span v-else class="n2-leise n2-klein">{{ t('nis2cockpit', 'no fixed deadline') }}</span>
-					</div>
-				</div>
+					</span>
+				</button>
 				<div v-if="f(s.id).faellig !== null && !f(s.id).erledigt" class="n2-schritt__fortschritt">
 					<i :style="{ width: (anteil(f(s.id), uhr) * 100).toFixed(1) + '%' }" />
 				</div>
 
-				<div v-if="offen === s.id" class="n2-schritt__inhalt">
+				<div v-show="offen === s.id"
+					:id="'n2-schritt-' + s.id"
+					class="n2-schritt__inhalt">
 					<p v-if="s.beschreibung" class="n2-vf__beschreibung">
 						{{ s.beschreibung }}
 					</p>
@@ -185,12 +196,14 @@ import { confirmPassword, PasswordConfirmationCancelledError } from '@nextcloud/
 import NcButton from '@nextcloud/vue/components/NcButton'
 import NcDateTimePickerNative from '@nextcloud/vue/components/NcDateTimePickerNative'
 import NcDialog from '@nextcloud/vue/components/NcDialog'
+import NcIconSvgWrapper from '@nextcloud/vue/components/NcIconSvgWrapper'
 import NcNoteCard from '@nextcloud/vue/components/NcNoteCard'
 import NcSelect from '@nextcloud/vue/components/NcSelect'
 import NcTextArea from '@nextcloud/vue/components/NcTextArea'
 import NcTextField from '@nextcloud/vue/components/NcTextField'
 import { computed, reactive, ref, watch } from 'vue'
 import { fehlerText, senden } from './api.ts'
+import { ICONS } from './icons.ts'
 import { stand, useUhr } from './store.ts'
 import { artText, einschaetzungText, fristDauer, restText, zeit } from './texte.ts'
 import type { Frist, SchrittStand, Vorfall } from './typen.ts'
@@ -351,12 +364,20 @@ async function loeschen() {
 	color: var(--color-text-maxcontrast);
 }
 
+/* Auf schmalen Flächen rutscht der Behördenlink unter den Profiltext (flex-wrap). */
 .n2-vf__profil {
 	display: flex;
+	flex-wrap: wrap;
 	justify-content: space-between;
 	align-items: flex-start;
-	gap: 16px;
+	gap: 12px 16px;
 	margin-bottom: 20px;
+}
+
+.n2-vf__profil > div {
+	flex: 1 1 20rem;
+	min-width: 0;
+	overflow-wrap: anywhere;
 }
 
 .n2-vf__hinweis {
@@ -365,7 +386,10 @@ async function loeschen() {
 }
 
 .n2-vf__portal {
-	flex: none;
+	flex: 0 1 auto;
+	max-width: 100%;
+	box-sizing: border-box;
+	overflow-wrap: anywhere;
 	padding: 8px 14px;
 	border-radius: var(--border-radius-element, 8px);
 	border: 1px solid var(--color-primary-element);
@@ -387,6 +411,7 @@ async function loeschen() {
 	margin: 0 0 24px;
 	padding: 0;
 	list-style: none;
+	container-type: inline-size;
 }
 
 .n2-schritt {
@@ -413,17 +438,52 @@ async function loeschen() {
 	border-left-color: var(--color-element-success, var(--color-success));
 }
 
+/* Schaltfläche mit aria-expanded; die Nextcloud-Grundregeln für button werden zurückgesetzt. */
 .n2-schritt__kopf {
 	display: grid;
-	grid-template-columns: 14px 1fr auto;
+	grid-template-columns: 14px minmax(0, 1fr) auto;
 	gap: 14px;
 	align-items: center;
+	width: 100%;
+	min-height: 0;
+	margin: 0;
 	padding: 14px 18px;
+	border: 0;
+	border-radius: 0;
+	background: transparent;
+	color: var(--color-main-text);
+	font: inherit;
+	font-weight: normal;
+	text-align: start;
+	white-space: normal;
 	cursor: pointer;
 }
 
 .n2-schritt__kopf:hover {
 	background: var(--color-background-hover);
+}
+
+.n2-schritt__kopf:focus-visible {
+	outline: 2px solid var(--color-main-text);
+	outline-offset: -4px;
+	box-shadow: none;
+}
+
+@container (max-width: 520px) {
+	.n2-schritt__kopf {
+		grid-template-columns: 14px minmax(0, 1fr);
+		gap: 6px 12px;
+	}
+
+	.n2-schritt__kopf .n2-schritt__uhr {
+		grid-column: 2;
+		align-items: flex-start;
+		text-align: start;
+	}
+
+	.n2-schritt .n2-schritt__inhalt {
+		padding-inline-start: 18px;
+	}
 }
 
 .n2-schritt__punkt {
@@ -463,6 +523,9 @@ async function loeschen() {
 }
 
 .n2-schritt__rest {
+	display: inline-flex;
+	align-items: center;
+	gap: 6px;
 	font-size: 20px;
 	font-weight: 700;
 	font-variant-numeric: tabular-nums;

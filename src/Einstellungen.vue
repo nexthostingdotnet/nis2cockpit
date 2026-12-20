@@ -4,8 +4,9 @@
 -->
 <template>
 	<div class="nis2cockpit-einstellungen">
-		<!-- Plus-Abschnitt aus dem Lizenzpaket (src/lizenz, Kopie – nicht hier ändern). -->
-		<PlusSeite />
+		<!-- Zuerst die fachliche Einrichtung; oben nur eine Zeile Lizenzstatus mit Link zum Plus-Abschnitt (#plus).
+		     PlusKurzstatus und PlusSeite stammen aus dem Lizenzpaket (src/lizenz, Kopie – nicht hier ändern). -->
+		<PlusKurzstatus />
 		<NcSettingsSection :name="t('nis2cockpit', 'Access to NIS2 Cockpit')"
 			:description="t('nis2cockpit', 'Who may see and edit the cockpit. Without groups, only administrators have access. Incidents and risks are confidential – keep the groups small.')">
 			<NcNoteCard v-if="fehler" type="error" :text="fehler" />
@@ -39,6 +40,7 @@
 				</div>
 			</div>
 		</NcSettingsSection>
+		<PlusSeite />
 	</div>
 </template>
 
@@ -54,7 +56,9 @@ import NcSelect from '@nextcloud/vue/components/NcSelect'
 import NcSettingsSection from '@nextcloud/vue/components/NcSettingsSection'
 import { onMounted, ref } from 'vue'
 import { fehlerText } from './cockpit/api.ts'
+import PlusKurzstatus from './lizenz/PlusKurzstatus.vue'
 import PlusSeite from './lizenz/PlusSeite.vue'
+import { beiPlusWechsel } from './lizenz/plusWechsel.ts'
 
 type Gruppe = { id: string, name: string }
 /** grenze: null = Plus aus (keine Grenze), 0 = unbegrenzt */
@@ -102,6 +106,16 @@ onMounted(async () => {
 		geladen.value = true
 	} catch (e) {
 		fehler.value = fehlerText(e)
+	}
+})
+// Test gestartet oder Plan gewechselt (Plus-Abschnitt weiter unten): nur die Personengrenze neu holen,
+// noch nicht gespeicherte Gruppenauswahl bleibt stehen
+beiPlusWechsel(async () => {
+	try {
+		const r = (await axios.get<Stand>(adresse)).data
+		plaetze.value = r.plaetze ?? { genutzt: 0, grenze: null, ueberschritten: false }
+	} catch {
+		// Anzeige bleibt beim bisherigen Stand
 	}
 })
 </script>

@@ -190,7 +190,7 @@ function balkenTitel(bereich: string): string {
 <style scoped>
 .n2-ueb__alarm {
 	display: grid;
-	grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+	grid-template-columns: repeat(auto-fill, minmax(min(100%, 280px), 1fr));
 	gap: 12px;
 	margin-bottom: 20px;
 }
@@ -222,17 +222,12 @@ function balkenTitel(bereich: string): string {
 	font-weight: 600;
 }
 
+/* So viele Spalten, wie in den Inhaltsbereich passen (bei 390 px eine Kennzahl je Zeile) */
 .n2-ueb__kacheln {
 	display: grid;
-	grid-template-columns: repeat(4, 1fr);
+	grid-template-columns: repeat(auto-fit, minmax(min(100%, 13rem), 1fr));
 	gap: 16px;
 	margin-bottom: 20px;
-}
-
-@media (max-width: 900px) {
-	.n2-ueb__kacheln {
-		grid-template-columns: repeat(2, 1fr);
-	}
 }
 
 .n2-ueb__kachel {
@@ -240,6 +235,8 @@ function balkenTitel(bereich: string): string {
 	flex-direction: column;
 	justify-content: center;
 	min-height: 104px;
+	min-width: 0;
+	overflow-wrap: break-word;
 	color: var(--color-main-text);
 }
 
@@ -265,11 +262,14 @@ a.n2-ueb__kachel:hover {
 	flex-direction: row;
 	align-items: center;
 	justify-content: flex-start;
-	gap: 14px;
+	flex-wrap: wrap;
+	gap: 10px 14px;
 }
 
 .n2-ueb__kachel--ring div {
 	display: flex;
+	flex: 1 1 8rem;
+	min-width: 0;
 	flex-direction: column;
 }
 
