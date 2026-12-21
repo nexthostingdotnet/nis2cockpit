@@ -61,6 +61,26 @@ class ZugriffMiddlewareTest extends TestCase {
 		$this->addToAssertionCount(1);
 	}
 
+	/** Jeder Controller mit Routen für normale Nutzer steht in der Liste (fehlte beim WarnungController in 0.3.0). */
+	public function testAlleControllerFuerNutzerSindErfasst(): void {
+		$geprueft = 0;
+		foreach (glob(__DIR__ . '/../../../lib/Controller/*Controller.php') ?: [] as $datei) {
+			if (preg_match('/^\s*#\[NoAdminRequired\]/m', (string)file_get_contents($datei)) !== 1) {
+				continue;
+			}
+			/** @var class-string $klasse */
+			$klasse = 'OCA\\Nis2Cockpit\\Controller\\' . basename($datei, '.php');
+			try {
+				(new ZugriffMiddleware($this->zugriff(false)))->beforeController($this->createMock($klasse), 'x');
+				$this->fail($klasse . ' fehlt in der ZugriffMiddleware');
+			} catch (Fehler $e) {
+				$this->assertSame(404, $e->status, $klasse);
+			}
+			$geprueft++;
+		}
+		$this->assertGreaterThanOrEqual(5, $geprueft);
+	}
+
 	public function testReihenfolgeDerMiddlewares(): void {
 		$code = (string)file_get_contents(__DIR__ . '/../../../lib/AppInfo/Application.php');
 		$fehler = strpos($code, 'registerMiddleware(FehlerMiddleware::class)');

@@ -11,6 +11,7 @@ use OCA\Nis2Cockpit\Controller\CockpitController;
 use OCA\Nis2Cockpit\Controller\HandbuchController;
 use OCA\Nis2Cockpit\Controller\SeiteController;
 use OCA\Nis2Cockpit\Controller\VorfallController;
+use OCA\Nis2Cockpit\Controller\WarnungController;
 use OCA\Nis2Cockpit\Service\Zugriff;
 use OCP\AppFramework\Middleware;
 
@@ -23,7 +24,7 @@ use OCP\AppFramework\Middleware;
  * @psalm-api
  */
 class ZugriffMiddleware extends Middleware {
-	private const CONTROLLER = [CockpitController::class, HandbuchController::class, VorfallController::class, SeiteController::class];
+	private const CONTROLLER = [CockpitController::class, HandbuchController::class, VorfallController::class, SeiteController::class, WarnungController::class];
 
 	public function __construct(
 		private Zugriff $zugriff,

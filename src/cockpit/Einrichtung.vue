@@ -84,26 +84,32 @@
 			<p class="n2-leise n2-klein">
 				{{ t('nis2cockpit', 'With Plus, the cockpit fetches maintained content (deadline profiles, catalogue, templates) once a day, signed by Nexthosting. Without it, the built-in basic version applies.') }}
 			</p>
-			<table class="n2-tabelle">
-				<thead>
-					<tr>
-						<th>{{ t('nis2cockpit', 'Content') }}</th>
-						<th>{{ t('nis2cockpit', 'Status') }}</th>
-						<th>{{ t('nis2cockpit', 'Version') }}</th>
-						<th>{{ t('nis2cockpit', 'Last fetched') }}</th>
-					</tr>
-				</thead>
-				<tbody>
-					<tr v-for="(s, paket) in stand?.inhalte ?? {}" :key="paket">
-						<td>{{ paketText(paket) }}</td>
-						<td>
-							<span class="n2-chip" :class="'n2-chip--' + chip(s.zustand)">{{ zustandText(s.zustand) }}</span>
-						</td>
-						<td>{{ s.version ? t('nis2cockpit', '{v} of {stand}', { v: s.version, stand: tag(s.stand) }) : '–' }}</td>
-						<td>{{ s.letzter_abruf ? zeit(Date.parse(s.letzter_abruf) / 1000) : '–' }}</td>
-					</tr>
-				</tbody>
-			</table>
+			<div class="n2-rahmen">
+				<table class="n2-tabelle">
+					<thead>
+						<tr>
+							<th>{{ t('nis2cockpit', 'Content') }}</th>
+							<th>{{ t('nis2cockpit', 'Status') }}</th>
+							<th>{{ t('nis2cockpit', 'Version') }}</th>
+							<th>{{ t('nis2cockpit', 'Last fetched') }}</th>
+						</tr>
+					</thead>
+					<tbody>
+						<tr v-for="(s, paket) in stand?.inhalte ?? {}" :key="paket">
+							<td>{{ paketText(paket) }}</td>
+							<td :data-spalte="t('nis2cockpit', 'Status')">
+								<span class="n2-chip" :class="'n2-chip--' + chip(s.zustand)">{{ zustandText(s.zustand) }}</span>
+							</td>
+							<td :data-spalte="t('nis2cockpit', 'Version')">
+								{{ s.version ? t('nis2cockpit', '{v} of {stand}', { v: s.version, stand: tag(s.stand) }) : '–' }}
+							</td>
+							<td :data-spalte="t('nis2cockpit', 'Last fetched')">
+								{{ s.letzter_abruf ? zeit(Date.parse(s.letzter_abruf) / 1000) : '–' }}
+							</td>
+						</tr>
+					</tbody>
+				</table>
+			</div>
 			<div v-if="start.admin" class="n2-knoepfe n2-fuss">
 				<NcButton :disabled="holenLaeuft" @click="inhalteHolen">
 					{{ t('nis2cockpit', 'Fetch maintained content now') }}

@@ -17,7 +17,7 @@ use OCP\IDBConnection;
  * @psalm-api
  */
 class Tabelle {
-	public const TABELLEN = ['nis2_eintrag', 'nis2_massnahme', 'nis2_vorfall', 'nis2_handbuch', 'nis2_punkt', 'nis2_protokoll', 'nis2_paket'];
+	public const TABELLEN = ['nis2_eintrag', 'nis2_massnahme', 'nis2_vorfall', 'nis2_handbuch', 'nis2_punkt', 'nis2_protokoll', 'nis2_paket', 'nis2_software', 'nis2_warnung'];
 
 	public function __construct(
 		private IDBConnection $db,

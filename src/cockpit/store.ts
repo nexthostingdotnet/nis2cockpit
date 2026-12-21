@@ -8,9 +8,9 @@ import { onBeforeUnmount, onMounted, ref } from 'vue'
 import { holen } from './api.ts'
 import type { Stand } from './typen.ts'
 
-export type Ansicht = 'uebersicht' | 'vorfaelle' | 'massnahmen' | 'register' | 'handbuch' | 'bericht' | 'oesterreich' | 'einrichtung' | 'protokoll'
+export type Ansicht = 'uebersicht' | 'vorfaelle' | 'massnahmen' | 'register' | 'handbuch' | 'bericht' | 'oesterreich' | 'warnungen' | 'einrichtung' | 'protokoll'
 
-export const ANSICHTEN: Ansicht[] = ['uebersicht', 'vorfaelle', 'massnahmen', 'register', 'handbuch', 'bericht', 'oesterreich', 'einrichtung', 'protokoll']
+export const ANSICHTEN: Ansicht[] = ['uebersicht', 'vorfaelle', 'massnahmen', 'register', 'handbuch', 'bericht', 'oesterreich', 'warnungen', 'einrichtung', 'protokoll']
 
 export interface Start { nutzer: string, admin: boolean, darf_bearbeiten: boolean }
 

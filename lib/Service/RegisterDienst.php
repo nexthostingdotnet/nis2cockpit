@@ -81,7 +81,7 @@ class RegisterDienst {
 	public function loeschen(int $id, string $uid): void {
 		$alt = $this->zeile($id);
 		$this->tabelle->loeschen('nis2_eintrag', $id);
-		$this->protokoll->vermerken($uid, 'eintrag', $id, 'geloescht', (string)$alt['typ']);
+		$this->protokoll->vermerken($uid, 'eintrag', $id, 'geloescht', (string)$alt['typ'] . ': ' . (string)$alt['name']);
 	}
 
 	/** @return Eintrag */

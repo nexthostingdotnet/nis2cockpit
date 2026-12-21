@@ -7,6 +7,7 @@
 // Länderprofile) bleibt, wie es gespeichert wurde.
 import { translate as t } from '@nextcloud/l10n'
 import { artText, einschaetzungText, statusText, tag, typText, zeit } from './texte.ts'
+import { warnStatusText } from './warnungen.ts'
 
 const TYPEN = ['system', 'dienstleister', 'risiko']
 
@@ -123,7 +124,9 @@ function vorfallGeloescht(notiz: string): string {
 
 /** Typ eines Registereintrags aus dem Protokoll (nur wenn der Server ihn vermerkt hat). */
 export function registerTyp(objekt: string, notiz: string | null): string | null {
-	return objekt === 'eintrag' && notiz !== null && TYPEN.includes(notiz) ? notiz : null
+	// beim Löschen steht der Name dahinter: „system: Mailserver“
+	const typ = notiz?.split(': ', 1)[0] ?? ''
+	return objekt === 'eintrag' && TYPEN.includes(typ) ? typ : null
 }
 
 /** Spalte „Bereich“: Bereichsname, bei Registereinträgen mit Typ, und die Nummer. */
@@ -134,8 +137,12 @@ export function bereichText(objekt: string, name: string, objektId: number | nul
 
 /** Spalte „Detail“. */
 export function notizText(objekt: string, aktion: string, notiz: string | null): string {
-	if (notiz === null || notiz === '' || registerTyp(objekt, notiz) !== null) {
+	if (notiz === null || notiz === '') {
 		return ''
+	}
+	const typ = registerTyp(objekt, notiz)
+	if (typ !== null) {
+		return notiz.slice(typ.length + 2)
 	}
 	if (objekt === 'vorfall') {
 		if (aktion === 'angelegt') {
@@ -163,6 +170,18 @@ export function notizText(objekt: string, aktion: string, notiz: string | null):
 		if (m) {
 			return statusText(m[1]!) + ' → ' + statusText(m[2]!)
 		}
+	}
+	if (objekt === 'warnung' && aktion === 'status') {
+		// mehrere auf einmal: „erledigt: 12, 15“
+		const m = /^(\w+): ([\d, ]+)$/.exec(notiz)
+		if (m) {
+			const ids = m[2]!.split(', ')
+			return warnStatusText(m[1]!) + ' (' + ids.length + '): ' + ids.map((i) => '#' + i).join(', ')
+		}
+		return warnStatusText(notiz)
+	}
+	if (objekt === 'warnung' && aktion === 'massnahme' && /^\d+$/.test(notiz)) {
+		return t('nis2cockpit', 'Measure') + ' #' + notiz
 	}
 	if (objekt === 'einrichtung' && aktion === 'schulung_leitung' && /^\d{4}-\d{2}-\d{2}$/.test(notiz)) {
 		return tag(notiz)

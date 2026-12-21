@@ -20,6 +20,7 @@ export function inhaltName(paket: string): string {
 	case 'massnahmen': return t('nis2cockpit', 'Catalogue of measures')
 	case 'notfallvorlagen': return t('nis2cockpit', 'Emergency handbook templates')
 	case 'oesterreich': return t('nis2cockpit', 'Austria checklist')
+	case 'warnungen': return t('nis2cockpit', 'Security warnings')
 	default: return paketName(paket)
 	}
 }

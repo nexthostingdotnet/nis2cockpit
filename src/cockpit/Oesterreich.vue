@@ -199,6 +199,17 @@ onMounted(async () => {
 	min-width: 160px;
 }
 
+@media (max-width: 700px) {
+	.n2-punkt {
+		flex-direction: column;
+	}
+
+	.n2-punkt__wahl {
+		flex-flow: row wrap;
+		align-items: center;
+	}
+}
+
 .n2-wahl--ja {
 	border-color: var(--color-element-success, var(--color-success));
 }

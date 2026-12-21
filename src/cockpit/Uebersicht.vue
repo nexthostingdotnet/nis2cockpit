@@ -39,7 +39,9 @@
 						cy="21"
 						r="15.915"
 						class="n2-ring__grund" />
-					<circle cx="21"
+					<!-- bei 0 % bliebe von der runden Linie ein Punkt stehen -->
+					<circle v-if="quote > 0"
+						cx="21"
 						cy="21"
 						r="15.915"
 						class="n2-ring__wert"
@@ -147,6 +149,9 @@ const hinweise = computed(() => {
 	}
 	if (l.value.massnahmen.ueberfaellig.length) {
 		h.push({ text: t('nis2cockpit', 'Check overdue measures'), link: '#/massnahmen', art: 'warn' })
+	}
+	if (l.value.warnungen?.dringend) {
+		h.push({ text: t('nis2cockpit', 'Check urgent security warnings'), link: '#/warnungen', art: 'warn' })
 	}
 	if (!e.value.schulung_leitung) {
 		h.push({ text: t('nis2cockpit', 'Record the cybersecurity training of the management'), link: '#/einrichtung', art: 'info' })

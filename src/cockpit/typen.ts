@@ -169,6 +169,7 @@ export interface Lage {
 		zwoelf_monate: Record<VorfallArt, number>
 	}
 	handbuch: { abschnitte: number, geprueft: number | null }
+	warnungen: { offen: number, dringend: number }
 	bericht_kenntnis: { zeit: number, notiz: string | null } | null
 	jetzt: number
 }
@@ -189,4 +190,60 @@ export interface Oesterreich {
 	stand: string | null
 	gruppen: Array<{ id: string, titel: string, punkte: OesterreichPunkt[] }>
 	plus: boolean
+}
+
+export type WarnStatus = 'offen' | 'nicht_betroffen' | 'erledigt'
+export type Schwere = 'kritisch' | 'hoch' | 'mittel' | 'niedrig'
+
+/** Eigenes System bzw. eigene Software für den Abgleich (bleibt in dieser Nextcloud). */
+export interface Software {
+	id: number
+	hersteller: string
+	produkt: string
+	version: string
+	eintrag_id: number | null
+	eintrag_name: string | null
+	verantwortlich: string | null
+	verantwortlich_name: string | null
+	offen: number
+	/** Kommt der Name in der Warnliste vor? null = kein nutzbares Paket */
+	bekannt: boolean | null
+	geaendert: number
+}
+
+/** Treffer einer Sicherheitswarnung für einen Software-Eintrag. */
+export interface Treffer {
+	id: number
+	software_id: number
+	software: string
+	quelle: string
+	wid: string
+	titel: string
+	produkt: string
+	versionen: string
+	cves: string[]
+	cvss: number | null
+	schwere: Schwere | null
+	/** 0 = nein, 1 = aktiv ausgenutzt, 2 = auch durch Ransomware */
+	ausgenutzt: number
+	datum: string
+	im_paket: boolean
+	status: WarnStatus
+	notiz: string
+	massnahme_id: number | null
+	massnahme_titel: string | null
+	link: string | null
+	geaendert: number
+	geaendert_von: string | null
+}
+
+export interface WarnQuelle { id: string, name: string, herausgeber: string, lizenz: string, url: string | null, stand: string | null, ok: boolean }
+
+export interface WarnLage {
+	paket: { zustand: InhaltStand['zustand'], version: number | null, stand: string | null, anzahl: number, gekuerzt: number, quellen: WarnQuelle[] }
+	software: Software[]
+	treffer: Treffer[]
+	plus: boolean
+	/** Neue Liste oder geänderte Software, noch nicht abgeglichen */
+	abgleich_noetig: boolean
 }

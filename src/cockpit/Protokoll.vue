@@ -15,32 +15,38 @@
 		<div v-else-if="!liste.length" class="n2-leer">
 			{{ t('nis2cockpit', 'Nothing recorded yet.') }}
 		</div>
-		<table v-else class="n2-tabelle">
-			<thead>
-				<tr>
-					<th>{{ t('nis2cockpit', 'Time') }}</th>
-					<th>{{ t('nis2cockpit', 'User') }}</th>
-					<th>{{ t('nis2cockpit', 'Area') }}</th>
-					<th>{{ t('nis2cockpit', 'Action') }}</th>
-					<th>{{ t('nis2cockpit', 'Detail') }}</th>
-				</tr>
-			</thead>
-			<tbody>
-				<tr v-for="e in liste" :key="e.id">
-					<td class="n2-zeit">
-						{{ zeit(e.zeit) }}
-					</td>
-					<td>{{ e.nutzer ?? '–' }}</td>
-					<td>
-						{{ bereichText(e.objekt, objektText(e.objekt), e.objekt_id, e.notiz) }}
-					</td>
-					<td>{{ aktionText(e.aktion) }}</td>
-					<td class="n2-leise n2-klein n2-detail">
-						{{ notizText(e.objekt, e.aktion, e.notiz) }}
-					</td>
-				</tr>
-			</tbody>
-		</table>
+		<div v-else class="n2-rahmen">
+			<table class="n2-tabelle">
+				<thead>
+					<tr>
+						<th>{{ t('nis2cockpit', 'Time') }}</th>
+						<th>{{ t('nis2cockpit', 'User') }}</th>
+						<th>{{ t('nis2cockpit', 'Area') }}</th>
+						<th>{{ t('nis2cockpit', 'Action') }}</th>
+						<th>{{ t('nis2cockpit', 'Detail') }}</th>
+					</tr>
+				</thead>
+				<tbody>
+					<tr v-for="e in liste" :key="e.id">
+						<td class="n2-zeit">
+							{{ zeit(e.zeit) }}
+						</td>
+						<td :data-spalte="t('nis2cockpit', 'User')">
+							{{ e.nutzer ?? '–' }}
+						</td>
+						<td :data-spalte="t('nis2cockpit', 'Area')">
+							{{ bereichText(e.objekt, objektText(e.objekt), e.objekt_id, e.notiz) }}
+						</td>
+						<td :data-spalte="t('nis2cockpit', 'Action')">
+							{{ aktionText(e.aktion) }}
+						</td>
+						<td class="n2-leise n2-klein n2-detail">
+							{{ notizText(e.objekt, e.aktion, e.notiz) }}
+						</td>
+					</tr>
+				</tbody>
+			</table>
+		</div>
 		<div v-if="!laden && mehr" class="n2-mehr">
 			<NcButton :disabled="ladenMehr" @click="aeltere">
 				{{ t('nis2cockpit', 'Show older entries') }}
@@ -100,6 +106,8 @@ function objektText(o: string): string {
 		einstellung: t('nis2cockpit', 'Settings'),
 		export: t('nis2cockpit', 'Export'),
 		punkt: t('nis2cockpit', 'Austria'),
+		software: t('nis2cockpit', 'Systems and software'),
+		warnung: t('nis2cockpit', 'Security warning'),
 	} as Record<string, string>)[o] ?? o
 }
 
@@ -123,6 +131,7 @@ function aktionText(a: string): string {
 		reihenfolge: t('nis2cockpit', 'order changed'),
 		gruppen: t('nis2cockpit', 'groups changed'),
 		export: t('nis2cockpit', 'data exported'),
+		massnahme: t('nis2cockpit', 'measure created'),
 	} as Record<string, string>)[a] ?? a
 }
 

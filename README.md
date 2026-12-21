@@ -49,9 +49,15 @@ role. The free features have no limit.
 
 Without a key and without a trial this app sends nothing to us. With a key or trial it checks once a day with
 lizenz.nexthosting.net (server in Germany) and sends only the key, a non-reversible identifier of this Nextcloud,
-the app and Nextcloud versions and a random number. When the trial starts it additionally sends a hash of the
-address only. The licence check never sends: content, files, names, email addresses, user counts. If our server cannot be reached,
+the address of this Nextcloud (host and path, in plain text, shown in your customer account), the app and Nextcloud
+versions and a random number. The web server log keeps the IP address shortened for at most 7 days; the licence
+database stores only a checksum of the shortened network (at most 30 days, for trials 12 months). When the trial starts it additionally sends a hash of the
+address only. The licence check never sends: content, files, user names, email addresses, user counts. If our server cannot be reached,
 Plus keeps working for 14 days. If Plus ends, all data stays readable and exportable.
+
+With Plus the app also fetches the maintained content once a day. The requests use the same fields plus the package name and
+the version the app already has. Your list of systems and software is never sent; the comparison with the security warnings
+runs only in this Nextcloud.
 
 ### Diagnostic report and anonymous usage statistics
 

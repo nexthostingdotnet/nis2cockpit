@@ -21,7 +21,8 @@ use OCP\Notification\UnknownNotificationException;
 
 /**
  * Hinweise des Cockpits: Fristen von Vorfällen (Viertel der Zeit übrig, überschritten), überfällige Maßnahmen und
- * die fällige Prüfung des Notfallhandbuchs. Nur Titel und Zeitpunkte, keine Beschreibungen.
+ * die fällige Prüfung des Notfallhandbuchs, Sicherheitswarnungen für eigene Systeme (Plus). Nur Titel und Zeitpunkte,
+ * keine Beschreibungen.
  *
  * @psalm-api
  */
@@ -47,7 +48,7 @@ class Hinweise implements INotifier {
 
 	#[\Override]
 	public function prepare(INotification $notification, string $languageCode): INotification {
-		if ($notification->getApp() !== Application::APP_ID || !in_array($notification->getObjectType(), ['vorfall', 'cockpit'], true)) {
+		if ($notification->getApp() !== Application::APP_ID || !in_array($notification->getObjectType(), ['vorfall', 'cockpit', 'warnung'], true)) {
 			throw new UnknownNotificationException();
 		}
 		// Kein Zugriff mehr (Gruppe entzogen): Hinweis verwerfen
@@ -89,6 +90,35 @@ class Hinweise implements INotifier {
 				$n = is_int($rohAnzahl) ? $rohAnzahl : 0;
 				$notification->setParsedSubject($l->n('%n measure is overdue', '%n measures are overdue', $n));
 				$link .= '#/massnahmen';
+				break;
+			case 'warnung':
+				// Treffer gelöscht oder bearbeitet (nicht betroffen, erledigt): Hinweis ist überholt
+				$w = $this->tabelle->finde('nis2_warnung', (int)$notification->getObjectId());
+				if ($w === null || $w['status'] !== 'offen') {
+					throw new AlreadyProcessedException();
+				}
+				/** @var mixed $rohSystem */
+				$rohSystem = $p['system'] ?? null;
+				$system = is_string($rohSystem) ? $rohSystem : '';
+				$titel = (string)$w['titel'];
+				$notification->setParsedSubject(match ($p['stufe'] ?? '') {
+					'ausgenutzt' => $l->t('Actively exploited vulnerability affects "%1$s": %2$s', [$system, $titel]),
+					'kritisch' => $l->t('Critical security warning for "%1$s": %2$s', [$system, $titel]),
+					default => $l->t('Security warning for "%1$s": %2$s', [$system, $titel]),
+				});
+				$notification->setParsedMessage($l->t('Check whether the system is affected and install the update from the vendor. Record the result in the cockpit.'));
+				$link .= '#/warnungen/' . (int)$w['id'];
+				break;
+			case 'warnungen':
+				/** @var mixed $rohAnzahl */
+				$rohAnzahl = $p['anzahl'] ?? null;
+				$n = is_int($rohAnzahl) ? $rohAnzahl : 0;
+				if ($this->tabelle->zaehle('nis2_warnung', ['status' => 'offen']) === 0) {
+					throw new AlreadyProcessedException();
+				}
+				$notification->setParsedSubject($l->n('%n new security warning for your systems', '%n new security warnings for your systems', $n));
+				$notification->setParsedMessage($l->t('Check whether the systems are affected and install the updates from the vendors. Record the result in the cockpit.'));
+				$link .= '#/warnungen';
 				break;
 			case 'handbuch':
 				$notification->setParsedSubject($l->t('The emergency handbook has not been reviewed for more than a year'));

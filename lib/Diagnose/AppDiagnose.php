@@ -21,7 +21,9 @@ use OCA\Nis2Cockpit\Service\Zugriff;
  * Die Nutzungsstatistik (nutzung, funktionenAktiv) enthält bewusst NICHTS über Vorfälle oder Datenpannen – weder eine
  * Anzahl noch „gab es welche“: Schon „0“ gegen „1-10“ verriete dem Hersteller, ob die Einrichtung einen
  * Sicherheitsvorfall oder eine Datenpanne hatte. Nur der Diagnosebericht (sieht nur der Admin, wird nie automatisch
- * gesendet) nennt die offenen Vorfälle als Bereich.
+ * gesendet) nennt die offenen Vorfälle als Bereich. Ebenso die Sicherheitswarnungen: Welche Software eingetragen ist und
+ * welche Warnungen passen, verlässt die Nextcloud nie; der Diagnosebericht nennt nur die Anzahl der Einträge und der
+ * offenen Treffer als Bereich.
  *
  * @psalm-api
  */
@@ -44,6 +46,8 @@ class AppDiagnose implements DiagnoseQuelle {
 			'measures' => Bereich::klein($this->tabelle->zaehle('nis2_massnahme')),
 			'incidents_open' => Bereich::klein($this->tabelle->zaehle('nis2_vorfall', ['status' => 'offen'])),
 			'handbook_sections' => $this->tabelle->zaehle('nis2_handbuch'),
+			'software_entries' => Bereich::klein($this->tabelle->zaehle('nis2_software')),
+			'warnings_open' => Bereich::klein($this->tabelle->zaehle('nis2_warnung', ['status' => 'offen'])),
 			'groups_edit_set' => $this->zugriff->gruppen(Zugriff::BEARBEITEN) !== [],
 			'groups_read_set' => $this->zugriff->gruppen(Zugriff::LESEN) !== [],
 		] + $stand;

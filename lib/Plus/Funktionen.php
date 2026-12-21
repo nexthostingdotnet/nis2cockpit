@@ -34,6 +34,7 @@ class Funktionen implements FunktionenQuelle {
 			'notfallhandbuch' => $this->l->t('Emergency handbook with annual review and offline copy'),
 			'datenpanne' => $this->l->t('Data breach clock (GDPR)'),
 			'at_modul' => $this->l->t('Austria: preparing the self-declaration (NISG 2026)'),
+			'warnungen' => $this->l->t('Security warnings for your systems'),
 		];
 	}
 

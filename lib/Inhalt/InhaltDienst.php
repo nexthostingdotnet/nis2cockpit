@@ -26,6 +26,8 @@ class InhaltDienst {
 		'massnahmen' => 'katalog',
 		'notfallvorlagen' => 'notfallhandbuch',
 		'oesterreich' => 'at_modul',
+		// Sicherheitswarnungen: ohne Sprachteile, Abgleich nur in dieser Nextcloud (Warnung\WarnDienst)
+		'warnungen' => 'warnungen',
 	];
 
 	/** @var array<string, array<array-key, mixed>|null> */
@@ -34,6 +36,15 @@ class InhaltDienst {
 	public function __construct(
 		private Inhalte $inhalte,
 	) {
+	}
+
+	/**
+	 * Ganzer Inhalt eines nutzbaren Pakets (für Pakete ohne Sprachteile wie „warnungen“), sonst null.
+	 *
+	 * @return array<array-key, mixed>|null
+	 */
+	public function roh(string $paket): ?array {
+		return $this->aktuell($paket);
 	}
 
 	/** @return array<array-key, mixed>|null */

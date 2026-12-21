@@ -31,10 +31,11 @@ Keep incidents, measures and reporting deadlines in one place instead of scatter
 - 🔓 GDPR data breach clock (72 hours) next to the NIS2 deadlines
 - 📊 Report for management and handbook review
 - 🇦🇹 Checklist for the Austrian self-declaration
+- 🛡️ Security warnings for your systems: list your software, and the app reports new warnings from CISA, ENISA and BSI that match it
 
 A working tool, not legal advice: it does not decide whether your organisation is covered, and you submit reports yourself through the authority's portal.
 
-**Privacy:** Without a key and without a trial this app sends nothing to us. With a key or trial it checks the licence and fetches the maintained content once a day from lizenz.nexthosting.net (server in Germany) – never incidents, measures, files or user names. Anonymous usage statistics stay off unless an admin switches them on. [Details](https://docs.nexthosting.net/en/nextcloud-apps/nis2cockpit/)
+**Privacy:** Without a key and without a trial this app sends nothing to us. With a key or trial it checks the licence and fetches the maintained content once a day from lizenz.nexthosting.net (server in Germany) – never incidents, measures, files or user names. Your list of systems and software stays on your server: the app compares it with the warnings there. Anonymous usage statistics stay off unless an admin switches them on. [Details](https://docs.nexthosting.net/en/nextcloud-apps/nis2cockpit/)
 
 [Prices and ordering](https://nexthosting.net/en/apps/nis2-cockpit) · [Documentation](https://docs.nexthosting.net/en/nextcloud-apps/nis2cockpit/) · support@nexthosting.net]]></description>
 	<description lang="de"><![CDATA[**Dein Arbeitswerkzeug für NIS2 – in deiner eigenen Nextcloud.**
@@ -58,13 +59,14 @@ Halte Vorfälle, Maßnahmen und Meldefristen an einem Ort fest statt in verstreu
 - 🔓 DSGVO-Uhr für Datenpannen (72 Stunden) neben den NIS2-Fristen
 - 📊 Bericht für die Geschäftsleitung und Überprüfung des Handbuchs
 - 🇦🇹 Checkliste für die österreichische Selbsterklärung
+- 🛡️ Sicherheitswarnungen für deine Systeme: trag deine Software ein, und die App meldet neue passende Warnungen von CISA, ENISA und BSI
 
 Ein Arbeitswerkzeug für NIS2 (in Deutschland das NIS2UmsuCG), keine Rechtsberatung: Die App entscheidet nicht, ob deine Organisation betroffen ist, und Meldungen reichst du selbst über das Portal der Behörde ein.
 
-**Datenschutz:** Ohne Schlüssel und ohne Test sendet diese App nichts an uns. Mit Schlüssel oder Test prüft sie einmal am Tag die Lizenz und holt die gepflegten Inhalte von lizenz.nexthosting.net (Server in Deutschland) – nie Vorfälle, Maßnahmen, Dateien oder Benutzernamen. Anonyme Nutzungsstatistiken bleiben aus, solange kein Administrator sie einschaltet. [Details](https://docs.nexthosting.net/nextcloud-apps/nis2cockpit/)
+**Datenschutz:** Ohne Schlüssel und ohne Test sendet diese App nichts an uns. Mit Schlüssel oder Test prüft sie einmal am Tag die Lizenz und holt die gepflegten Inhalte von lizenz.nexthosting.net (Server in Deutschland) – nie Vorfälle, Maßnahmen, Dateien oder Benutzernamen. Deine Liste von Systemen und Software bleibt auf deinem Server: Die App gleicht sie dort mit den Warnungen ab. Anonyme Nutzungsstatistiken bleiben aus, solange kein Administrator sie einschaltet. [Details](https://docs.nexthosting.net/nextcloud-apps/nis2cockpit/)
 
 [Preise und Bestellung](https://nexthosting.net/apps/nis2-cockpit) · [Anleitung](https://docs.nexthosting.net/nextcloud-apps/nis2cockpit/) · support@nexthosting.net]]></description>
-	<version>0.2.1</version>
+	<version>0.3.0</version>
 	<licence>agpl</licence>
 	<author mail="support@nexthosting.net" homepage="https://nexthosting.net">Nexthosting (Friedl &amp; Friedl GbR)</author>
 	<namespace>Nis2Cockpit</namespace>
@@ -88,6 +90,7 @@ Ein Arbeitswerkzeug für NIS2 (in Deutschland das NIS2UmsuCG), keine Rechtsberat
 	<background-jobs>
 		<job>OCA\Nis2Cockpit\Lizenz\LizenzPruefJob</job>
 		<job>OCA\Nis2Cockpit\BackgroundJob\FristJob</job>
+		<job>OCA\Nis2Cockpit\BackgroundJob\WarnungJob</job>
 	</background-jobs>
 	<repair-steps>
 		<uninstall>

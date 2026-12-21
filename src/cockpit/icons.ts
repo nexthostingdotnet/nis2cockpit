@@ -16,5 +16,6 @@ export const ICONS = {
 	oesterreich: svg('M4 2h2v20H4zm3 1h13v5H7zm0 6h13v5H7zm2 2v1h9v-1z'),
 	einrichtung: svg('M12 2l9 4v2H3V6zm-7 8h2v8H5zm4 0h2v8H9zm4 0h2v8h-2zm4 0h2v8h-2zM3 20h18v2H3z'),
 	protokoll: svg('M13 3a9 9 0 1 1-8.5 6h2.2A7 7 0 1 0 13 5V3zM3 3l4 4-4 1zm9 4h2v5l3 2-1 1.6-4-2.6z'),
+	warnungen: svg('M12 2L1 21h22zm0 3.9L19.5 19h-15zM11 10h2v5h-2zm0 6h2v2h-2z'),
 	datenpanne: svg('M12 2l8 3v6c0 5.2-3.4 9.6-8 11-4.6-1.4-8-5.8-8-11V5zm0 2.1L6 6.4V11c0 4 2.5 7.4 6 8.8 3.5-1.4 6-4.8 6-8.8V6.4zM11 7h2v6h-2zm0 7h2v2h-2z'),
 }

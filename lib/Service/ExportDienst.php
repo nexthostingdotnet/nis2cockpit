@@ -9,6 +9,7 @@ namespace OCA\Nis2Cockpit\Service;
 
 use OCA\Nis2Cockpit\AppInfo\Application;
 use OCA\Nis2Cockpit\Db\Tabelle;
+use OCA\Nis2Cockpit\Warnung\WarnDienst;
 use OCP\App\IAppManager;
 use OCP\AppFramework\Utility\ITimeFactory;
 
@@ -26,6 +27,7 @@ class ExportDienst {
 		private HandbuchDienst $handbuch,
 		private Tabelle $tabelle,
 		private Protokoll $protokoll,
+		private WarnDienst $warnungen,
 		private IAppManager $apps,
 		private ITimeFactory $zeit,
 	) {
@@ -47,6 +49,8 @@ class ExportDienst {
 			'vorfaelle' => $this->vorfaelle->alleVoll(),
 			'handbuch' => $this->handbuch->liste(),
 			'punkte' => $punkte,
+			'software' => $this->warnungen->softwareListe(),
+			'warnungen' => $this->warnungen->trefferListe(),
 			// die neuesten Protokoll::EXPORT_MAX Einträge; die Gesamtzahl zeigt, ob ältere fehlen
 			'protokoll' => $this->protokoll->liste(null, null, Protokoll::EXPORT_MAX),
 			'protokoll_gesamt' => $this->protokoll->anzahl(),

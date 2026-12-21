@@ -120,9 +120,9 @@ class MassnahmenDienst {
 	}
 
 	public function loeschen(int $id, string $uid): void {
-		$this->zeile($id);
+		$alt = $this->zeile($id);
 		$this->tabelle->loeschen('nis2_massnahme', $id);
-		$this->protokoll->vermerken($uid, 'massnahme', $id, 'geloescht');
+		$this->protokoll->vermerken($uid, 'massnahme', $id, 'geloescht', (string)$alt['titel']);
 	}
 
 	/** @return Massnahme */

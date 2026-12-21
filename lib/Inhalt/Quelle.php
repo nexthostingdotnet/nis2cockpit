@@ -12,6 +12,7 @@ use OCA\Nis2Cockpit\Service\Eingabe;
 use OCA\Nis2Cockpit\Service\HandbuchDienst;
 use OCA\Nis2Cockpit\Service\MassnahmenDienst;
 use OCA\Nis2Cockpit\Service\Profile;
+use OCA\Nis2Cockpit\Warnung\WarnPaket;
 
 /**
  * Schemaprüfung der gepflegten Pakete (SCHNITTSTELLE 3.15, Punkt 4). Auch ein korrekt signiertes Paket wird nur
@@ -40,6 +41,10 @@ class Quelle implements InhaltQuelle {
 
 	#[\Override]
 	public function inhaltPruefen(string $paket, array $inhalt): bool {
+		// Sicherheitswarnungen: eigenes Format ohne Sprachteile (eine Liste für alle Sprachen)
+		if ($paket === 'warnungen') {
+			return WarnPaket::pruefen($inhalt);
+		}
 		$liste = self::LISTE[$paket] ?? null;
 		if ($liste === null || !isset($inhalt['de']) || count($inhalt) > 30) {
 			return false;

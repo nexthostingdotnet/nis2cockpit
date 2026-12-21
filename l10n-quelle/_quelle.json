@@ -4,13 +4,43 @@
 		"_%n measure is overdue_::_%n measures are overdue_": {
 			"plural": true,
 			"fundstellen": [
-				"lib/Notification/Hinweise.php:90"
+				"lib/Notification/Hinweise.php:91"
 			]
 		},
 		"_%n measure taken over_::_%n measures taken over_": {
 			"plural": true,
 			"fundstellen": [
-				"src/cockpit/Massnahmen.vue:287"
+				"src/cockpit/Massnahmen.vue:289"
+			]
+		},
+		"_%n new security warning for your systems_::_%n new security warnings for your systems_": {
+			"plural": true,
+			"fundstellen": [
+				"lib/Notification/Hinweise.php:119"
+			]
+		},
+		"{anzahl} current warnings, as of {datum}.": {
+			"plural": false,
+			"fundstellen": [
+				"src/cockpit/Warnungen.vue:456"
+			]
+		},
+		"{anzahl} further warnings did not fit into the list.": {
+			"plural": false,
+			"fundstellen": [
+				"src/cockpit/Warnungen.vue:458"
+			]
+		},
+		"{anzahl} of them are actively exploited or critical. Only set them to “done” or “not affected” if you have checked it.": {
+			"plural": false,
+			"fundstellen": [
+				"src/cockpit/Warnungen.vue:273"
+			]
+		},
+		"{anzahl} open warnings are older than 12 months. Go through them once per system: if it is up to date, set them to “done” in one step.": {
+			"plural": false,
+			"fundstellen": [
+				"src/cockpit/Warnungen.vue:84"
 			]
 		},
 		"{dauer} left": {
@@ -34,13 +64,13 @@
 		"{used} of {limit} people with a role": {
 			"plural": false,
 			"fundstellen": [
-				"src/Einstellungen.vue:14"
+				"src/Einstellungen.vue:15"
 			]
 		},
 		"{v} of {stand}": {
 			"plural": false,
 			"fundstellen": [
-				"src/cockpit/Einrichtung.vue:102"
+				"src/cockpit/Einrichtung.vue:104"
 			]
 		},
 		"%s critical": {
@@ -58,19 +88,38 @@
 		"accept": {
 			"plural": false,
 			"fundstellen": [
-				"src/cockpit/Register.vue:246"
+				"src/cockpit/Register.vue:252"
 			]
 		},
 		"Access to NIS2 Cockpit": {
 			"plural": false,
 			"fundstellen": [
-				"src/Einstellungen.vue:9"
+				"src/Einstellungen.vue:10"
 			]
 		},
 		"Action": {
 			"plural": false,
 			"fundstellen": [
-				"src/cockpit/Protokoll.vue:24"
+				"src/cockpit/Protokoll.vue:25",
+				"src/cockpit/Protokoll.vue:40"
+			]
+		},
+		"Actively exploited": {
+			"plural": false,
+			"fundstellen": [
+				"src/cockpit/warnungen.ts:36"
+			]
+		},
+		"Actively exploited vulnerability affects \"%1$s\": %2$s": {
+			"plural": false,
+			"fundstellen": [
+				"lib/Notification/Hinweise.php:105"
+			]
+		},
+		"Actively exploited, also by ransomware": {
+			"plural": false,
+			"fundstellen": [
+				"src/cockpit/warnungen.ts:35"
 			]
 		},
 		"Activity log": {
@@ -99,16 +148,41 @@
 				"src/cockpit/Handbuch.vue:154"
 			]
 		},
+		"Add software": {
+			"plural": false,
+			"fundstellen": [
+				"src/cockpit/Warnungen.vue:17",
+				"src/cockpit/Warnungen.vue:297"
+			]
+		},
+		"Add your software first. Then matching warnings appear here.": {
+			"plural": false,
+			"fundstellen": [
+				"src/cockpit/Warnungen.vue:441"
+			]
+		},
 		"added later": {
 			"plural": false,
 			"fundstellen": [
-				"src/cockpit/protokollText.ts:58"
+				"src/cockpit/protokollText.ts:59"
+			]
+		},
+		"Affected product": {
+			"plural": false,
+			"fundstellen": [
+				"src/cockpit/Warnungen.vue:203"
 			]
 		},
 		"after “{schritt}”": {
 			"plural": false,
 			"fundstellen": [
-				"src/cockpit/VorfallAnsicht.vue:65"
+				"src/cockpit/VorfallAnsicht.vue:71"
+			]
+		},
+		"All": {
+			"plural": false,
+			"fundstellen": [
+				"src/cockpit/Warnungen.vue:74"
 			]
 		},
 		"All incidents": {
@@ -120,13 +194,19 @@
 		"All measures": {
 			"plural": false,
 			"fundstellen": [
-				"src/cockpit/Massnahmen.vue:193"
+				"src/cockpit/Massnahmen.vue:195"
+			]
+		},
+		"all products": {
+			"plural": false,
+			"fundstellen": [
+				"src/cockpit/Warnungen.vue:170"
 			]
 		},
 		"already taken over": {
 			"plural": false,
 			"fundstellen": [
-				"src/cockpit/Massnahmen.vue:139"
+				"src/cockpit/Massnahmen.vue:141"
 			]
 		},
 		"Alternative channel": {
@@ -138,6 +218,12 @@
 				"templates/handbuch.php:42"
 			]
 		},
+		"Any time": {
+			"plural": false,
+			"fundstellen": [
+				"src/cockpit/Warnungen.vue:404"
+			]
+		},
 		"Are services or customers in other EU countries affected or could they be?": {
 			"plural": false,
 			"fundstellen": [
@@ -147,8 +233,9 @@
 		"Area": {
 			"plural": false,
 			"fundstellen": [
-				"src/cockpit/Massnahmen.vue:73",
-				"src/cockpit/Protokoll.vue:23",
+				"src/cockpit/Massnahmen.vue:75",
+				"src/cockpit/Protokoll.vue:24",
+				"src/cockpit/Protokoll.vue:37",
 				"templates/bericht.php:66"
 			]
 		},
@@ -185,22 +272,22 @@
 		"Assessment": {
 			"plural": false,
 			"fundstellen": [
-				"src/cockpit/protokollText.ts:86"
+				"src/cockpit/protokollText.ts:87"
 			]
 		},
 		"Austria": {
 			"plural": false,
 			"fundstellen": [
-				"src/cockpit/Einrichtung.vue:135",
-				"src/cockpit/Protokoll.vue:102",
-				"src/cockpit/Uebersicht.vue:129"
+				"src/cockpit/Einrichtung.vue:141",
+				"src/cockpit/Protokoll.vue:108",
+				"src/cockpit/Uebersicht.vue:131"
 			]
 		},
 		"Austria checklist": {
 			"plural": false,
 			"fundstellen": [
-				"src/cockpit/Einrichtung.vue:218",
-				"src/plusTexteApp.ts:18"
+				"src/cockpit/Einrichtung.vue:224",
+				"src/plusTexteApp.ts:22"
 			]
 		},
 		"Austria: preparing the self-declaration (NISG 2026)": {
@@ -212,36 +299,38 @@
 		"Austria: self-declaration": {
 			"plural": false,
 			"fundstellen": [
-				"src/App.vue:107",
+				"src/App.vue:110",
 				"src/cockpit/Oesterreich.vue:9"
 			]
 		},
 		"avoid": {
 			"plural": false,
 			"fundstellen": [
-				"src/cockpit/Register.vue:244"
+				"src/cockpit/Register.vue:250"
 			]
 		},
 		"Aware since": {
 			"plural": false,
 			"fundstellen": [
-				"src/cockpit/Vorfaelle.vue:33",
-				"src/cockpit/Vorfaelle.vue:88",
-				"src/cockpit/VorfallAnsicht.vue:157",
-				"src/cockpit/protokollText.ts:83",
-				"src/cockpit/protokollText.ts:110"
+				"src/cockpit/Vorfaelle.vue:35",
+				"src/cockpit/Vorfaelle.vue:97",
+				"src/cockpit/VorfallAnsicht.vue:168",
+				"src/cockpit/api.ts:53",
+				"src/cockpit/protokollText.ts:84",
+				"src/cockpit/protokollText.ts:111"
 			]
 		},
 		"Aware since {zeit}": {
 			"plural": false,
 			"fundstellen": [
+				"src/cockpit/Vorfaelle.vue:54",
 				"src/cockpit/VorfallAnsicht.vue:12"
 			]
 		},
 		"Backup and recovery": {
 			"plural": false,
 			"fundstellen": [
-				"src/cockpit/Register.vue:102"
+				"src/cockpit/Register.vue:108"
 			]
 		},
 		"Basic data of your organisation. It appears in the report and selects the suggested deadline profile.": {
@@ -261,18 +350,19 @@
 			"fundstellen": [
 				"src/cockpit/Handbuch.vue:143",
 				"src/cockpit/Handbuch.vue:332",
-				"src/cockpit/Massnahmen.vue:261",
-				"src/cockpit/Register.vue:322",
-				"src/cockpit/Vorfaelle.vue:110",
-				"src/cockpit/VorfallAnsicht.vue:320"
+				"src/cockpit/Massnahmen.vue:263",
+				"src/cockpit/Register.vue:328",
+				"src/cockpit/Vorfaelle.vue:119",
+				"src/cockpit/VorfallAnsicht.vue:333",
+				"src/cockpit/Warnungen.vue:638"
 			]
 		},
 		"Catalogue of measures": {
 			"plural": false,
 			"fundstellen": [
-				"src/cockpit/Einrichtung.vue:216",
-				"src/cockpit/Massnahmen.vue:114",
-				"src/plusTexteApp.ts:16"
+				"src/cockpit/Einrichtung.vue:222",
+				"src/cockpit/Massnahmen.vue:116",
+				"src/plusTexteApp.ts:20"
 			]
 		},
 		"Categories and approximate number of persons and records concerned.": {
@@ -284,19 +374,43 @@
 		"changed": {
 			"plural": false,
 			"fundstellen": [
-				"src/cockpit/Protokoll.vue:112"
+				"src/cockpit/Protokoll.vue:120"
+			]
+		},
+		"Changed warnings: {anzahl}": {
+			"plural": false,
+			"fundstellen": [
+				"src/cockpit/Warnungen.vue:534"
 			]
 		},
 		"Check contacts and checklists, then record the review in the cockpit.": {
 			"plural": false,
 			"fundstellen": [
-				"lib/Notification/Hinweise.php:95"
+				"lib/Notification/Hinweise.php:125"
 			]
 		},
 		"Check overdue measures": {
 			"plural": false,
 			"fundstellen": [
-				"src/cockpit/Uebersicht.vue:149"
+				"src/cockpit/Uebersicht.vue:151"
+			]
+		},
+		"Check urgent security warnings": {
+			"plural": false,
+			"fundstellen": [
+				"src/cockpit/Uebersicht.vue:154"
+			]
+		},
+		"Check whether the system is affected and install the update from the vendor. Record the result in the cockpit.": {
+			"plural": false,
+			"fundstellen": [
+				"lib/Notification/Hinweise.php:109"
+			]
+		},
+		"Check whether the systems are affected and install the updates from the vendors. Record the result in the cockpit.": {
+			"plural": false,
+			"fundstellen": [
+				"lib/Notification/Hinweise.php:120"
 			]
 		},
 		"Checklist": {
@@ -323,11 +437,35 @@
 				"src/cockpit/VorfallAnsicht.vue:19"
 			]
 		},
+		"Close vulnerability: %1$s (%2$s)": {
+			"plural": false,
+			"fundstellen": [
+				"lib/Warnung/WarnDienst.php:390"
+			]
+		},
 		"closed": {
 			"plural": false,
 			"fundstellen": [
-				"src/cockpit/Vorfaelle.vue:60",
-				"src/cockpit/protokollText.ts:75"
+				"src/cockpit/Vorfaelle.vue:68",
+				"src/cockpit/protokollText.ts:76"
+			]
+		},
+		"Compare now": {
+			"plural": false,
+			"fundstellen": [
+				"src/cockpit/Warnungen.vue:14"
+			]
+		},
+		"Compared. New matches: {anzahl}": {
+			"plural": false,
+			"fundstellen": [
+				"src/cockpit/Warnungen.vue:663"
+			]
+		},
+		"Compared. No new matches.": {
+			"plural": false,
+			"fundstellen": [
+				"src/cockpit/Warnungen.vue:662"
 			]
 		},
 		"Competent data protection supervisory authority": {
@@ -339,7 +477,7 @@
 		"completed": {
 			"plural": false,
 			"fundstellen": [
-				"src/cockpit/protokollText.ts:116"
+				"src/cockpit/protokollText.ts:117"
 			]
 		},
 		"Confirm that contacts, phone numbers and checklists have been checked and are up to date.": {
@@ -351,7 +489,7 @@
 		"Contact in an emergency": {
 			"plural": false,
 			"fundstellen": [
-				"src/cockpit/Register.vue:117"
+				"src/cockpit/Register.vue:123"
 			]
 		},
 		"Contact list": {
@@ -364,7 +502,7 @@
 			"plural": false,
 			"fundstellen": [
 				"lib/Service/Profile.php:325",
-				"src/cockpit/protokollText.ts:40"
+				"src/cockpit/protokollText.ts:41"
 			]
 		},
 		"Contact points (internal and external)": {
@@ -382,25 +520,25 @@
 		"Content": {
 			"plural": false,
 			"fundstellen": [
-				"src/cockpit/Einrichtung.vue:90"
+				"src/cockpit/Einrichtung.vue:91"
 			]
 		},
 		"Contract": {
 			"plural": false,
 			"fundstellen": [
-				"src/cockpit/Register.vue:113"
+				"src/cockpit/Register.vue:119"
 			]
 		},
 		"Copied": {
 			"plural": false,
 			"fundstellen": [
-				"src/cockpit/VorfallAnsicht.vue:116"
+				"src/cockpit/VorfallAnsicht.vue:127"
 			]
 		},
 		"Copy text for the report": {
 			"plural": false,
 			"fundstellen": [
-				"src/cockpit/VorfallAnsicht.vue:116"
+				"src/cockpit/VorfallAnsicht.vue:127"
 			]
 		},
 		"Country (legal framework)": {
@@ -409,10 +547,16 @@
 				"src/cockpit/Einrichtung.vue:28"
 			]
 		},
+		"Create measure": {
+			"plural": false,
+			"fundstellen": [
+				"src/cockpit/Warnungen.vue:246"
+			]
+		},
 		"created": {
 			"plural": false,
 			"fundstellen": [
-				"src/cockpit/Protokoll.vue:111"
+				"src/cockpit/Protokoll.vue:119"
 			]
 		},
 		"Created on {zeit}": {
@@ -427,30 +571,43 @@
 				"src/cockpit/Handbuch.vue:206"
 			]
 		},
+		"critical": {
+			"plural": false,
+			"fundstellen": [
+				"src/cockpit/warnungen.ts:21"
+			]
+		},
 		"Critical for our services": {
 			"plural": false,
 			"fundstellen": [
-				"src/cockpit/Register.vue:154"
+				"src/cockpit/Register.vue:160"
+			]
+		},
+		"Critical security warning for \"%1$s\": %2$s": {
+			"plural": false,
+			"fundstellen": [
+				"lib/Notification/Hinweise.php:106"
 			]
 		},
 		"Critical supplier": {
 			"plural": false,
 			"fundstellen": [
-				"src/cockpit/Register.vue:154"
+				"src/cockpit/Register.vue:160"
 			]
 		},
 		"Criticality": {
 			"plural": false,
 			"fundstellen": [
-				"src/cockpit/Register.vue:39",
-				"src/cockpit/Register.vue:86"
+				"src/cockpit/Register.vue:40",
+				"src/cockpit/Register.vue:63",
+				"src/cockpit/Register.vue:92"
 			]
 		},
 		"Cross-border impact": {
 			"plural": false,
 			"fundstellen": [
 				"lib/Service/Profile.php:300",
-				"src/cockpit/protokollText.ts:36"
+				"src/cockpit/protokollText.ts:37"
 			]
 		},
 		"Cryptography and encryption": {
@@ -480,7 +637,7 @@
 		"Data breach (GDPR)": {
 			"plural": false,
 			"fundstellen": [
-				"src/cockpit/Vorfaelle.vue:76",
+				"src/cockpit/Vorfaelle.vue:85",
 				"src/cockpit/texte.ts:27"
 			]
 		},
@@ -493,25 +650,33 @@
 		"data exported": {
 			"plural": false,
 			"fundstellen": [
-				"src/cockpit/Protokoll.vue:125"
+				"src/cockpit/Protokoll.vue:133"
 			]
 		},
 		"Data processing agreement": {
 			"plural": false,
 			"fundstellen": [
-				"src/cockpit/Register.vue:42"
+				"src/cockpit/Register.vue:43",
+				"src/cockpit/Register.vue:69"
 			]
 		},
 		"Data processing agreement in place": {
 			"plural": false,
 			"fundstellen": [
-				"src/cockpit/Register.vue:121"
+				"src/cockpit/Register.vue:127"
 			]
 		},
 		"Data protection officer or other contact for more information.": {
 			"plural": false,
 			"fundstellen": [
 				"lib/Service/Profile.php:325"
+			]
+		},
+		"Date": {
+			"plural": false,
+			"fundstellen": [
+				"src/cockpit/Warnungen.vue:99",
+				"src/cockpit/Warnungen.vue:124"
 			]
 		},
 		"Date, place": {
@@ -523,56 +688,58 @@
 		"Deadline passed: \"%1$s\" for incident \"%2$s\" was due on %3$s": {
 			"plural": false,
 			"fundstellen": [
-				"lib/Notification/Hinweise.php:81"
+				"lib/Notification/Hinweise.php:82"
 			]
 		},
 		"Deadline profile": {
 			"plural": false,
 			"fundstellen": [
-				"src/cockpit/Vorfaelle.vue:91"
+				"src/cockpit/Vorfaelle.vue:100"
 			]
 		},
 		"Deadline profiles": {
 			"plural": false,
 			"fundstellen": [
-				"src/cockpit/Einrichtung.vue:215",
-				"src/plusTexteApp.ts:15"
+				"src/cockpit/Einrichtung.vue:221",
+				"src/plusTexteApp.ts:19"
 			]
 		},
 		"Deadline soon: \"%1$s\" for incident \"%2$s\" is due on %3$s": {
 			"plural": false,
 			"fundstellen": [
-				"lib/Notification/Hinweise.php:82"
+				"lib/Notification/Hinweise.php:83"
 			]
 		},
 		"Delete": {
 			"plural": false,
 			"fundstellen": [
 				"src/cockpit/Handbuch.vue:332",
-				"src/cockpit/Massnahmen.vue:105",
-				"src/cockpit/Massnahmen.vue:261",
-				"src/cockpit/Register.vue:166",
-				"src/cockpit/Register.vue:322",
-				"src/cockpit/VorfallAnsicht.vue:319"
+				"src/cockpit/Massnahmen.vue:107",
+				"src/cockpit/Massnahmen.vue:263",
+				"src/cockpit/Register.vue:172",
+				"src/cockpit/Register.vue:328",
+				"src/cockpit/VorfallAnsicht.vue:332",
+				"src/cockpit/Warnungen.vue:348",
+				"src/cockpit/Warnungen.vue:638"
 			]
 		},
 		"Delete entry": {
 			"plural": false,
 			"fundstellen": [
-				"src/cockpit/Register.vue:322"
+				"src/cockpit/Register.vue:328"
 			]
 		},
 		"Delete incident": {
 			"plural": false,
 			"fundstellen": [
-				"src/cockpit/VorfallAnsicht.vue:171",
-				"src/cockpit/VorfallAnsicht.vue:317"
+				"src/cockpit/VorfallAnsicht.vue:182",
+				"src/cockpit/VorfallAnsicht.vue:330"
 			]
 		},
 		"Delete measure": {
 			"plural": false,
 			"fundstellen": [
-				"src/cockpit/Massnahmen.vue:261"
+				"src/cockpit/Massnahmen.vue:263"
 			]
 		},
 		"Delete section": {
@@ -582,16 +749,22 @@
 				"src/cockpit/Handbuch.vue:332"
 			]
 		},
+		"Delete software": {
+			"plural": false,
+			"fundstellen": [
+				"src/cockpit/Warnungen.vue:638"
+			]
+		},
 		"Delete this incident with all notes? The activity log keeps the title, the time of awareness and the completed steps. You will be asked for your password.": {
 			"plural": false,
 			"fundstellen": [
-				"src/cockpit/VorfallAnsicht.vue:318"
+				"src/cockpit/VorfallAnsicht.vue:331"
 			]
 		},
 		"deleted": {
 			"plural": false,
 			"fundstellen": [
-				"src/cockpit/Protokoll.vue:113"
+				"src/cockpit/Protokoll.vue:121"
 			]
 		},
 		"Deputy": {
@@ -606,27 +779,28 @@
 		"Description": {
 			"plural": false,
 			"fundstellen": [
-				"src/cockpit/Massnahmen.vue:91",
-				"src/cockpit/protokollText.ts:94"
+				"src/cockpit/Massnahmen.vue:93",
+				"src/cockpit/api.ts:47",
+				"src/cockpit/protokollText.ts:95"
 			]
 		},
 		"Detail": {
 			"plural": false,
 			"fundstellen": [
-				"src/cockpit/Protokoll.vue:25"
+				"src/cockpit/Protokoll.vue:26"
 			]
 		},
 		"Detailed description": {
 			"plural": false,
 			"fundstellen": [
 				"lib/Service/Profile.php:297",
-				"src/cockpit/protokollText.ts:33"
+				"src/cockpit/protokollText.ts:34"
 			]
 		},
 		"details of a step changed": {
 			"plural": false,
 			"fundstellen": [
-				"src/cockpit/Protokoll.vue:119"
+				"src/cockpit/Protokoll.vue:127"
 			]
 		},
 		"Document every breach: facts, effects and remedial action – also if it is not notified.": {
@@ -638,7 +812,8 @@
 		"done": {
 			"plural": false,
 			"fundstellen": [
-				"src/cockpit/VorfallAnsicht.vue:74"
+				"src/cockpit/VorfallAnsicht.vue:80",
+				"src/cockpit/warnungen.ts:15"
 			]
 		},
 		"Download": {
@@ -657,19 +832,20 @@
 		"due {tag}": {
 			"plural": false,
 			"fundstellen": [
-				"src/cockpit/Massnahmen.vue:52"
+				"src/cockpit/Massnahmen.vue:53"
 			]
 		},
 		"due {zeit}": {
 			"plural": false,
 			"fundstellen": [
-				"src/cockpit/VorfallAnsicht.vue:80"
+				"src/cockpit/Vorfaelle.vue:62",
+				"src/cockpit/VorfallAnsicht.vue:89"
 			]
 		},
 		"Due date (optional)": {
 			"plural": false,
 			"fundstellen": [
-				"src/cockpit/Massnahmen.vue:87"
+				"src/cockpit/Massnahmen.vue:89"
 			]
 		},
 		"Earlier acknowledgements": {
@@ -682,13 +858,13 @@
 			"plural": false,
 			"fundstellen": [
 				"lib/Service/Profile.php:280",
-				"src/cockpit/protokollText.ts:16"
+				"src/cockpit/protokollText.ts:17"
 			]
 		},
 		"edit": {
 			"plural": false,
 			"fundstellen": [
-				"src/cockpit/protokollText.ts:171"
+				"src/cockpit/protokollText.ts:190"
 			]
 		},
 		"Edit": {
@@ -701,29 +877,35 @@
 		"Edit entry": {
 			"plural": false,
 			"fundstellen": [
-				"src/cockpit/Register.vue:75"
+				"src/cockpit/Register.vue:81"
 			]
 		},
 		"Edit incident": {
 			"plural": false,
 			"fundstellen": [
-				"src/cockpit/VorfallAnsicht.vue:146"
+				"src/cockpit/VorfallAnsicht.vue:157"
 			]
 		},
 		"Edit measure": {
 			"plural": false,
 			"fundstellen": [
-				"src/cockpit/Massnahmen.vue:62"
+				"src/cockpit/Massnahmen.vue:64"
+			]
+		},
+		"Edit software": {
+			"plural": false,
+			"fundstellen": [
+				"src/cockpit/Warnungen.vue:297"
 			]
 		},
 		"Emergency handbook": {
 			"plural": false,
 			"fundstellen": [
-				"src/App.vue:103",
+				"src/App.vue:106",
 				"src/cockpit/Handbuch.vue:9",
 				"src/cockpit/Handbuch.vue:378",
 				"src/cockpit/Handbuch.vue:387",
-				"src/cockpit/Protokoll.vue:97",
+				"src/cockpit/Protokoll.vue:103",
 				"templates/handbuch.php:19",
 				"templates/handbuch.php:26"
 			]
@@ -731,7 +913,7 @@
 		"emergency handbook last reviewed": {
 			"plural": false,
 			"fundstellen": [
-				"src/cockpit/Uebersicht.vue:64"
+				"src/cockpit/Uebersicht.vue:66"
 			]
 		},
 		"Emergency handbook last reviewed": {
@@ -743,8 +925,8 @@
 		"Emergency handbook templates": {
 			"plural": false,
 			"fundstellen": [
-				"src/cockpit/Einrichtung.vue:217",
-				"src/plusTexteApp.ts:17"
+				"src/cockpit/Einrichtung.vue:223",
+				"src/plusTexteApp.ts:21"
 			]
 		},
 		"Emergency handbook with annual review and offline copy": {
@@ -769,45 +951,45 @@
 		"Enter the details of your organisation": {
 			"plural": false,
 			"fundstellen": [
-				"src/cockpit/Uebersicht.vue:140"
+				"src/cockpit/Uebersicht.vue:142"
 			]
 		},
 		"essential entity (own assessment)": {
 			"plural": false,
 			"fundstellen": [
-				"src/cockpit/Einrichtung.vue:140",
+				"src/cockpit/Einrichtung.vue:146",
 				"templates/bericht.php:24"
 			]
 		},
 		"EU (general)": {
 			"plural": false,
 			"fundstellen": [
-				"src/cockpit/Uebersicht.vue:129"
+				"src/cockpit/Uebersicht.vue:131"
 			]
 		},
 		"EU: NIS2 Directive, Article 23 (general)": {
 			"plural": false,
 			"fundstellen": [
 				"lib/Service/Profile.php:274",
-				"src/cockpit/protokollText.ts:47"
+				"src/cockpit/protokollText.ts:48"
 			]
 		},
 		"Evidence (where is it documented?)": {
 			"plural": false,
 			"fundstellen": [
-				"src/cockpit/Massnahmen.vue:97"
+				"src/cockpit/Massnahmen.vue:99"
 			]
 		},
 		"expired": {
 			"plural": false,
 			"fundstellen": [
-				"src/cockpit/Einrichtung.vue:226"
+				"src/cockpit/Einrichtung.vue:232"
 			]
 		},
 		"Export": {
 			"plural": false,
 			"fundstellen": [
-				"src/cockpit/Protokoll.vue:101"
+				"src/cockpit/Protokoll.vue:107"
 			]
 		},
 		"Export all data (JSON)": {
@@ -819,7 +1001,7 @@
 		"Fetch maintained content now": {
 			"plural": false,
 			"fundstellen": [
-				"src/cockpit/Einrichtung.vue:109"
+				"src/cockpit/Einrichtung.vue:115"
 			]
 		},
 		"Filter": {
@@ -832,13 +1014,13 @@
 			"plural": false,
 			"fundstellen": [
 				"lib/Service/Profile.php:294",
-				"src/cockpit/protokollText.ts:19"
+				"src/cockpit/protokollText.ts:20"
 			]
 		},
 		"from catalogue": {
 			"plural": false,
 			"fundstellen": [
-				"src/cockpit/Massnahmen.vue:54"
+				"src/cockpit/Massnahmen.vue:55"
 			]
 		},
 		"From catalogue": {
@@ -851,7 +1033,7 @@
 			"plural": false,
 			"fundstellen": [
 				"lib/Service/Profile.php:313",
-				"src/cockpit/protokollText.ts:48"
+				"src/cockpit/protokollText.ts:49"
 			]
 		},
 		"General steps of the directive. National laws can differ in details. Deadlines run from the moment you became aware of the significant incident.": {
@@ -863,8 +1045,8 @@
 		"Germany": {
 			"plural": false,
 			"fundstellen": [
-				"src/cockpit/Einrichtung.vue:134",
-				"src/cockpit/Uebersicht.vue:129"
+				"src/cockpit/Einrichtung.vue:140",
+				"src/cockpit/Uebersicht.vue:131"
 			]
 		},
 		"Group title": {
@@ -876,19 +1058,19 @@
 		"groups changed": {
 			"plural": false,
 			"fundstellen": [
-				"src/cockpit/Protokoll.vue:124"
+				"src/cockpit/Protokoll.vue:132"
 			]
 		},
 		"Groups that may edit": {
 			"plural": false,
 			"fundstellen": [
-				"src/Einstellungen.vue:24"
+				"src/Einstellungen.vue:25"
 			]
 		},
 		"Groups that may only read (for example management)": {
 			"plural": false,
 			"fundstellen": [
-				"src/Einstellungen.vue:29"
+				"src/Einstellungen.vue:30"
 			]
 		},
 		"h": {
@@ -900,13 +1082,19 @@
 		"handbook reviewed": {
 			"plural": false,
 			"fundstellen": [
-				"src/cockpit/Protokoll.vue:121"
+				"src/cockpit/Protokoll.vue:129"
 			]
 		},
 		"Handling of security incidents": {
 			"plural": false,
 			"fundstellen": [
 				"lib/Service/MassnahmenDienst.php:48"
+			]
+		},
+		"high": {
+			"plural": false,
+			"fundstellen": [
+				"src/cockpit/warnungen.ts:22"
 			]
 		},
 		"high criticality": {
@@ -924,7 +1112,7 @@
 		"high risks": {
 			"plural": false,
 			"fundstellen": [
-				"src/cockpit/Uebersicht.vue:60",
+				"src/cockpit/Uebersicht.vue:62",
 				"templates/bericht.php:51"
 			]
 		},
@@ -943,7 +1131,7 @@
 		"Impact": {
 			"plural": false,
 			"fundstellen": [
-				"src/cockpit/Register.vue:138"
+				"src/cockpit/Register.vue:144"
 			]
 		},
 		"implemented": {
@@ -956,7 +1144,7 @@
 		"important entity (own assessment)": {
 			"plural": false,
 			"fundstellen": [
-				"src/cockpit/Einrichtung.vue:141",
+				"src/cockpit/Einrichtung.vue:147",
 				"templates/bericht.php:25"
 			]
 		},
@@ -982,8 +1170,8 @@
 		"Incident": {
 			"plural": false,
 			"fundstellen": [
-				"src/cockpit/Protokoll.vue:94",
-				"src/cockpit/Vorfaelle.vue:32"
+				"src/cockpit/Protokoll.vue:100",
+				"src/cockpit/Vorfaelle.vue:34"
 			]
 		},
 		"Incident clock for security incidents and data breaches. The deadlines come from the selected profile.": {
@@ -996,13 +1184,13 @@
 			"plural": false,
 			"fundstellen": [
 				"lib/Service/Profile.php:286",
-				"src/cockpit/protokollText.ts:17"
+				"src/cockpit/protokollText.ts:18"
 			]
 		},
 		"Incidents": {
 			"plural": false,
 			"fundstellen": [
-				"src/App.vue:100",
+				"src/App.vue:102",
 				"src/cockpit/Vorfaelle.vue:14",
 				"templates/bericht.php:123"
 			]
@@ -1029,59 +1217,65 @@
 			"plural": false,
 			"fundstellen": [
 				"lib/Service/Profile.php:290",
-				"src/cockpit/protokollText.ts:32"
+				"src/cockpit/protokollText.ts:33"
 			]
 		},
 		"Information to the persons concerned": {
 			"plural": false,
 			"fundstellen": [
 				"lib/Service/Profile.php:327",
-				"src/cockpit/protokollText.ts:21"
+				"src/cockpit/protokollText.ts:22"
 			]
 		},
 		"Initial assessment": {
 			"plural": false,
 			"fundstellen": [
 				"lib/Service/Profile.php:289",
-				"src/cockpit/protokollText.ts:31"
+				"src/cockpit/protokollText.ts:32"
 			]
 		},
 		"Intermediate report on request": {
 			"plural": false,
 			"fundstellen": [
 				"lib/Service/Profile.php:292",
-				"src/cockpit/protokollText.ts:18"
+				"src/cockpit/protokollText.ts:19"
 			]
 		},
 		"Internal description": {
 			"plural": false,
 			"fundstellen": [
-				"src/cockpit/VorfallAnsicht.vue:141"
+				"src/cockpit/VorfallAnsicht.vue:152"
 			]
 		},
 		"Internal documentation": {
 			"plural": false,
 			"fundstellen": [
 				"lib/Service/Profile.php:329",
-				"src/cockpit/protokollText.ts:22"
+				"src/cockpit/protokollText.ts:23"
 			]
 		},
 		"Internal note": {
 			"plural": false,
 			"fundstellen": [
-				"src/cockpit/VorfallAnsicht.vue:109"
+				"src/cockpit/VorfallAnsicht.vue:120"
 			]
 		},
 		"invalid": {
 			"plural": false,
 			"fundstellen": [
-				"src/cockpit/Einrichtung.vue:229"
+				"src/cockpit/Einrichtung.vue:235"
 			]
 		},
 		"Items (one per line)": {
 			"plural": false,
 			"fundstellen": [
 				"src/cockpit/Handbuch.vue:128"
+			]
+		},
+		"Its matches and notes are deleted as well.": {
+			"plural": false,
+			"fundstellen": [
+				"src/cockpit/Warnungen.vue:638"
 			]
 		},
 		"Keep a current copy outside your own IT (printed or as an encrypted file), so that it is available even if all systems fail.": {
@@ -1093,7 +1287,13 @@
 		"Kind (for example server, application)": {
 			"plural": false,
 			"fundstellen": [
-				"src/cockpit/Register.vue:93"
+				"src/cockpit/Register.vue:99"
+			]
+		},
+		"Last 12 months": {
+			"plural": false,
+			"fundstellen": [
+				"src/cockpit/Warnungen.vue:402"
 			]
 		},
 		"Last cybersecurity training of the management": {
@@ -1105,7 +1305,8 @@
 		"Last fetched": {
 			"plural": false,
 			"fundstellen": [
-				"src/cockpit/Einrichtung.vue:93"
+				"src/cockpit/Einrichtung.vue:94",
+				"src/cockpit/Einrichtung.vue:106"
 			]
 		},
 		"Last recorded on {tag}": {
@@ -1117,7 +1318,7 @@
 		"Last reviewed": {
 			"plural": false,
 			"fundstellen": [
-				"src/cockpit/Register.vue:126"
+				"src/cockpit/Register.vue:132"
 			]
 		},
 		"Last reviewed on {tag}": {
@@ -1141,32 +1342,44 @@
 		"Likelihood": {
 			"plural": false,
 			"fundstellen": [
-				"src/cockpit/Register.vue:132"
+				"src/cockpit/Register.vue:138"
 			]
 		},
 		"likely": {
 			"plural": false,
 			"fundstellen": [
-				"src/cockpit/Register.vue:224"
+				"src/cockpit/Register.vue:230"
 			]
 		},
 		"Likely consequences": {
 			"plural": false,
 			"fundstellen": [
 				"lib/Service/Profile.php:323",
-				"src/cockpit/protokollText.ts:38"
+				"src/cockpit/protokollText.ts:39"
 			]
 		},
 		"List important systems and service providers": {
 			"plural": false,
 			"fundstellen": [
-				"src/cockpit/Uebersicht.vue:146"
+				"src/cockpit/Uebersicht.vue:148"
+			]
+		},
+		"List the software you use. The cockpit compares it with current security warnings – only here, on your server.": {
+			"plural": false,
+			"fundstellen": [
+				"src/cockpit/Warnungen.vue:10"
 			]
 		},
 		"Location": {
 			"plural": false,
 			"fundstellen": [
-				"src/cockpit/Register.vue:97"
+				"src/cockpit/Register.vue:103"
+			]
+		},
+		"low": {
+			"plural": false,
+			"fundstellen": [
+				"src/cockpit/warnungen.ts:24"
 			]
 		},
 		"low criticality": {
@@ -1196,7 +1409,7 @@
 		"Maintained content fetched.": {
 			"plural": false,
 			"fundstellen": [
-				"src/cockpit/Einrichtung.vue:243"
+				"src/cockpit/Einrichtung.vue:249"
 			]
 		},
 		"Maintained deadline profiles and reporting aids": {
@@ -1220,7 +1433,7 @@
 		"management has taken note": {
 			"plural": false,
 			"fundstellen": [
-				"src/cockpit/Protokoll.vue:120"
+				"src/cockpit/Protokoll.vue:128"
 			]
 		},
 		"Management has taken note": {
@@ -1232,40 +1445,48 @@
 		"Management report": {
 			"plural": false,
 			"fundstellen": [
-				"src/App.vue:104"
+				"src/App.vue:107"
 			]
 		},
 		"management training recorded": {
 			"plural": false,
 			"fundstellen": [
-				"src/cockpit/Protokoll.vue:122"
+				"src/cockpit/Protokoll.vue:130"
 			]
 		},
 		"Mark as not done": {
 			"plural": false,
 			"fundstellen": [
-				"src/cockpit/VorfallAnsicht.vue:129"
+				"src/cockpit/VorfallAnsicht.vue:140"
 			]
 		},
 		"Mark as submitted": {
 			"plural": false,
 			"fundstellen": [
-				"src/cockpit/VorfallAnsicht.vue:126"
+				"src/cockpit/VorfallAnsicht.vue:137"
 			]
 		},
 		"Measure": {
 			"plural": false,
 			"fundstellen": [
-				"src/cockpit/Massnahmen.vue:68",
-				"src/cockpit/Protokoll.vue:95",
+				"src/cockpit/Massnahmen.vue:70",
+				"src/cockpit/Protokoll.vue:101",
+				"src/cockpit/Warnungen.vue:243",
+				"src/cockpit/protokollText.ts:184",
 				"templates/bericht.php:85",
 				"templates/bericht.php:99"
+			]
+		},
+		"measure created": {
+			"plural": false,
+			"fundstellen": [
+				"src/cockpit/Protokoll.vue:134"
 			]
 		},
 		"Measures": {
 			"plural": false,
 			"fundstellen": [
-				"src/App.vue:101",
+				"src/App.vue:103",
 				"src/cockpit/Massnahmen.vue:9"
 			]
 		},
@@ -1278,7 +1499,7 @@
 		"Measures by area": {
 			"plural": false,
 			"fundstellen": [
-				"src/cockpit/Uebersicht.vue:70"
+				"src/cockpit/Uebersicht.vue:72"
 			]
 		},
 		"Measures by area (Article 21 NIS2 Directive)": {
@@ -1290,7 +1511,7 @@
 		"measures overdue": {
 			"plural": false,
 			"fundstellen": [
-				"src/cockpit/Uebersicht.vue:56",
+				"src/cockpit/Uebersicht.vue:58",
 				"templates/bericht.php:50"
 			]
 		},
@@ -1298,7 +1519,13 @@
 			"plural": false,
 			"fundstellen": [
 				"lib/Service/Profile.php:324",
-				"src/cockpit/protokollText.ts:39"
+				"src/cockpit/protokollText.ts:40"
+			]
+		},
+		"medium": {
+			"plural": false,
+			"fundstellen": [
+				"src/cockpit/warnungen.ts:23"
 			]
 		},
 		"medium criticality": {
@@ -1316,7 +1543,7 @@
 		"Members of the editing groups count, each person once. Read-only access does not count.": {
 			"plural": false,
 			"fundstellen": [
-				"src/Einstellungen.vue:15"
+				"src/Einstellungen.vue:16"
 			]
 		},
 		"min": {
@@ -1335,13 +1562,13 @@
 			"plural": false,
 			"fundstellen": [
 				"lib/Service/Profile.php:299",
-				"src/cockpit/protokollText.ts:35"
+				"src/cockpit/protokollText.ts:36"
 			]
 		},
 		"More people have a role than your Plus plan allows. Nothing is blocked, but no more people can be added. Remove people from the editing groups or choose a larger plan.": {
 			"plural": false,
 			"fundstellen": [
-				"src/Einstellungen.vue:18"
+				"src/Einstellungen.vue:19"
 			]
 		},
 		"Move down": {
@@ -1368,8 +1595,9 @@
 				"src/cockpit/Handbuch.vue:68",
 				"src/cockpit/Handbuch.vue:112",
 				"src/cockpit/Handbuch.vue:392",
-				"src/cockpit/Register.vue:38",
-				"src/cockpit/Register.vue:81",
+				"src/cockpit/Register.vue:39",
+				"src/cockpit/Register.vue:87",
+				"src/cockpit/api.ts:46",
 				"templates/handbuch.php:42"
 			]
 		},
@@ -1389,7 +1617,7 @@
 			"plural": false,
 			"fundstellen": [
 				"lib/Service/Profile.php:322",
-				"src/cockpit/protokollText.ts:37"
+				"src/cockpit/protokollText.ts:38"
 			]
 		},
 		"New checklist": {
@@ -1402,25 +1630,25 @@
 			"plural": false,
 			"fundstellen": [
 				"src/cockpit/Massnahmen.vue:23",
-				"src/cockpit/Massnahmen.vue:62"
+				"src/cockpit/Massnahmen.vue:64"
 			]
 		},
 		"New risk": {
 			"plural": false,
 			"fundstellen": [
-				"src/cockpit/Register.vue:229"
+				"src/cockpit/Register.vue:235"
 			]
 		},
 		"New service provider": {
 			"plural": false,
 			"fundstellen": [
-				"src/cockpit/Register.vue:229"
+				"src/cockpit/Register.vue:235"
 			]
 		},
 		"New system": {
 			"plural": false,
 			"fundstellen": [
-				"src/cockpit/Register.vue:229"
+				"src/cockpit/Register.vue:235"
 			]
 		},
 		"New text": {
@@ -1429,23 +1657,29 @@
 				"src/cockpit/Handbuch.vue:175"
 			]
 		},
+		"New warnings need Plus.": {
+			"plural": false,
+			"fundstellen": [
+				"src/cockpit/Warnungen.vue:444"
+			]
+		},
 		"Next deadline": {
 			"plural": false,
 			"fundstellen": [
-				"src/cockpit/Vorfaelle.vue:34"
+				"src/cockpit/Vorfaelle.vue:36"
 			]
 		},
 		"Next steps": {
 			"plural": false,
 			"fundstellen": [
-				"src/cockpit/Uebersicht.vue:92"
+				"src/cockpit/Uebersicht.vue:94"
 			]
 		},
 		"NIS2 Cockpit": {
 			"plural": false,
 			"fundstellen": [
 				"lib/AppInfo/Application.php:75",
-				"lib/Notification/Hinweise.php:45",
+				"lib/Notification/Hinweise.php:46",
 				"lib/Settings/AdminSection.php:35",
 				"src/App.vue:7",
 				"src/cockpit/Uebersicht.vue:9",
@@ -1457,7 +1691,7 @@
 		"no fixed deadline": {
 			"plural": false,
 			"fundstellen": [
-				"src/cockpit/VorfallAnsicht.vue:83",
+				"src/cockpit/VorfallAnsicht.vue:92",
 				"src/cockpit/texte.ts:49",
 				"src/cockpit/texte.ts:85"
 			]
@@ -1495,19 +1729,43 @@
 		"No risks yet. What could stop your services – and what do you do about it?": {
 			"plural": false,
 			"fundstellen": [
-				"src/cockpit/Register.vue:233"
+				"src/cockpit/Register.vue:239"
 			]
 		},
 		"No service providers yet. List those whose failure would affect your services.": {
 			"plural": false,
 			"fundstellen": [
-				"src/cockpit/Register.vue:232"
+				"src/cockpit/Register.vue:238"
+			]
+		},
+		"No software yet. Add the products that are reachable from the internet first: firewall, VPN, mail server, web server, remote access.": {
+			"plural": false,
+			"fundstellen": [
+				"src/cockpit/Warnungen.vue:143"
 			]
 		},
 		"No systems yet. Start with the systems your most important services depend on.": {
 			"plural": false,
 			"fundstellen": [
-				"src/cockpit/Register.vue:231"
+				"src/cockpit/Register.vue:237"
+			]
+		},
+		"No warnings for your software so far.": {
+			"plural": false,
+			"fundstellen": [
+				"src/cockpit/Warnungen.vue:451"
+			]
+		},
+		"No warnings match this filter.": {
+			"plural": false,
+			"fundstellen": [
+				"src/cockpit/Warnungen.vue:450"
+			]
+		},
+		"not affected": {
+			"plural": false,
+			"fundstellen": [
+				"src/cockpit/warnungen.ts:14"
 			]
 		},
 		"not applicable": {
@@ -1522,7 +1780,7 @@
 			"plural": false,
 			"fundstellen": [
 				"src/cockpit/Oesterreich.vue:88",
-				"src/cockpit/Register.vue:221",
+				"src/cockpit/Register.vue:227",
 				"src/cockpit/texte.ts:40"
 			]
 		},
@@ -1535,25 +1793,25 @@
 		"not covered, working on a voluntary basis": {
 			"plural": false,
 			"fundstellen": [
-				"src/cockpit/Einrichtung.vue:142"
+				"src/cockpit/Einrichtung.vue:148"
 			]
 		},
 		"not decided": {
 			"plural": false,
 			"fundstellen": [
-				"src/cockpit/Register.vue:242"
+				"src/cockpit/Register.vue:248"
 			]
 		},
 		"not fetched yet": {
 			"plural": false,
 			"fundstellen": [
-				"src/cockpit/Einrichtung.vue:228"
+				"src/cockpit/Einrichtung.vue:234"
 			]
 		},
 		"Not found.": {
 			"plural": false,
 			"fundstellen": [
-				"src/cockpit/api.ts:67"
+				"src/cockpit/api.ts:93"
 			]
 		},
 		"not in place": {
@@ -1565,7 +1823,13 @@
 		"not in your plan": {
 			"plural": false,
 			"fundstellen": [
-				"src/cockpit/Einrichtung.vue:227"
+				"src/cockpit/Einrichtung.vue:233"
+			]
+		},
+		"not rated": {
+			"plural": false,
+			"fundstellen": [
+				"src/cockpit/warnungen.ts:25"
 			]
 		},
 		"not recorded": {
@@ -1605,20 +1869,28 @@
 		"not yet clarified": {
 			"plural": false,
 			"fundstellen": [
-				"src/cockpit/Einrichtung.vue:139"
+				"src/cockpit/Einrichtung.vue:145"
 			]
 		},
 		"Not yet implemented": {
 			"plural": false,
 			"fundstellen": [
-				"src/cockpit/Massnahmen.vue:193"
+				"src/cockpit/Massnahmen.vue:195"
 			]
 		},
 		"Note": {
 			"plural": false,
 			"fundstellen": [
 				"src/cockpit/Oesterreich.vue:65",
-				"src/cockpit/protokollText.ts:66"
+				"src/cockpit/api.ts:52",
+				"src/cockpit/protokollText.ts:67"
+			]
+		},
+		"Note (for example: checked, update installed on …)": {
+			"plural": false,
+			"fundstellen": [
+				"src/cockpit/Warnungen.vue:252",
+				"src/cockpit/Warnungen.vue:283"
 			]
 		},
 		"Note (optional, for example who took part)": {
@@ -1637,7 +1909,7 @@
 			"plural": false,
 			"fundstellen": [
 				"src/cockpit/Einrichtung.vue:69",
-				"src/cockpit/Register.vue:158"
+				"src/cockpit/Register.vue:164"
 			]
 		},
 		"Nothing recorded yet.": {
@@ -1649,7 +1921,7 @@
 		"Nothing urgent. Keep the entries up to date.": {
 			"plural": false,
 			"fundstellen": [
-				"src/cockpit/Uebersicht.vue:98"
+				"src/cockpit/Uebersicht.vue:100"
 			]
 		},
 		"Notification is not needed if the breach is unlikely to result in a risk to the rights and freedoms of natural persons. Document the reasoning in any case.": {
@@ -1662,14 +1934,20 @@
 			"plural": false,
 			"fundstellen": [
 				"lib/Service/Profile.php:319",
-				"src/cockpit/protokollText.ts:20"
+				"src/cockpit/protokollText.ts:21"
 			]
 		},
 		"of applicable measures implemented": {
 			"plural": false,
 			"fundstellen": [
-				"src/cockpit/Uebersicht.vue:51",
+				"src/cockpit/Uebersicht.vue:53",
 				"templates/bericht.php:49"
+			]
+		},
+		"Older than 12 months": {
+			"plural": false,
+			"fundstellen": [
+				"src/cockpit/Warnungen.vue:403"
 			]
 		},
 		"One page for the managing director: status of the measures, open risks, incidents of the last twelve months and what is overdue.": {
@@ -1681,13 +1959,19 @@
 		"only if needed": {
 			"plural": false,
 			"fundstellen": [
-				"src/cockpit/VorfallAnsicht.vue:68"
+				"src/cockpit/VorfallAnsicht.vue:74"
 			]
 		},
 		"Only if the CSIRT or authority asks for it.": {
 			"plural": false,
 			"fundstellen": [
 				"lib/Service/Profile.php:293"
+			]
+		},
+		"Only open": {
+			"plural": false,
+			"fundstellen": [
+				"src/cockpit/Warnungen.vue:77"
 			]
 		},
 		"Only open the file from safe storage: whoever can replace the file could capture the password when it is entered.": {
@@ -1699,9 +1983,10 @@
 		"open": {
 			"plural": false,
 			"fundstellen": [
-				"src/cockpit/Vorfaelle.vue:60",
-				"src/cockpit/protokollText.ts:75",
+				"src/cockpit/Vorfaelle.vue:68",
+				"src/cockpit/protokollText.ts:76",
 				"src/cockpit/texte.ts:11",
+				"src/cockpit/warnungen.ts:13",
 				"templates/bericht.php:19"
 			]
 		},
@@ -1723,6 +2008,19 @@
 				"src/cockpit/Bericht.vue:14"
 			]
 		},
+		"Open the original warning": {
+			"plural": false,
+			"fundstellen": [
+				"src/cockpit/Warnungen.vue:220"
+			]
+		},
+		"Open warnings": {
+			"plural": false,
+			"fundstellen": [
+				"src/cockpit/Warnungen.vue:153",
+				"src/cockpit/Warnungen.vue:181"
+			]
+		},
 		"Or an empty section": {
 			"plural": false,
 			"fundstellen": [
@@ -1732,7 +2030,7 @@
 		"order changed": {
 			"plural": false,
 			"fundstellen": [
-				"src/cockpit/Protokoll.vue:123"
+				"src/cockpit/Protokoll.vue:131"
 			]
 		},
 		"Organisation": {
@@ -1740,7 +2038,7 @@
 			"fundstellen": [
 				"src/App.vue:25",
 				"src/cockpit/Einrichtung.vue:9",
-				"src/cockpit/Protokoll.vue:99",
+				"src/cockpit/Protokoll.vue:105",
 				"templates/bericht.php:43",
 				"templates/handbuch.php:27"
 			]
@@ -1748,13 +2046,13 @@
 		"Other EU country": {
 			"plural": false,
 			"fundstellen": [
-				"src/cockpit/Einrichtung.vue:136"
+				"src/cockpit/Einrichtung.vue:142"
 			]
 		},
 		"Overdue": {
 			"plural": false,
 			"fundstellen": [
-				"src/cockpit/Massnahmen.vue:193"
+				"src/cockpit/Massnahmen.vue:195"
 			]
 		},
 		"overdue by {dauer}": {
@@ -1772,13 +2070,13 @@
 		"Overview": {
 			"plural": false,
 			"fundstellen": [
-				"src/App.vue:99"
+				"src/App.vue:101"
 			]
 		},
 		"Own assessment": {
 			"plural": false,
 			"fundstellen": [
-				"src/cockpit/VorfallAnsicht.vue:160"
+				"src/cockpit/VorfallAnsicht.vue:171"
 			]
 		},
 		"Own classification": {
@@ -1790,7 +2088,12 @@
 		"Owner": {
 			"plural": false,
 			"fundstellen": [
-				"src/cockpit/Register.vue:40",
+				"src/cockpit/Register.vue:41",
+				"src/cockpit/Register.vue:66",
+				"src/cockpit/Warnungen.vue:152",
+				"src/cockpit/Warnungen.vue:178",
+				"src/cockpit/api.ts:48",
+				"src/cockpit/api.ts:82",
 				"templates/bericht.php:85",
 				"templates/bericht.php:99"
 			]
@@ -1798,8 +2101,9 @@
 		"Owner (user ID, optional)": {
 			"plural": false,
 			"fundstellen": [
-				"src/cockpit/Massnahmen.vue:83",
-				"src/cockpit/Register.vue:90"
+				"src/cockpit/Massnahmen.vue:85",
+				"src/cockpit/Register.vue:96",
+				"src/cockpit/Warnungen.vue:334"
 			]
 		},
 		"partly": {
@@ -1823,7 +2127,13 @@
 		"People with a role": {
 			"plural": false,
 			"fundstellen": [
-				"lib/Plus/Funktionen.php:54"
+				"lib/Plus/Funktionen.php:55"
+			]
+		},
+		"Period": {
+			"plural": false,
+			"fundstellen": [
+				"src/cockpit/Warnungen.vue:67"
 			]
 		},
 		"Personal data breaches (last 12 months)": {
@@ -1835,19 +2145,19 @@
 		"Please check the field “{feld}”.": {
 			"plural": false,
 			"fundstellen": [
-				"src/cockpit/api.ts:60"
+				"src/cockpit/api.ts:86"
 			]
 		},
 		"Please check your input.": {
 			"plural": false,
 			"fundstellen": [
-				"src/cockpit/api.ts:61"
+				"src/cockpit/api.ts:87"
 			]
 		},
 		"point assessed": {
 			"plural": false,
 			"fundstellen": [
-				"src/cockpit/Protokoll.vue:108"
+				"src/cockpit/Protokoll.vue:116"
 			]
 		},
 		"points assessed": {
@@ -1859,20 +2169,20 @@
 		"possible": {
 			"plural": false,
 			"fundstellen": [
-				"src/cockpit/Register.vue:223"
+				"src/cockpit/Register.vue:229"
 			]
 		},
 		"Possible cross-border impact?": {
 			"plural": false,
 			"fundstellen": [
 				"lib/Service/Profile.php:284",
-				"src/cockpit/protokollText.ts:30"
+				"src/cockpit/protokollText.ts:31"
 			]
 		},
 		"Prepare the report in the cockpit and submit it through the reporting channel of the authority. Record the submission in the cockpit afterwards.": {
 			"plural": false,
 			"fundstellen": [
-				"lib/Notification/Hinweise.php:83"
+				"lib/Notification/Hinweise.php:84"
 			]
 		},
 		"Print": {
@@ -1887,16 +2197,30 @@
 				"templates/handbuch.php:27"
 			]
 		},
+		"Product": {
+			"plural": false,
+			"fundstellen": [
+				"src/cockpit/Warnungen.vue:150",
+				"src/cockpit/Warnungen.vue:169",
+				"src/cockpit/api.ts:50"
+			]
+		},
+		"Product (optional)": {
+			"plural": false,
+			"fundstellen": [
+				"src/cockpit/Warnungen.vue:318"
+			]
+		},
 		"provisionally": {
 			"plural": false,
 			"fundstellen": [
-				"src/cockpit/VorfallAnsicht.vue:80"
+				"src/cockpit/VorfallAnsicht.vue:89"
 			]
 		},
 		"rare": {
 			"plural": false,
 			"fundstellen": [
-				"src/cockpit/Register.vue:222"
+				"src/cockpit/Register.vue:228"
 			]
 		},
 		"Reachable": {
@@ -1911,7 +2235,7 @@
 		"read": {
 			"plural": false,
 			"fundstellen": [
-				"src/cockpit/protokollText.ts:171"
+				"src/cockpit/protokollText.ts:190"
 			]
 		},
 		"Record": {
@@ -1925,7 +2249,7 @@
 			"fundstellen": [
 				"src/cockpit/Uebersicht.vue:14",
 				"src/cockpit/Vorfaelle.vue:19",
-				"src/cockpit/Vorfaelle.vue:69"
+				"src/cockpit/Vorfaelle.vue:78"
 			]
 		},
 		"Record review": {
@@ -1939,38 +2263,39 @@
 		"Record the cybersecurity training of the management": {
 			"plural": false,
 			"fundstellen": [
-				"src/cockpit/Uebersicht.vue:152"
+				"src/cockpit/Uebersicht.vue:157"
 			]
 		},
 		"Record your first security measures": {
 			"plural": false,
 			"fundstellen": [
-				"src/cockpit/Uebersicht.vue:143"
+				"src/cockpit/Uebersicht.vue:145"
 			]
 		},
 		"reduce": {
 			"plural": false,
 			"fundstellen": [
-				"src/cockpit/Register.vue:243"
+				"src/cockpit/Register.vue:249"
 			]
 		},
 		"Reference": {
 			"plural": false,
 			"fundstellen": [
-				"src/cockpit/protokollText.ts:63"
+				"src/cockpit/api.ts:54",
+				"src/cockpit/protokollText.ts:64"
 			]
 		},
 		"Reference of the authority (optional)": {
 			"plural": false,
 			"fundstellen": [
-				"src/cockpit/VorfallAnsicht.vue:105"
+				"src/cockpit/VorfallAnsicht.vue:116"
 			]
 		},
 		"Register": {
 			"plural": false,
 			"fundstellen": [
-				"src/App.vue:102",
-				"src/cockpit/Protokoll.vue:96",
+				"src/App.vue:104",
+				"src/cockpit/Protokoll.vue:102",
 				"src/cockpit/Register.vue:9"
 			]
 		},
@@ -2019,7 +2344,7 @@
 		"Report": {
 			"plural": false,
 			"fundstellen": [
-				"src/cockpit/Protokoll.vue:98"
+				"src/cockpit/Protokoll.vue:104"
 			]
 		},
 		"Report for management": {
@@ -2045,7 +2370,7 @@
 		"review due": {
 			"plural": false,
 			"fundstellen": [
-				"src/cockpit/Einrichtung.vue:225"
+				"src/cockpit/Einrichtung.vue:231"
 			]
 		},
 		"Review recorded": {
@@ -2057,7 +2382,7 @@
 		"Review the emergency handbook": {
 			"plural": false,
 			"fundstellen": [
-				"src/cockpit/Uebersicht.vue:157"
+				"src/cockpit/Uebersicht.vue:162"
 			]
 		},
 		"Risk": {
@@ -2075,14 +2400,15 @@
 		"Risk level": {
 			"plural": false,
 			"fundstellen": [
-				"src/cockpit/Register.vue:39",
-				"src/cockpit/Register.vue:86"
+				"src/cockpit/Register.vue:40",
+				"src/cockpit/Register.vue:63",
+				"src/cockpit/Register.vue:92"
 			]
 		},
 		"Risks": {
 			"plural": false,
 			"fundstellen": [
-				"src/cockpit/Register.vue:237",
+				"src/cockpit/Register.vue:243",
 				"templates/bericht.php:112"
 			]
 		},
@@ -2104,13 +2430,16 @@
 		"Save": {
 			"plural": false,
 			"fundstellen": [
-				"src/Einstellungen.vue:37",
+				"src/Einstellungen.vue:38",
 				"src/cockpit/Einrichtung.vue:77",
 				"src/cockpit/Handbuch.vue:146",
-				"src/cockpit/Massnahmen.vue:108",
-				"src/cockpit/Register.vue:169",
-				"src/cockpit/VorfallAnsicht.vue:120",
-				"src/cockpit/VorfallAnsicht.vue:174"
+				"src/cockpit/Massnahmen.vue:110",
+				"src/cockpit/Register.vue:175",
+				"src/cockpit/VorfallAnsicht.vue:131",
+				"src/cockpit/VorfallAnsicht.vue:185",
+				"src/cockpit/Warnungen.vue:260",
+				"src/cockpit/Warnungen.vue:290",
+				"src/cockpit/Warnungen.vue:351"
 			]
 		},
 		"Save note": {
@@ -2122,8 +2451,8 @@
 		"Saved": {
 			"plural": false,
 			"fundstellen": [
-				"src/Einstellungen.vue:91",
-				"src/cockpit/Einrichtung.vue:204"
+				"src/Einstellungen.vue:95",
+				"src/cockpit/Einrichtung.vue:210"
 			]
 		},
 		"Sector": {
@@ -2142,7 +2471,7 @@
 		"Security incident": {
 			"plural": false,
 			"fundstellen": [
-				"src/cockpit/Vorfaelle.vue:75",
+				"src/cockpit/Vorfaelle.vue:84",
 				"src/cockpit/texte.ts:27"
 			]
 		},
@@ -2152,10 +2481,36 @@
 				"templates/bericht.php:125"
 			]
 		},
+		"Security warning": {
+			"plural": false,
+			"fundstellen": [
+				"src/cockpit/Protokoll.vue:110"
+			]
+		},
+		"Security warning for \"%1$s\": %2$s": {
+			"plural": false,
+			"fundstellen": [
+				"lib/Notification/Hinweise.php:107"
+			]
+		},
+		"Security warnings": {
+			"plural": false,
+			"fundstellen": [
+				"src/App.vue:105",
+				"src/cockpit/Warnungen.vue:9",
+				"src/plusTexteApp.ts:23"
+			]
+		},
+		"Security warnings for your systems": {
+			"plural": false,
+			"fundstellen": [
+				"lib/Plus/Funktionen.php:37"
+			]
+		},
 		"Service provided": {
 			"plural": false,
 			"fundstellen": [
-				"src/cockpit/Register.vue:109"
+				"src/cockpit/Register.vue:115"
 			]
 		},
 		"Service provider": {
@@ -2167,26 +2522,46 @@
 		"Service providers": {
 			"plural": false,
 			"fundstellen": [
-				"src/cockpit/Register.vue:237",
+				"src/cockpit/Register.vue:243",
 				"templates/bericht.php:111"
+			]
+		},
+		"Set status for {anzahl} warnings": {
+			"plural": false,
+			"fundstellen": [
+				"src/cockpit/Warnungen.vue:267"
+			]
+		},
+		"Set status for all {anzahl}": {
+			"plural": false,
+			"fundstellen": [
+				"src/cockpit/Warnungen.vue:80"
 			]
 		},
 		"Set up an emergency handbook": {
 			"plural": false,
 			"fundstellen": [
-				"src/cockpit/Uebersicht.vue:155"
+				"src/cockpit/Uebersicht.vue:160"
 			]
 		},
 		"Settings": {
 			"plural": false,
 			"fundstellen": [
-				"src/cockpit/Protokoll.vue:100"
+				"src/cockpit/Protokoll.vue:106"
 			]
 		},
 		"Several words are easy to remember and hard to guess, for example four random words.": {
 			"plural": false,
 			"fundstellen": [
 				"src/cockpit/Handbuch.vue:213"
+			]
+		},
+		"Severity": {
+			"plural": false,
+			"fundstellen": [
+				"src/cockpit/Warnungen.vue:98",
+				"src/cockpit/Warnungen.vue:120",
+				"src/cockpit/Warnungen.vue:207"
 			]
 		},
 		"Severity and impact as far as known today.": {
@@ -2198,14 +2573,26 @@
 		"Short title": {
 			"plural": false,
 			"fundstellen": [
-				"src/cockpit/Vorfaelle.vue:82",
-				"src/cockpit/VorfallAnsicht.vue:152"
+				"src/cockpit/Vorfaelle.vue:91",
+				"src/cockpit/VorfallAnsicht.vue:163"
+			]
+		},
+		"Show more ({anzahl})": {
+			"plural": false,
+			"fundstellen": [
+				"src/cockpit/Warnungen.vue:136"
 			]
 		},
 		"Show older entries": {
 			"plural": false,
 			"fundstellen": [
-				"src/cockpit/Protokoll.vue:46"
+				"src/cockpit/Protokoll.vue:52"
+			]
+		},
+		"Show older warnings": {
+			"plural": false,
+			"fundstellen": [
+				"src/cockpit/Warnungen.vue:86"
 			]
 		},
 		"significant – reporting obligation assumed": {
@@ -2217,29 +2604,40 @@
 		"Something went wrong. Please try again.": {
 			"plural": false,
 			"fundstellen": [
-				"src/cockpit/api.ts:73"
+				"src/cockpit/api.ts:99"
+			]
+		},
+		"Source": {
+			"plural": false,
+			"fundstellen": [
+				"src/cockpit/Warnungen.vue:213"
 			]
 		},
 		"Start clock": {
 			"plural": false,
 			"fundstellen": [
-				"src/cockpit/Vorfaelle.vue:113"
+				"src/cockpit/Vorfaelle.vue:122"
 			]
 		},
 		"Status": {
 			"plural": false,
 			"fundstellen": [
-				"src/cockpit/Einrichtung.vue:91",
-				"src/cockpit/Massnahmen.vue:79",
-				"src/cockpit/Vorfaelle.vue:35",
-				"src/cockpit/protokollText.ts:88",
+				"src/cockpit/Einrichtung.vue:92",
+				"src/cockpit/Einrichtung.vue:100",
+				"src/cockpit/Massnahmen.vue:81",
+				"src/cockpit/Vorfaelle.vue:37",
+				"src/cockpit/Warnungen.vue:100",
+				"src/cockpit/Warnungen.vue:127",
+				"src/cockpit/Warnungen.vue:238",
+				"src/cockpit/Warnungen.vue:278",
+				"src/cockpit/protokollText.ts:89",
 				"templates/bericht.php:99"
 			]
 		},
 		"status changed": {
 			"plural": false,
 			"fundstellen": [
-				"src/cockpit/Protokoll.vue:114"
+				"src/cockpit/Protokoll.vue:122"
 			]
 		},
 		"Status of {punkt}": {
@@ -2251,19 +2649,25 @@
 		"step marked as done": {
 			"plural": false,
 			"fundstellen": [
-				"src/cockpit/Protokoll.vue:116"
+				"src/cockpit/Protokoll.vue:124"
 			]
 		},
 		"step marked as not done": {
 			"plural": false,
 			"fundstellen": [
-				"src/cockpit/Protokoll.vue:117"
+				"src/cockpit/Protokoll.vue:125"
 			]
 		},
 		"Submit the report yourself through the reporting channel of the authority. The cockpit only prepares the text and records when it was done.": {
 			"plural": false,
 			"fundstellen": [
-				"src/cockpit/VorfallAnsicht.vue:134"
+				"src/cockpit/VorfallAnsicht.vue:145"
+			]
+		},
+		"Suggestions come from the current list of warnings. You can also enter any other name.": {
+			"plural": false,
+			"fundstellen": [
+				"src/cockpit/Warnungen.vue:343"
 			]
 		},
 		"Summary": {
@@ -2282,7 +2686,7 @@
 			"plural": false,
 			"fundstellen": [
 				"lib/Service/Profile.php:283",
-				"src/cockpit/protokollText.ts:29"
+				"src/cockpit/protokollText.ts:30"
 			]
 		},
 		"System": {
@@ -2291,23 +2695,41 @@
 				"src/cockpit/texte.ts:32"
 			]
 		},
+		"System in the register (optional)": {
+			"plural": false,
+			"fundstellen": [
+				"src/cockpit/Warnungen.vue:338"
+			]
+		},
+		"System: {name}": {
+			"plural": false,
+			"fundstellen": [
+				"src/cockpit/Warnungen.vue:166"
+			]
+		},
 		"Systems": {
 			"plural": false,
 			"fundstellen": [
-				"src/cockpit/Register.vue:237",
+				"src/cockpit/Register.vue:243",
 				"templates/bericht.php:110"
+			]
+		},
+		"Systems and software": {
+			"plural": false,
+			"fundstellen": [
+				"src/cockpit/Protokoll.vue:109"
 			]
 		},
 		"Take over {n}": {
 			"plural": false,
 			"fundstellen": [
-				"src/cockpit/Massnahmen.vue:150"
+				"src/cockpit/Massnahmen.vue:152"
 			]
 		},
 		"taken over from catalogue": {
 			"plural": false,
 			"fundstellen": [
-				"src/cockpit/Protokoll.vue:115"
+				"src/cockpit/Protokoll.vue:123"
 			]
 		},
 		"Text": {
@@ -2320,13 +2742,13 @@
 		"The browser did not allow copying. Select the text and copy it by hand.": {
 			"plural": false,
 			"fundstellen": [
-				"src/cockpit/VorfallAnsicht.vue:287"
+				"src/cockpit/VorfallAnsicht.vue:300"
 			]
 		},
 		"The catalogue has not been fetched yet. Use “Fetch maintained content now” on the Organisation page.": {
 			"plural": false,
 			"fundstellen": [
-				"src/cockpit/Massnahmen.vue:123"
+				"src/cockpit/Massnahmen.vue:125"
 			]
 		},
 		"The checklist has not been fetched yet. An administrator can fetch it on the Organisation page.": {
@@ -2344,7 +2766,7 @@
 		"The cockpit helps you organise the work. It does not decide whether your organisation is covered by NIS2 and does not replace legal advice.": {
 			"plural": false,
 			"fundstellen": [
-				"src/cockpit/Uebersicht.vue:102"
+				"src/cockpit/Uebersicht.vue:104"
 			]
 		},
 		"The copy could not be created in this browser.": {
@@ -2356,13 +2778,13 @@
 		"The deadlines run from the moment you became aware. Whether the incident is significant and must be reported is your own assessment – you can record it in the next step.": {
 			"plural": false,
 			"fundstellen": [
-				"src/cockpit/Vorfaelle.vue:100"
+				"src/cockpit/Vorfaelle.vue:109"
 			]
 		},
 		"The emergency handbook has not been reviewed for more than a year": {
 			"plural": false,
 			"fundstellen": [
-				"lib/Notification/Hinweise.php:94"
+				"lib/Notification/Hinweise.php:124"
 			]
 		},
 		"The handbook has no sections yet.": {
@@ -2380,7 +2802,19 @@
 		"The limit of entries has been reached.": {
 			"plural": false,
 			"fundstellen": [
-				"src/cockpit/api.ts:56"
+				"src/cockpit/api.ts:72"
+			]
+		},
+		"The list of warnings has not arrived yet.": {
+			"plural": false,
+			"fundstellen": [
+				"src/cockpit/Warnungen.vue:660"
+			]
+		},
+		"The list of warnings has not arrived yet. It is fetched once a day together with the maintained content.": {
+			"plural": false,
+			"fundstellen": [
+				"src/cockpit/Warnungen.vue:32"
 			]
 		},
 		"The password is not correct.": {
@@ -2398,19 +2832,43 @@
 		"The ten areas of Article 21(2) of the NIS2 Directive.": {
 			"plural": false,
 			"fundstellen": [
-				"src/cockpit/Uebersicht.vue:72"
+				"src/cockpit/Uebersicht.vue:74"
+			]
+		},
+		"There is already a measure for this warning. Please reload the page.": {
+			"plural": false,
+			"fundstellen": [
+				"src/cockpit/api.ts:78"
+			]
+		},
+		"There is no user with this ID. Please check the field “{feld}”.": {
+			"plural": false,
+			"fundstellen": [
+				"src/cockpit/api.ts:82"
+			]
+		},
+		"This applies to all warnings that match the current filter, including those further down the list.": {
+			"plural": false,
+			"fundstellen": [
+				"src/cockpit/Warnungen.vue:270"
 			]
 		},
 		"This is too much text. Please shorten it.": {
 			"plural": false,
 			"fundstellen": [
-				"src/cockpit/api.ts:50"
+				"src/cockpit/api.ts:66"
+			]
+		},
+		"This name does not occur in the current list of warnings. Check whether a suggestion fits better. If none does, there is currently no warning for it.": {
+			"plural": false,
+			"fundstellen": [
+				"src/cockpit/Warnungen.vue:172"
 			]
 		},
 		"This needs Plus.": {
 			"plural": false,
 			"fundstellen": [
-				"src/cockpit/api.ts:47"
+				"src/cockpit/api.ts:63"
 			]
 		},
 		"This password is too simple. Use several words or more different characters.": {
@@ -2425,87 +2883,145 @@
 				"templates/bericht.php:145"
 			]
 		},
+		"This software is already in your list.": {
+			"plural": false,
+			"fundstellen": [
+				"src/cockpit/api.ts:75"
+			]
+		},
+		"This source could not be reached at the last update. The previous state is used.": {
+			"plural": false,
+			"fundstellen": [
+				"src/cockpit/Warnungen.vue:42",
+				"src/cockpit/Warnungen.vue:43"
+			]
+		},
+		"This warning is no longer in the current list. The match stays here as a record.": {
+			"plural": false,
+			"fundstellen": [
+				"src/cockpit/Warnungen.vue:231"
+			]
+		},
 		"Time": {
 			"plural": false,
 			"fundstellen": [
-				"src/cockpit/Protokoll.vue:21"
+				"src/cockpit/Protokoll.vue:22"
 			]
 		},
 		"time of a completed step changed": {
 			"plural": false,
 			"fundstellen": [
-				"src/cockpit/Protokoll.vue:118"
+				"src/cockpit/Protokoll.vue:126"
+			]
+		},
+		"Tip: leave the product empty to get all warnings of a vendor. Enter a version to filter out warnings that only affect other versions. If in doubt, a warning is shown rather than hidden.": {
+			"plural": false,
+			"fundstellen": [
+				"src/cockpit/Warnungen.vue:190"
 			]
 		},
 		"Title": {
 			"plural": false,
 			"fundstellen": [
 				"src/cockpit/Handbuch.vue:102",
-				"src/cockpit/protokollText.ts:91",
-				"src/cockpit/protokollText.ts:108"
+				"src/cockpit/api.ts:45",
+				"src/cockpit/protokollText.ts:92",
+				"src/cockpit/protokollText.ts:109"
 			]
 		},
 		"Too many requests. Please wait a moment.": {
 			"plural": false,
 			"fundstellen": [
-				"src/cockpit/api.ts:70"
+				"src/cockpit/api.ts:96"
 			]
 		},
 		"transfer (for example insurance)": {
 			"plural": false,
 			"fundstellen": [
-				"src/cockpit/Register.vue:245"
+				"src/cockpit/Register.vue:251"
 			]
 		},
 		"Treatment": {
 			"plural": false,
 			"fundstellen": [
-				"src/cockpit/Register.vue:45",
-				"src/cockpit/Register.vue:145"
+				"src/cockpit/Register.vue:46",
+				"src/cockpit/Register.vue:72",
+				"src/cockpit/Register.vue:151"
 			]
 		},
 		"Type": {
 			"plural": false,
 			"fundstellen": [
-				"src/cockpit/Vorfaelle.vue:74"
+				"src/cockpit/Vorfaelle.vue:83"
 			]
 		},
 		"Type of threat or root cause": {
 			"plural": false,
 			"fundstellen": [
 				"lib/Service/Profile.php:298",
-				"src/cockpit/protokollText.ts:34"
+				"src/cockpit/protokollText.ts:35"
 			]
 		},
 		"up to date": {
 			"plural": false,
 			"fundstellen": [
-				"src/cockpit/Einrichtung.vue:224"
+				"src/cockpit/Einrichtung.vue:230"
 			]
 		},
 		"User": {
 			"plural": false,
 			"fundstellen": [
-				"src/cockpit/Protokoll.vue:22"
+				"src/cockpit/Protokoll.vue:23",
+				"src/cockpit/Protokoll.vue:34"
+			]
+		},
+		"Vendor": {
+			"plural": false,
+			"fundstellen": [
+				"src/cockpit/Warnungen.vue:149",
+				"src/cockpit/Warnungen.vue:303",
+				"src/cockpit/api.ts:49"
 			]
 		},
 		"Version": {
 			"plural": false,
 			"fundstellen": [
-				"src/cockpit/Einrichtung.vue:92"
+				"src/cockpit/Einrichtung.vue:93",
+				"src/cockpit/Einrichtung.vue:103",
+				"src/cockpit/Warnungen.vue:151",
+				"src/cockpit/Warnungen.vue:175",
+				"src/cockpit/api.ts:51"
+			]
+		},
+		"Version (optional)": {
+			"plural": false,
+			"fundstellen": [
+				"src/cockpit/Warnungen.vue:331"
 			]
 		},
 		"Version {v} of {stand}": {
 			"plural": false,
 			"fundstellen": [
-				"src/cockpit/Massnahmen.vue:121",
+				"src/cockpit/Massnahmen.vue:123",
 				"src/cockpit/Oesterreich.vue:22"
 			]
 		},
 		"very likely": {
 			"plural": false,
 			"fundstellen": [
-				"src/cockpit/Register.vue:225"
+				"src/cockpit/Register.vue:231"
+			]
+		},
+		"Warning": {
+			"plural": false,
+			"fundstellen": [
+				"src/cockpit/Warnungen.vue:96"
+			]
+		},
+		"Warnings": {
+			"plural": false,
+			"fundstellen": [
+				"src/cockpit/Warnungen.vue:53"
 			]
 		},
 		"What can happen to the persons concerned?": {
@@ -2517,8 +3033,8 @@
 		"What happened? (internal)": {
 			"plural": false,
 			"fundstellen": [
-				"src/cockpit/Vorfaelle.vue:96",
-				"src/cockpit/VorfallAnsicht.vue:165"
+				"src/cockpit/Vorfaelle.vue:105",
+				"src/cockpit/VorfallAnsicht.vue:176"
 			]
 		},
 		"What most likely triggered the incident?": {
@@ -2548,13 +3064,19 @@
 		"Who may see and edit the cockpit. Without groups, only administrators have access. Incidents and risks are confidential – keep the groups small.": {
 			"plural": false,
 			"fundstellen": [
-				"src/Einstellungen.vue:10"
+				"src/Einstellungen.vue:11"
 			]
 		},
 		"Who, on which occasion (for example: managing director, meeting of 12 March)": {
 			"plural": false,
 			"fundstellen": [
 				"src/cockpit/Bericht.vue:27"
+			]
+		},
+		"With Plus the cockpit receives a signed list of current security warnings every day and tells you when one matches your software. Your software list never leaves this Nextcloud.": {
+			"plural": false,
+			"fundstellen": [
+				"src/cockpit/Warnungen.vue:22"
 			]
 		},
 		"With Plus you build the emergency handbook from maintained templates (contacts, crisis team, checklists for ransomware, power or internet failure and more) and record the annual review. Existing sections always stay readable, printable and editable.": {
@@ -2578,7 +3100,7 @@
 		"With Plus you get maintained country profiles (for example Germany and Austria) with reporting aids and the official reporting channel.": {
 			"plural": false,
 			"fundstellen": [
-				"src/cockpit/Vorfaelle.vue:102"
+				"src/cockpit/Vorfaelle.vue:111"
 			]
 		},
 		"With Plus you get the maintained checklist for the Austrian self-declaration, with guidance for each point.": {
@@ -2590,7 +3112,7 @@
 		"With Plus, the cockpit also runs the 72-hour clock for personal data breaches.": {
 			"plural": false,
 			"fundstellen": [
-				"src/cockpit/Vorfaelle.vue:78"
+				"src/cockpit/Vorfaelle.vue:87"
 			]
 		},
 		"With Plus, the cockpit fetches maintained content (deadline profiles, catalogue, templates) once a day, signed by Nexthosting. Without it, the built-in basic version applies.": {
@@ -2638,19 +3160,35 @@
 		"You are not allowed to do this.": {
 			"plural": false,
 			"fundstellen": [
-				"src/cockpit/api.ts:64"
+				"src/cockpit/api.ts:90"
 			]
 		},
 		"Your Plus plan does not allow more people with a role. Remove people from the editing groups or choose a larger plan.": {
 			"plural": false,
 			"fundstellen": [
-				"src/cockpit/api.ts:53"
+				"src/cockpit/api.ts:69"
 			]
 		},
 		"Your risk management measures with owner, due date and evidence.": {
 			"plural": false,
 			"fundstellen": [
 				"src/cockpit/Massnahmen.vue:10"
+			]
+		},
+		"Your software": {
+			"plural": false,
+			"fundstellen": [
+				"src/cockpit/Warnungen.vue:59",
+				"src/cockpit/Warnungen.vue:73",
+				"src/cockpit/Warnungen.vue:97",
+				"src/cockpit/Warnungen.vue:117",
+				"src/cockpit/Warnungen.vue:201"
+			]
+		},
+		"Your software has not been compared with the latest list yet. This happens within the hour.": {
+			"plural": false,
+			"fundstellen": [
+				"src/cockpit/Warnungen.vue:447"
 			]
 		}
 	}

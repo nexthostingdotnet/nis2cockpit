@@ -30,7 +30,7 @@ class LageDienst {
 	}
 
 	/**
-	 * @return array{einrichtung: array<string, mixed>, massnahmen: array{gesamt: int, status: array<string, int>, bereiche: object, ueberfaellig: list<array<string, mixed>>, ueberfaellig_anzahl: int}, register: array<string, mixed>, vorfaelle: array{offen: list<array<string, mixed>>, zwoelf_monate: array<string, int>}, handbuch: array{abschnitte: int, geprueft: int|null}, bericht_kenntnis: array{zeit: int, notiz: string|null}|null, jetzt: int}
+	 * @return array{einrichtung: array<string, mixed>, massnahmen: array{gesamt: int, status: array<string, int>, bereiche: object, ueberfaellig: list<array<string, mixed>>, ueberfaellig_anzahl: int}, register: array<string, mixed>, vorfaelle: array{offen: list<array<string, mixed>>, zwoelf_monate: array<string, int>}, handbuch: array{abschnitte: int, geprueft: int|null}, warnungen: array{offen: int, dringend: int}, bericht_kenntnis: array{zeit: int, notiz: string|null}|null, jetzt: int}
 	 */
 	public function uebersicht(): array {
 		$jetzt = $this->zeit->getTime();
@@ -66,8 +66,23 @@ class LageDienst {
 			'register' => $register + ['risiken_hoch' => array_slice($risikenHoch, 0, 50), 'dienstleister_kritisch' => $kritischeDienstleister],
 			'vorfaelle' => ['offen' => $offen, 'zwoelf_monate' => $jahr],
 			'handbuch' => ['abschnitte' => $this->tabelle->zaehle('nis2_handbuch'), 'geprueft' => $this->handbuch->letztePruefung()],
+			// Sicherheitswarnungen: offene Treffer, davon dringend (aktiv ausgenutzt oder kritisch)
+			'warnungen' => $this->warnungen(),
 			'bericht_kenntnis' => $bericht === null ? null : ['zeit' => $bericht['zeit'], 'notiz' => $bericht['notiz']],
 			'jetzt' => $jetzt,
 		];
+	}
+
+	/** @return array{offen: int, dringend: int} */
+	private function warnungen(): array {
+		$offen = 0;
+		$dringend = 0;
+		foreach ($this->tabelle->jede('nis2_warnung', ['status' => 'offen'], 'id', false, 5000, ['ausgenutzt', 'schwere']) as $z) {
+			$offen++;
+			if ((int)$z['ausgenutzt'] > 0 || $z['schwere'] === 'kritisch') {
+				$dringend++;
+			}
+		}
+		return ['offen' => $offen, 'dringend' => $dringend];
 	}
 }

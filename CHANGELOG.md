@@ -1,5 +1,19 @@
 # Changelog
 
+## 0.3.0 – 2026-12-21
+
+- New (Plus): security warnings for your systems. List the software you use (vendor, product, optional version), and the cockpit compares it with current security warnings from CISA (actively exploited vulnerabilities), ENISA (EU Vulnerability Database) and BSI CERT-Bund. The list of warnings comes signed with the daily content update; the comparison runs only in your Nextcloud, and your software list is never sent anywhere.
+- Each match shows severity, source, date, a link to the original warning and whether the vulnerability is actively exploited. Set it to "Not affected" or "Done", add a note, or create a measure from it with one click.
+- Notifications: one per new match that is actively exploited or rated critical or high, to the person responsible for the system (otherwise to everyone who can edit). Many new matches at once arrive as one summary. No emails.
+- Without Plus the software list and earlier matches stay available; new matches need Plus.
+- The JSON export now contains the software list and the matches.
+- The list of matches starts with the last 12 months and can be filtered by period and software. Several matches can be set to a status in one step, with one note. Long lists load in parts.
+- Comparison: model numbers and years after the product name no longer prevent a match ("FortiGate 60F"), and a product that starts with another vendor's name is found ("VMware ESXi" under Broadcom). If a source names a fixed version for each release branch, your own branch counts. Imprecise versions ("7.4") and years ("2019") never hide a warning.
+- Software whose name does not occur in the list of warnings is marked, so a spelling mistake does not look like "no warnings". The same software can only be entered once per system.
+- A new list is compared as soon as someone with editing rights opens the page.
+- Small screens: tables in the register, the activity log, the organisation page and the security warnings turn into cards; the points of the Austrian self-declaration wrap. Register entries can be opened with the keyboard.
+- The activity log names what was deleted (measures, register entries, handbook sections, software), not only its number.
+
 ## 0.2.1 – 2026-12-20
 
 - Incidents: the next deadline is clearly readable in light and dark mode and shows a clock symbol, the time left and the due date together.

@@ -53,6 +53,7 @@
 				<Handbuch v-else-if="ort.ansicht === 'handbuch'" />
 				<Bericht v-else-if="ort.ansicht === 'bericht'" />
 				<Oesterreich v-else-if="ort.ansicht === 'oesterreich'" />
+				<Warnungen v-else-if="ort.ansicht === 'warnungen'" :id="ort.id" />
 				<Einrichtung v-else-if="ort.ansicht === 'einrichtung'" />
 				<Protokoll v-else-if="ort.ansicht === 'protokoll'" />
 			</div>
@@ -85,6 +86,7 @@ import Register from './cockpit/Register.vue'
 import { type Ansicht, ausAdresse, stand, standLaden } from './cockpit/store.ts'
 import Uebersicht from './cockpit/Uebersicht.vue'
 import Vorfaelle from './cockpit/Vorfaelle.vue'
+import Warnungen from './cockpit/Warnungen.vue'
 import { usePlus } from './lizenz/usePlus.ts'
 import HinweisKarte from './lizenz/HinweisKarte.vue'
 
@@ -100,6 +102,7 @@ const eintraege = computed(() => {
 		{ ansicht: 'vorfaelle', name: t('nis2cockpit', 'Incidents'), icon: ICONS.vorfall, zahl: l?.vorfaelle.offen.length, dringend: l?.vorfaelle.offen.some((v) => v.naechste?.ueberfaellig) },
 		{ ansicht: 'massnahmen', name: t('nis2cockpit', 'Measures'), icon: ICONS.massnahmen, zahl: l?.massnahmen.ueberfaellig.length, dringend: (l?.massnahmen.ueberfaellig.length ?? 0) > 0 },
 		{ ansicht: 'register', name: t('nis2cockpit', 'Register'), icon: ICONS.register },
+		{ ansicht: 'warnungen', name: t('nis2cockpit', 'Security warnings'), icon: ICONS.warnungen, zahl: l?.warnungen?.offen, dringend: (l?.warnungen?.dringend ?? 0) > 0 },
 		{ ansicht: 'handbuch', name: t('nis2cockpit', 'Emergency handbook'), icon: ICONS.handbuch },
 		{ ansicht: 'bericht', name: t('nis2cockpit', 'Management report'), icon: ICONS.bericht },
 	]
@@ -298,6 +301,75 @@ onBeforeUnmount(() => window.removeEventListener('hashchange', adresseGeaendert)
 	padding: 10px;
 	border-bottom: 1px solid var(--color-border);
 	vertical-align: top;
+	/* Nextcloud setzt in Tabellenzellen nowrap */
+	white-space: normal;
+	overflow-wrap: break-word;
+}
+
+/* Titel einer Zeile als Schaltfläche: per Tastatur erreichbar, sieht aus wie Text */
+.n2-tabelle button.n2-titel {
+	display: block;
+	padding: 0;
+	margin: 0;
+	min-height: 0;
+	border: none;
+	background: none;
+	text-align: start;
+	font: inherit;
+	font-weight: 600;
+	color: var(--color-main-text);
+	cursor: pointer;
+	white-space: normal;
+}
+
+.n2-tabelle button.n2-titel:hover {
+	text-decoration: underline;
+}
+
+/* Rahmen für Tabellen: ist der Inhaltsbereich zu schmal, wird jede Zeile zur Karte. data-spalte liefert die Beschriftung. */
+.n2-rahmen {
+	container-type: inline-size;
+}
+
+@container (max-width: 600px) {
+	.n2-rahmen .n2-tabelle,
+	.n2-rahmen .n2-tabelle tbody,
+	.n2-rahmen .n2-tabelle tr,
+	.n2-rahmen .n2-tabelle td {
+		display: block;
+	}
+
+	.n2-rahmen .n2-tabelle thead {
+		display: none;
+	}
+
+	.n2-rahmen .n2-tabelle tr {
+		margin-bottom: 10px;
+		padding: 10px 14px;
+		border: 1px solid var(--color-border);
+		border-radius: var(--border-radius-container-large, 12px);
+	}
+
+	.n2-rahmen .n2-tabelle td {
+		max-width: none;
+		padding: 3px 0;
+		border: 0;
+	}
+
+	.n2-rahmen .n2-tabelle td[data-spalte]::before {
+		content: attr(data-spalte) ": ";
+		color: var(--color-text-maxcontrast);
+		font-size: 0.9em;
+		font-weight: normal;
+	}
+
+	.n2-rahmen .n2-tabelle tr.n2-klickbar:hover td {
+		background: none;
+	}
+
+	.n2-rahmen .n2-tabelle tr.n2-klickbar:hover {
+		border-color: var(--color-primary-element);
+	}
 }
 
 .n2-tabelle tr.n2-klickbar {

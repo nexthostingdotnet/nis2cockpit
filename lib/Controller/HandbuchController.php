@@ -20,6 +20,7 @@ use OCA\Nis2Cockpit\Service\Zugriff;
 use OCP\AppFramework\Controller;
 use OCP\AppFramework\Http\Attribute\FrontpageRoute;
 use OCP\AppFramework\Http\Attribute\NoAdminRequired;
+use OCP\AppFramework\Http\Attribute\UserRateLimit;
 use OCP\AppFramework\Http\JSONResponse;
 use OCP\IRequest;
 
@@ -124,6 +125,7 @@ class HandbuchController extends Controller {
 	 */
 	#[NoAdminRequired]
 	#[Plus('bericht')]
+	#[UserRateLimit(limit: 20, period: 3600)]
 	#[FrontpageRoute(verb: 'POST', url: '/api/bericht/kenntnis')]
 	public function berichtKenntnis(): JSONResponse {
 		$uid = $this->zugriff->verlangeLesen();

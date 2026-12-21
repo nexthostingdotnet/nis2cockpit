@@ -32,44 +32,50 @@
 		<div v-else-if="!sichtbar.length" class="n2-leer">
 			{{ leerText }}
 		</div>
-		<table v-else class="n2-tabelle">
-			<thead>
-				<tr>
-					<th>{{ t('nis2cockpit', 'Name') }}</th>
-					<th>{{ typ === 'risiko' ? t('nis2cockpit', 'Risk level') : t('nis2cockpit', 'Criticality') }}</th>
-					<th>{{ t('nis2cockpit', 'Owner') }}</th>
-					<th v-if="typ === 'dienstleister'">
-						{{ t('nis2cockpit', 'Data processing agreement') }}
-					</th>
-					<th v-if="typ === 'risiko'">
-						{{ t('nis2cockpit', 'Treatment') }}
-					</th>
-				</tr>
-			</thead>
-			<tbody>
-				<tr v-for="e in sichtbar"
-					:key="e.id"
-					class="n2-klickbar"
-					@click="oeffnen(e)">
-					<td>
-						<strong>{{ e.name }}</strong>
-						<div v-if="e.beschreibung" class="n2-leise n2-klein n2-kurz">
-							{{ e.beschreibung }}
-						</div>
-					</td>
-					<td>
-						<span class="n2-stufe" :class="'n2-stufe--' + e.stufe">{{ stufeText(e.typ, e.stufe) }}</span>
-					</td>
-					<td>{{ e.verantwortlich_name ?? '–' }}</td>
-					<td v-if="typ === 'dienstleister'">
-						{{ e.daten.avv === true ? '✓' : '–' }}
-					</td>
-					<td v-if="typ === 'risiko'">
-						{{ behandlungText(String(e.daten.behandlung ?? '')) }}
-					</td>
-				</tr>
-			</tbody>
-		</table>
+		<div v-else class="n2-rahmen">
+			<table class="n2-tabelle">
+				<thead>
+					<tr>
+						<th>{{ t('nis2cockpit', 'Name') }}</th>
+						<th>{{ typ === 'risiko' ? t('nis2cockpit', 'Risk level') : t('nis2cockpit', 'Criticality') }}</th>
+						<th>{{ t('nis2cockpit', 'Owner') }}</th>
+						<th v-if="typ === 'dienstleister'">
+							{{ t('nis2cockpit', 'Data processing agreement') }}
+						</th>
+						<th v-if="typ === 'risiko'">
+							{{ t('nis2cockpit', 'Treatment') }}
+						</th>
+					</tr>
+				</thead>
+				<tbody>
+					<tr v-for="e in sichtbar"
+						:key="e.id"
+						class="n2-klickbar"
+						@click="oeffnen(e)">
+						<td>
+							<button type="button" class="n2-titel" @click.stop="oeffnen(e)">
+								{{ e.name }}
+							</button>
+							<div v-if="e.beschreibung" class="n2-leise n2-klein n2-kurz">
+								{{ e.beschreibung }}
+							</div>
+						</td>
+						<td :data-spalte="typ === 'risiko' ? t('nis2cockpit', 'Risk level') : t('nis2cockpit', 'Criticality')">
+							<span class="n2-stufe" :class="'n2-stufe--' + e.stufe">{{ stufeText(e.typ, e.stufe) }}</span>
+						</td>
+						<td :data-spalte="t('nis2cockpit', 'Owner')">
+							{{ e.verantwortlich_name ?? '–' }}
+						</td>
+						<td v-if="typ === 'dienstleister'" :data-spalte="t('nis2cockpit', 'Data processing agreement')">
+							{{ e.daten.avv === true ? '✓' : '–' }}
+						</td>
+						<td v-if="typ === 'risiko'" :data-spalte="t('nis2cockpit', 'Treatment')">
+							{{ behandlungText(String(e.daten.behandlung ?? '')) }}
+						</td>
+					</tr>
+				</tbody>
+			</table>
+		</div>
 
 		<NcDialog v-if="form"
 			:name="form.id ? t('nis2cockpit', 'Edit entry') : neuText"

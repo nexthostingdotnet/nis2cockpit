@@ -124,9 +124,9 @@ class HandbuchDienst {
 	}
 
 	public function loeschen(int $id, string $uid): void {
-		$this->zeile($id);
+		$alt = $this->zeile($id);
 		$this->tabelle->loeschen('nis2_handbuch', $id);
-		$this->protokoll->vermerken($uid, 'handbuch', $id, 'geloescht');
+		$this->protokoll->vermerken($uid, 'handbuch', $id, 'geloescht', (string)$alt['titel']);
 	}
 
 	/** @param list<mixed> $ids neue Reihenfolge (alle IDs) */

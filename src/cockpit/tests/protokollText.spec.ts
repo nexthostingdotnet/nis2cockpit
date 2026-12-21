@@ -2,7 +2,7 @@
 // SPDX-License-Identifier: AGPL-3.0-or-later
 import { describe, expect, it } from 'vitest'
 import { inhaltName } from '../../plusTexteApp.ts'
-import { bereichText, notizText } from '../protokollText.ts'
+import { bereichText, notizText, registerTyp } from '../protokollText.ts'
 
 describe('Aktivitätsprotokoll: lesbare Texte', () => {
 	it('Registertyp steht beim Bereich, nicht im Detail', () => {
@@ -37,6 +37,11 @@ describe('Aktivitätsprotokoll: lesbare Texte', () => {
 		expect(notizText('vorfall', 'geaendert', 'einschaetzung: offen → ja; status: offen → abgeschlossen; titel')).toBe(
 			'Assessment: not yet assessed → significant – reporting obligation assumed; Status: open → closed; Title',
 		)
+		expect(notizText('warnung', 'status', 'erledigt: 12, 15')).toBe('done (2): #12, #15')
+		expect(notizText('warnung', 'status', 'offen')).toBe('open')
+		expect(notizText('eintrag', 'angelegt', 'system')).toBe('')
+		expect(notizText('eintrag', 'geloescht', 'system: Mailserver: alt')).toBe('Mailserver: alt')
+		expect(registerTyp('eintrag', 'system: Mailserver')).toBe('system')
 		const g = notizText('vorfall', 'geloescht', 'nis2; offen; titel: Test; kenntnis: 2026-12-11 09:30:00 UTC; erledigt: fruehwarnung 2026-12-11 10:00:00 UTC')
 		expect(g).not.toContain('UTC')
 		expect(g).toContain('Title: Test')
