@@ -2,7 +2,7 @@
 
 ## 0.3.0 – 2026-12-21
 
-- New (Plus): security warnings for your systems. List the software you use (vendor, product, optional version), and the cockpit compares it with current security warnings from CISA (actively exploited vulnerabilities), ENISA (EU Vulnerability Database) and BSI CERT-Bund. The list of warnings comes signed with the daily content update; the comparison runs only in your Nextcloud, and your software list is never sent anywhere.
+- New (Plus): security warnings for your systems. List the software you use (vendor, product, optional version), and the cockpit compares it with current security warnings from CISA (actively exploited vulnerabilities) and ENISA (EU Vulnerability Database). The list of warnings comes signed with the daily content update; the comparison runs only in your Nextcloud, and your software list is never sent anywhere.
 - Each match shows severity, source, date, a link to the original warning and whether the vulnerability is actively exploited. Set it to "Not affected" or "Done", add a note, or create a measure from it with one click.
 - Notifications: one per new match that is actively exploited or rated critical or high, to the person responsible for the system (otherwise to everyone who can edit). Many new matches at once arrive as one summary. No emails.
 - Without Plus the software list and earlier matches stay available; new matches need Plus.
